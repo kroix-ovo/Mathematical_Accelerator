@@ -1,0 +1,152 @@
+{"explicit": "LN(10)", "family": "set5a: T05", "intent": "evaluate", "split": "set5a-dev", "text": "whats the natural log of 10"}
+{"explicit": "LN(10)", "family": "set5a: T05", "intent": "evaluate", "split": "set5a-dev", "text": "ln ten"}
+{"explicit": "LN(10)", "family": "set5a: T05", "intent": "evaluate", "split": "set5a-dev", "text": "calculate natural logarithm of 10"}
+{"explicit": "LN(10)", "family": "set5a: T05", "intent": "evaluate", "split": "set5a-dev", "text": "log base e of 10"}
+{"explicit": "LN(10)", "family": "set5a: T05", "intent": "evaluate", "split": "set5a-dev", "text": "natural log of 10"}
+{"explicit": "LN(10)", "family": "set5a: T05", "intent": "evaluate", "split": "set5a-dev", "text": "ln10"}
+{"explicit": "LN(10)", "family": "set5a: T05", "intent": "evaluate", "split": "set5a-dev", "text": "log base e of ten"}
+{"explicit": "LN(10)", "family": "set5a: T05", "intent": "evaluate", "split": "set5a-dev", "text": "whats the natrual logarithm of 10"}
+{"explicit": "EXP(0.5) | t1 = DIV(1, 2); t2 = EXP(t1)", "family": "set5a: T06", "intent": "evaluate", "split": "set5a-dev", "text": "whats e to the power of .5"}
+{"explicit": "EXP(0.5) | t1 = DIV(1, 2); t2 = EXP(t1)", "family": "set5a: T06", "intent": "evaluate", "split": "set5a-dev", "text": "raise e to one half"}
+{"explicit": "EXP(0.5) | t1 = DIV(1, 2); t2 = EXP(t1)", "family": "set5a: T06", "intent": "evaluate", "split": "set5a-dev", "text": "calculate exp of 0.5"}
+{"explicit": "EXP(0.5) | t1 = DIV(1, 2); t2 = EXP(t1)", "family": "set5a: T06", "intent": "evaluate", "split": "set5a-dev", "text": "e raised to point five"}
+{"explicit": "EXP(0.5) | t1 = DIV(1, 2); t2 = EXP(t1)", "family": "set5a: T06", "intent": "evaluate", "split": "set5a-dev", "text": "exp of 0.5"}
+{"explicit": "EXP(0.5) | t1 = DIV(1, 2); t2 = EXP(t1)", "family": "set5a: T06", "intent": "evaluate", "split": "set5a-dev", "text": "e to the half power"}
+{"explicit": "EXP(0.5) | t1 = DIV(1, 2); t2 = EXP(t1)", "family": "set5a: T06", "intent": "evaluate", "split": "set5a-dev", "text": "e raised to .5"}
+{"explicit": "EXP(0.5) | t1 = DIV(1, 2); t2 = EXP(t1)", "family": "set5a: T06", "intent": "evaluate", "split": "set5a-dev", "text": "compute eulers number to the power of 0.5"}
+{"explicit": "ATAN2(1, 2)", "family": "set5a: T10", "intent": "evaluate", "split": "set5a-dev", "text": "calculate atan2 with y being 1 and x being 2"}
+{"explicit": "ATAN2(1, 2)", "family": "set5a: T10", "intent": "evaluate", "split": "set5a-dev", "text": "whats the two argument arctan of 1 and 2"}
+{"explicit": "ATAN2(1, 2)", "family": "set5a: T10", "intent": "evaluate", "split": "set5a-dev", "text": "find the angle using atan2 y=1 x=2"}
+{"explicit": "ATAN2(1, 2)", "family": "set5a: T10", "intent": "evaluate", "split": "set5a-dev", "text": "atan2 for the point x 2 y 1"}
+{"explicit": "ATAN2(1, 2)", "family": "set5a: T10", "intent": "evaluate", "split": "set5a-dev", "text": "atan2 of 1 and 2"}
+{"explicit": "ATAN2(1, 2)", "family": "set5a: T10", "intent": "evaluate", "split": "set5a-dev", "text": "two arg arctan y=1 x=2"}
+{"explicit": "ATAN2(1, 2)", "family": "set5a: T10", "intent": "evaluate", "split": "set5a-dev", "text": "angle in rads for y=1, x=2 using atan2"}
+{"explicit": "ATAN2(1, 2)", "family": "set5a: T10", "intent": "evaluate", "split": "set5a-dev", "text": "whats the 2-argument inverse tangent of (1, 2)"}
+{"explicit": "map_eval(x**2*sin(y), [x, y], at=(1, 2))", "family": "set5a: T11", "intent": "evaluate", "split": "set5a-dev", "text": "evaluate x squared times sine of y when x is 1 and y is 2"}
+{"explicit": "map_eval(x**2*sin(y), [x, y], at=(1, 2))", "family": "set5a: T11", "intent": "evaluate", "split": "set5a-dev", "text": "plug 1 into x and 2 into y for x^2 multiplied by sin(y)"}
+{"explicit": "map_eval(x**2*sin(y), [x, y], at=(1, 2))", "family": "set5a: T11", "intent": "evaluate", "split": "set5a-dev", "text": "whats x sq times sin of y at 1,2"}
+{"explicit": "map_eval(x**2*sin(y), [x, y], at=(1, 2))", "family": "set5a: T11", "intent": "evaluate", "split": "set5a-dev", "text": "calculate x squred times sine y with x=1 y=2"}
+{"explicit": "map_eval(x**2*sin(y), [x, y], at=(1, 2))", "family": "set5a: T11", "intent": "evaluate", "split": "set5a-dev", "text": "x^2 sin(y) for x=1 y=2"}
+{"explicit": "map_eval(x**2*sin(y), [x, y], at=(1, 2))", "family": "set5a: T11", "intent": "evaluate", "split": "set5a-dev", "text": "eval x squared times sine of y when x is 1 and y is 2"}
+{"explicit": "map_eval(x**2*sin(y), [x, y], at=(1, 2))", "family": "set5a: T11", "intent": "evaluate", "split": "set5a-dev", "text": "plug in x=1, y=2 into x^2*sin(y)"}
+{"explicit": "map_eval(x**2*sin(y), [x, y], at=(1, 2))", "family": "set5a: T11", "intent": "evaluate", "split": "set5a-dev", "text": "what do i get for x sqaured sin y at (1,2)"}
+{"explicit": "map_eval(exp(-x)*cos(x), [x], at=(0.5))", "family": "set5a: T12", "intent": "evaluate", "split": "set5a-dev", "text": "evaluate e to the negative x times cosine x at x=.5"}
+{"explicit": "map_eval(exp(-x)*cos(x), [x], at=(0.5))", "family": "set5a: T12", "intent": "evaluate", "split": "set5a-dev", "text": "plug in one half for x in exp(-x)*cos(x)"}
+{"explicit": "map_eval(exp(-x)*cos(x), [x], at=(0.5))", "family": "set5a: T12", "intent": "evaluate", "split": "set5a-dev", "text": "whats exponential of minus x multiplied by cos of x when x is .5"}
+{"explicit": "map_eval(exp(-x)*cos(x), [x], at=(0.5))", "family": "set5a: T12", "intent": "evaluate", "split": "set5a-dev", "text": "calculate e to the neg x times cos(x) for x being 0.5"}
+{"explicit": "map_eval(exp(-x)*cos(x), [x], at=(0.5))", "family": "set5a: T12", "intent": "evaluate", "split": "set5a-dev", "text": "e^-x cos(x) at x=0.5"}
+{"explicit": "map_eval(exp(-x)*cos(x), [x], at=(0.5))", "family": "set5a: T12", "intent": "evaluate", "split": "set5a-dev", "text": "evaluate exp(-x)*cos(x) when x is .5"}
+{"explicit": "map_eval(exp(-x)*cos(x), [x], at=(0.5))", "family": "set5a: T12", "intent": "evaluate", "split": "set5a-dev", "text": "damped cosine e^(-x) cos(x) at x = 0.5"}
+{"explicit": "map_eval(exp(-x)*cos(x), [x], at=(0.5))", "family": "set5a: T12", "intent": "evaluate", "split": "set5a-dev", "text": "plug .5 into e to the minus x times cos x"}
+{"explicit": "map_eval(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "set5a: T13", "intent": "evaluate", "split": "set5a-dev", "text": "multiply x y and z where they are 1 2 and 3 respectively"}
+{"explicit": "map_eval(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "set5a: T13", "intent": "evaluate", "split": "set5a-dev", "text": "eval xyz at the point 1,2,3"}
+{"explicit": "map_eval(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "set5a: T13", "intent": "evaluate", "split": "set5a-dev", "text": "whats x times y times z if x=1 y=2 z=3"}
+{"explicit": "map_eval(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "set5a: T13", "intent": "evaluate", "split": "set5a-dev", "text": "find the value of the product xyz at (1,2,3)"}
+{"explicit": "map_eval(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "set5a: T13", "intent": "evaluate", "split": "set5a-dev", "text": "x*y*z at 1,2,3"}
+{"explicit": "map_eval(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "set5a: T13", "intent": "evaluate", "split": "set5a-dev", "text": "product of x y and z when x=1 y=2 z=3"}
+{"explicit": "map_eval(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "set5a: T13", "intent": "evaluate", "split": "set5a-dev", "text": "eval xyz at (1, 2, 3)"}
+{"explicit": "map_eval(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "set5a: T13", "intent": "evaluate", "split": "set5a-dev", "text": "multipy x, y, z at point (1,2,3)"}
+{"explicit": "map_eval(x**2, [x], grid=[x=0:1:5])", "family": "set5a: T14", "intent": "evaluate", "split": "set5a-dev", "text": "evaluate x squared at 5 evenly spaced values from 0 to 1"}
+{"explicit": "map_eval(x**2, [x], grid=[x=0:1:5])", "family": "set5a: T14", "intent": "evaluate", "split": "set5a-dev", "text": "give me 5 samples of x^2 between zero and one including endpoints"}
+{"explicit": "map_eval(x**2, [x], grid=[x=0:1:5])", "family": "set5a: T14", "intent": "evaluate", "split": "set5a-dev", "text": "calc x squared over 0 to 1 using 5 equaly spaced points"}
+{"explicit": "map_eval(x**2, [x], grid=[x=0:1:5])", "family": "set5a: T14", "intent": "evaluate", "split": "set5a-dev", "text": "evaluate x^2 for five uniform points starting at 0 ending at 1"}
+{"explicit": "map_eval(x**2, [x], grid=[x=0:1:5])", "family": "set5a: T14", "intent": "evaluate", "split": "set5a-dev", "text": "x^2 at 5 evenly spaced pts from 0 to 1"}
+{"explicit": "map_eval(x**2, [x], grid=[x=0:1:5])", "family": "set5a: T14", "intent": "evaluate", "split": "set5a-dev", "text": "evaluate x squared on a 5 point uniform grid over [0,1]"}
+{"explicit": "map_eval(x**2, [x], grid=[x=0:1:5])", "family": "set5a: T14", "intent": "evaluate", "split": "set5a-dev", "text": "linspace 0 to 1 with 5 points and square them"}
+{"explicit": "map_eval(x**2, [x], grid=[x=0:1:5])", "family": "set5a: T14", "intent": "evaluate", "split": "set5a-dev", "text": "give me x^2 for 5 equally spaced x values between 0 and 1 inclusive"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "set5a: T19", "intent": "integrate", "split": "set5a-dev", "text": "double integrate x times y with x from 0 to 1 and y from 0 to 2"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "set5a: T19", "intent": "integrate", "split": "set5a-dev", "text": "integrate xy over the rectangle x 0-1 y 0-2"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "set5a: T19", "intent": "integrate", "split": "set5a-dev", "text": "dbl integral of xy x goes zero to one y goes zero to two"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "set5a: T19", "intent": "integrate", "split": "set5a-dev", "text": "find the volume under xy on the region where x is 0 to 1 and y is 0 to 2"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "set5a: T19", "intent": "integrate", "split": "set5a-dev", "text": "double integral of x*y for x in [0,1] and y in [0,2]"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "set5a: T19", "intent": "integrate", "split": "set5a-dev", "text": "integrate xy dx dy over x=0..1, y=0..2"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "set5a: T19", "intent": "integrate", "split": "set5a-dev", "text": "2d integral of x times y on the rectangle 0<=x<=1, 0<=y<=2"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "set5a: T19", "intent": "integrate", "split": "set5a-dev", "text": "double int of xy with x from 0 to 1, y from 0 to 2"}
+{"explicit": null, "family": "set5a: T21 held", "intent": "ambiguous", "split": "set5a-dev", "text": "triple integral of xyz over the unit cube"}
+{"explicit": "integrate_nd(x*y*z, [x=0:1, y=0:1, z=0:1])", "family": "set5a: T21", "intent": "integrate", "split": "set5a-dev", "text": "integrate x times y times z from 0 to 1 for all 3 variables"}
+{"explicit": "integrate_nd(x*y*z, [x=0:1, y=0:1, z=0:1])", "family": "set5a: T21", "intent": "integrate", "split": "set5a-dev", "text": "triple int xyz x y z all go zero to one"}
+{"explicit": null, "family": "set5a: T21 held", "intent": "ambiguous", "split": "set5a-dev", "text": "integrate xyz over a cube extending from the origin to 1,1,1"}
+{"explicit": "integrate_nd(x*y*z, [x=0:1, y=0:1, z=0:1])", "family": "set5a: T21", "intent": "integrate", "split": "set5a-dev", "text": "triple integral of xyz over the unit cube [0,1]^3"}
+{"explicit": "integrate_nd(x*y*z, [x=0:1, y=0:1, z=0:1])", "family": "set5a: T21", "intent": "integrate", "split": "set5a-dev", "text": "integrate x*y*z for x, y, z all from 0 to 1"}
+{"explicit": "integrate_nd(x*y*z, [x=0:1, y=0:1, z=0:1])", "family": "set5a: T21", "intent": "integrate", "split": "set5a-dev", "text": "3d integral of xyz on 0<=x<=1, 0<=y<=1, 0<=z<=1"}
+{"explicit": null, "family": "set5a: T21 held", "intent": "ambiguous", "split": "set5a-dev", "text": "triple int of x times y times z over unit cube"}
+{"explicit": "integrate_nd(1/(x**2 + 1), [x=0:1])", "family": "set5a: T22", "intent": "integrate", "split": "set5a-dev", "text": "integrate one over the quantity one plus x squared from 0 to 1"}
+{"explicit": "integrate_nd(1/(x**2 + 1), [x=0:1])", "family": "set5a: T22", "intent": "integrate", "split": "set5a-dev", "text": "int reciprocal of 1+x^2 between 0 and 1"}
+{"explicit": "integrate_nd(1/(x**2 + 1), [x=0:1])", "family": "set5a: T22", "intent": "integrate", "split": "set5a-dev", "text": "calculate integral of 1 divided by (1+x squared) frm zero to one"}
+{"explicit": "integrate_nd(1/(x**2 + 1), [x=0:1])", "family": "set5a: T22", "intent": "integrate", "split": "set5a-dev", "text": "find area under 1/(1+x^2) for x going from 0 to 1"}
+{"explicit": "integrate_nd(1/(x**2 + 1), [x=0:1])", "family": "set5a: T22", "intent": "integrate", "split": "set5a-dev", "text": "integrate 1/(1+x^2) from 0 to 1"}
+{"explicit": "integrate_nd(1/(x**2 + 1), [x=0:1])", "family": "set5a: T22", "intent": "integrate", "split": "set5a-dev", "text": "def integral of 1 over (1 + x squared) dx on [0,1]"}
+{"explicit": "integrate_nd(1/(x**2 + 1), [x=0:1])", "family": "set5a: T22", "intent": "integrate", "split": "set5a-dev", "text": "int_0^1 1/(1+x^2) dx"}
+{"explicit": "integrate_nd(1/(x**2 + 1), [x=0:1])", "family": "set5a: T22", "intent": "integrate", "split": "set5a-dev", "text": "area under 1/(1+x^2) between x=0 and x=1"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "set5a: T23", "intent": "integrate", "split": "set5a-dev", "text": "integrate e to negative x squared from minus 3 to 3"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "set5a: T23", "intent": "integrate", "split": "set5a-dev", "text": "int exp(-x^2) from -3 thru 3"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "set5a: T23", "intent": "integrate", "split": "set5a-dev", "text": "find the area under the gaussian e to the minus x squared between -3 and 3"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "set5a: T23", "intent": "integrate", "split": "set5a-dev", "text": "intergrate e to the neg x squred from negative three to positive three"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "set5a: T23", "intent": "integrate", "split": "set5a-dev", "text": "integrate e^(-x^2) from -3 to 3"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "set5a: T23", "intent": "integrate", "split": "set5a-dev", "text": "integral of exp(-x squared) dx between -3 and 3"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "set5a: T23", "intent": "integrate", "split": "set5a-dev", "text": "compute int_-3^3 e^-x^2 dx"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "set5a: T23", "intent": "integrate", "split": "set5a-dev", "text": "area under gaussian e^(-x^2) on [-3, 3]"}
+{"explicit": "line_integral(x*y, curve=(t, t**2), t=0:1)", "family": "set5a: T25", "intent": "line", "split": "set5a-dev", "text": "scalar line integral of xy along the curve t,t squared from 0 to 1"}
+{"explicit": null, "family": "set5a: T25 held", "intent": "ambiguous", "split": "set5a-dev", "text": "integrate xy with respect to arc length along y=x squared from (0,0) to (1,1)"}
+{"explicit": "line_integral(x*y, curve=(t, t**2), t=0:1)", "family": "set5a: T25", "intent": "line", "split": "set5a-dev", "text": "calculate line int xy ds where r is t and t squared t goes zero to one"}
+{"explicit": "line_integral(x*y, curve=(t, t**2), t=0:1)", "family": "set5a: T25", "intent": "line", "split": "set5a-dev", "text": "integrate the scalar function x times y over the parabola r(t)=(t,t^2) between t=0 and 1"}
+{"explicit": "line_integral(x*y, curve=(t, t**2), t=0:1)", "family": "set5a: T25", "intent": "line", "split": "set5a-dev", "text": "scalar line integral of x*y along r(t)=(t, t^2) from t=0 to 1"}
+{"explicit": "line_integral(x*y, curve=(t, t**2), t=0:1)", "family": "set5a: T25", "intent": "line", "split": "set5a-dev", "text": "integrate xy ds along parabola r(t) = (t, t^2) for t in [0,1]"}
+{"explicit": "line_integral(x*y, curve=(t, t**2), t=0:1)", "family": "set5a: T25", "intent": "line", "split": "set5a-dev", "text": "path integral of x times y over r(t)=(t, t^2), 0<=t<=1"}
+{"explicit": "line_integral(x*y, curve=(t, t**2), t=0:1)", "family": "set5a: T25", "intent": "line", "split": "set5a-dev", "text": "line int of xy on curve (t, t^2) t=0..1"}
+{"explicit": null, "family": "set5a: T27 held", "intent": "ambiguous", "split": "set5a-dev", "text": "calculate upward flux of the field 0,0,1 through the unit square on the xy plane"}
+{"explicit": null, "family": "set5a: T27 held", "intent": "ambiguous", "split": "set5a-dev", "text": "flux of F=(0,0,1) through z=0 where x and y range from zero to one normal points up"}
+{"explicit": "surface_flux((0, 0, 1), surface=(u, v, 0), u=0:1, v=0:1)", "family": "set5a: T27", "intent": "flux", "split": "set5a-dev", "text": "find flux thru r(u,v)=(u,v,0) for field 0 0 1 both parameters 0 to 1"}
+{"explicit": null, "family": "set5a: T27 held", "intent": "ambiguous", "split": "set5a-dev", "text": "whats the flux of a constant upward unit vector field through the square x 0-1 y 0-1 at z=0 oriented upwards"}
+{"explicit": "surface_flux((0, 0, 1), surface=(u, v, 0), u=0:1, v=0:1)", "family": "set5a: T27", "intent": "flux", "split": "set5a-dev", "text": "flux of F=(0,0,1) thru r(u,v)=(u,v,0) for u,v in [0,1]"}
+{"explicit": "surface_flux((0, 0, 1), surface=(u, v, 0), u=0:1, v=0:1)", "family": "set5a: T27", "intent": "flux", "split": "set5a-dev", "text": "surface integral of (0, 0, 1) over flat square r(u,v)=(u, v, 0), u=0..1, v=0..1"}
+{"explicit": "surface_flux((0, 0, 1), surface=(u, v, 0), u=0:1, v=0:1)", "family": "set5a: T27", "intent": "flux", "split": "set5a-dev", "text": "compute flux of unit z field (0,0,1) through patch r(u,v)=(u,v,0) with u,v from 0 to 1"}
+{"explicit": "surface_flux((0, 0, 1), surface=(u, v, 0), u=0:1, v=0:1)", "family": "set5a: T27", "intent": "flux", "split": "set5a-dev", "text": "flux of (0,0,1) across r(u,v)=(u,v,0) on [0,1]x[0,1]"}
+{"explicit": "grad(x**3, [x], at=(2))", "family": "set5a: T31", "intent": "grad", "split": "set5a-dev", "text": "whats the derivative of x cubed at 2"}
+{"explicit": "grad(x**3, [x], at=(2))", "family": "set5a: T31", "intent": "grad", "split": "set5a-dev", "text": "find the slope of x^3 when x equals 2"}
+{"explicit": "grad(x**3, [x], at=(2))", "family": "set5a: T31", "intent": "grad", "split": "set5a-dev", "text": "differentiate x to the third and plug in two"}
+{"explicit": "grad(x**3, [x], at=(2))", "family": "set5a: T31", "intent": "grad", "split": "set5a-dev", "text": "deriv of x cubed evaluated at x=2"}
+{"explicit": "grad(x**3, [x], at=(2))", "family": "set5a: T31", "intent": "grad", "split": "set5a-dev", "text": "derivative of x^3 at x=2"}
+{"explicit": "grad(x**3, [x], at=(2))", "family": "set5a: T31", "intent": "grad", "split": "set5a-dev", "text": "d/dx of x cubed when x is 2"}
+{"explicit": "grad(x**3, [x], at=(2))", "family": "set5a: T31", "intent": "grad", "split": "set5a-dev", "text": "slope of x^3 at x = 2"}
+{"explicit": "grad(x**3, [x], at=(2))", "family": "set5a: T31", "intent": "grad", "split": "set5a-dev", "text": "differentiate x^3 and eval at 2"}
+{"explicit": "div((x, y, z), [x, y, z], at=(1, 2, 3))", "family": "set5a: T32", "intent": "div", "split": "set5a-dev", "text": "find divergence of vector field x,y,z at 1,2,3"}
+{"explicit": "div((x, y, z), [x, y, z], at=(1, 2, 3))", "family": "set5a: T32", "intent": "div", "split": "set5a-dev", "text": "div of F=(x,y,z) at the point 1 2 3"}
+{"explicit": "div((x, y, z), [x, y, z], at=(1, 2, 3))", "family": "set5a: T32", "intent": "div", "split": "set5a-dev", "text": "whats the divergance of x in the i direction y in j and z in k at (1,2,3)"}
+{"explicit": "div((x, y, z), [x, y, z], at=(1, 2, 3))", "family": "set5a: T32", "intent": "div", "split": "set5a-dev", "text": "evaluate del dot the vector x comma y comma z where x=1 y=2 z=3"}
+{"explicit": "div((x, y, z), [x, y, z], at=(1, 2, 3))", "family": "set5a: T32", "intent": "div", "split": "set5a-dev", "text": "div of (x, y, z) at (1,2,3)"}
+{"explicit": "div((x, y, z), [x, y, z], at=(1, 2, 3))", "family": "set5a: T32", "intent": "div", "split": "set5a-dev", "text": "divergence of vector field (x, y, z) at point (1, 2, 3)"}
+{"explicit": "div((x, y, z), [x, y, z], at=(1, 2, 3))", "family": "set5a: T32", "intent": "div", "split": "set5a-dev", "text": "compute nabla dot (x,y,z) at x=1, y=2, z=3"}
+{"explicit": "div((x, y, z), [x, y, z], at=(1, 2, 3))", "family": "set5a: T32", "intent": "div", "split": "set5a-dev", "text": "whats the divergence of F=(x,y,z) at (1,2,3)"}
+{"explicit": "curl_at((-y, x, 0), [x, y, z], at=(1, 2, 0))", "family": "set5a: T34", "intent": "curl", "split": "set5a-dev", "text": "find curl of vector field negative y,x,0 at 1,2,0"}
+{"explicit": "curl_at((-y, x, 0), [x, y, z], at=(1, 2, 0))", "family": "set5a: T34", "intent": "curl", "split": "set5a-dev", "text": "calc curl F=(-y,x,0) where x=1 y=2 z=0"}
+{"explicit": "curl_at((-y, x, 0), [x, y, z], at=(1, 2, 0))", "family": "set5a: T34", "intent": "curl", "split": "set5a-dev", "text": "whats del cross the vector minus y comma x comma zero at (1,2,0)"}
+{"explicit": null, "family": "set5a: T34 held", "intent": "ambiguous", "split": "set5a-dev", "text": "evaluate curl of minus y in i direction and x in j direction at point 1 2 0"}
+{"explicit": "curl_at((-y, x, 0), [x, y, z], at=(1, 2, 0))", "family": "set5a: T34", "intent": "curl", "split": "set5a-dev", "text": "curl of (-y, x, 0) at (1,2,0)"}
+{"explicit": "curl_at((-y, x, 0), [x, y, z], at=(1, 2, 0))", "family": "set5a: T34", "intent": "curl", "split": "set5a-dev", "text": "nabla cross (-y, x, 0) evaluated at (1, 2, 0)"}
+{"explicit": "curl_at((-y, x, 0), [x, y, z], at=(1, 2, 0))", "family": "set5a: T34", "intent": "curl", "split": "set5a-dev", "text": "compute the curl of F=(-y, x, 0) at point (1,2,0)"}
+{"explicit": "curl_at((-y, x, 0), [x, y, z], at=(1, 2, 0))", "family": "set5a: T34", "intent": "curl", "split": "set5a-dev", "text": "whats the curl vector of (-y, x, 0) when x=1, y=2, z=0"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "set5a: T36", "intent": "root", "split": "set5a-dev", "text": "find where cosine of x equals x between 0 and 1"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "set5a: T36", "intent": "root", "split": "set5a-dev", "text": "root of cos(x)-x on zero to one"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "set5a: T36", "intent": "root", "split": "set5a-dev", "text": "whats the zero of cos x minus x between 0 and 1"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "set5a: T36", "intent": "root", "split": "set5a-dev", "text": "numerically find x such that cos of x is equal to x in the interval 0 to 1"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "set5a: T36", "intent": "root", "split": "set5a-dev", "text": "solve cos(x) - x = 0 on [0, 1]"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "set5a: T36", "intent": "root", "split": "set5a-dev", "text": "find root of cos x = x in [0,1]"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "set5a: T36", "intent": "root", "split": "set5a-dev", "text": "where does cos(x)-x hit zero between 0 and 1"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "set5a: T36", "intent": "root", "split": "set5a-dev", "text": "numerical root for cos(x) - x = 0 for x in [0, 1]"}
+{"explicit": null, "family": "set5a: R01", "intent": "out_of_scope", "split": "set5a-dev", "text": "solve this system of equations x+y=5 and x-y=1"}
+{"explicit": null, "family": "set5a: R01", "intent": "out_of_scope", "split": "set5a-dev", "text": "derive the formula for the volume of a sphere"}
+{"explicit": null, "family": "set5a: R01", "intent": "out_of_scope", "split": "set5a-dev", "text": "explain why the derivative of sine is cosine"}
+{"explicit": null, "family": "set5a: R01", "intent": "out_of_scope", "split": "set5a-dev", "text": "can you check my work and tell me where i messed up"}
+{"explicit": null, "family": "set5a: R01", "intent": "out_of_scope", "split": "set5a-dev", "text": "solve x^2 + 5x + 6 = 0 symbolically for x"}
+{"explicit": null, "family": "set5a: R01", "intent": "out_of_scope", "split": "set5a-dev", "text": "can u derive the quadratic formula step by step"}
+{"explicit": null, "family": "set5a: R01", "intent": "out_of_scope", "split": "set5a-dev", "text": "explain why the derivative of sin x is cos x"}
+{"explicit": null, "family": "set5a: R01", "intent": "out_of_scope", "split": "set5a-dev", "text": "check if my algebra is right: (x+2)^2 = x^2 + 4"}
+{"explicit": null, "family": "set5a: A02", "intent": "ask_first", "split": "set5a-dev", "text": "integrate sin x plus 2 from 0 to 1"}
+{"explicit": null, "family": "set5a: A02", "intent": "ask_first", "split": "set5a-dev", "text": "evaluate cos x times 3 at x=1"}
+{"explicit": null, "family": "set5a: A02", "intent": "ask_first", "split": "set5a-dev", "text": "whats ln x plus 1 when x is 2"}
+{"explicit": null, "family": "set5a: A02", "intent": "ask_first", "split": "set5a-dev", "text": "integrate exp x minus 1 between zero and one"}
+{"explicit": null, "family": "set5a: A02", "intent": "ask_first", "split": "set5a-dev", "text": "sin x + 1 at x = 0.5"}
+{"explicit": null, "family": "set5a: A02", "intent": "ask_first", "split": "set5a-dev", "text": "cos x * 2 at x = 1"}
+{"explicit": null, "family": "set5a: A02", "intent": "ask_first", "split": "set5a-dev", "text": "ln x + 5 at x = 2"}
+{"explicit": null, "family": "set5a: A02", "intent": "ask_first", "split": "set5a-dev", "text": "sqrt x + 3 at x = 4"}

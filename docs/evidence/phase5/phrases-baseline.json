@@ -1,0 +1,533 @@
+{
+ "files": {
+  "test": "66bdd3bd82bd8940dcaa17551be5a87f2770fff4b8d75a701279e6fb6e0b0010",
+  "train": "833de6168645f4f633b353dffa3b0d582bd8e8f57c9158e95c92df7f48e05e8a"
+ },
+ "scorer": "keywords (milestone 1)",
+ "seed": 20261111,
+ "test": {
+  "counts": {
+   "asked": 0,
+   "auto_right": 280,
+   "auto_wrong": 0,
+   "exact": 280,
+   "intent_right": 374,
+   "new_numbers": 0,
+   "oos": 24,
+   "oos_auto_run": 0,
+   "oos_refused": 14,
+   "phrases": 396,
+   "unreadable": 92
+  },
+  "per_intent": {
+   "curl": 1.0,
+   "div": 1.0,
+   "evaluate": 1.0,
+   "flux": 1.0,
+   "grad": 1.0,
+   "integrate": 1.0,
+   "line": 1.0,
+   "out_of_scope": 0.5833333333333334,
+   "root": 0.6666666666666666
+  },
+  "problems": [
+   {
+    "intent": "evaluate",
+    "text": "could you work out 5/9",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out 5 divided by 9",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out five divided by nine",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out 5 over 9",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out sqrt(2)",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out square root of two",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out the square root of 2",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out 2 + 3*4",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out two plus three times four",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out 2 plus 3 times 4",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out sin(30 degrees)",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out the sine of thirty degrees",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out sine of 30 degrees",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out 4.7 kilo-ohms times 10 milliamps",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out 4.7 kOhm times 10 mA",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out e^2",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out e to the 2",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out e squared",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out the natural log of 10",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out ln 10",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out ln(10)",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out atan2(1, 2)",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out atan2 of 1 and 2",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out 7 minus 2.5",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out seven minus two point five",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out 7 - 2.5",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out 3*4*5",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out 3 times 4 times 5",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out cos(pi/3)",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out the cosine of (pi/3)",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out exp(0.5)",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "could you work out the exponential of 0.5",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "work out x**2*sin(y) at (1, 2)",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "work out x squared times sine of y at the point (1, 2)",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "work out x squared times sine of y at x = 1, y = 2",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "work out x^2 sin(y) where x is 1 and y is 2",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "work out 1/x^2 at x = 3",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "work out 1 over x squared at 3",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "work out 1 over x squared when x = 3",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "work out 1/x^2 when x = 3",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "work out e to the minus x times cos of x at x = 0.5",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "work out exp(-x)*cos(x) at 0.5",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "work out exp(-x)*cos(x) at x = 0.5",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "work out e to the minus x times cos of x at 0.5",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "work out x y z at (1, 2, 3)",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "work out x y z at x = 1, y = 2, z = 3",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "work out x*y*z at x = 1, y = 2, z = 3",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "work out x*y*z at (1, 2, 3)",
+    "why": "I didn't understand 'out', 'work' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "make a table of x squared x=0:1:5",
+    "why": "I didn't understand 'make', 'table' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "make a table of x^2 with x from 0 to 1 using 5 points",
+    "why": "I didn't understand 'make', 'table' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "make a table of x^2 for x from 0 to 1 in 5 points",
+    "why": "I didn't understand 'make', 'table' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "make a table of x^2 x=0:1:5",
+    "why": "I didn't understand 'make', 'table' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "make a table of sine of x times cosine of y x=0:1:3 y=0:2:4",
+    "why": "I didn't understand 'make', 'table' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "make a table of sine of x times cosine of y for x from 0 to 1 in 3 points and y from 0 to 2 in 4 points",
+    "why": "I didn't understand 'make', 'table' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "make a table of sin(x) cos(y) for x from 0 to 1 in 3 points and y from 0 to 2 in 4 points",
+    "why": "I didn't understand 'make', 'table' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "make a table of sin(x) cos(y) x=0:1:3 y=0:2:4",
+    "why": "I didn't understand 'make', 'table' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "give me the values of x^2 with x from 0 to 1 using 5 points",
+    "why": "I didn't understand 'values' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "give me the values of x squared x=0:1:5",
+    "why": "I didn't understand 'values' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "give me the values of x^2 for x from 0 to 1 in 5 points",
+    "why": "I didn't understand 'values' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "give me the values of x squared for x from 0 to 1 in 5 points",
+    "why": "I didn't understand 'values' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "give me the values of sine of x times cosine of y x=0:1:3 y=0:2:4",
+    "why": "I didn't understand 'values' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "give me the values of sin(x) cos(y) x=0:1:3 y=0:2:4",
+    "why": "I didn't understand 'values' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "give me the values of sin(x) cos(y) for x from 0 to 1 in 3 points and y from 0 to 2 in 4 points",
+    "why": "I didn't understand 'values' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "give me the values of sine of x times cosine of y for x from 0 to 1 in 3 points and y from 0 to 2 in 4 points",
+    "why": "I didn't understand 'values' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "flux",
+    "text": "how much flux does (x, y, z) send through the surface r(u, v) = (sin(u) cos(v), sin(u) sin(v), cos(u)) for u from 0 to pi and v from 0 to 2 pi",
+    "why": "I didn't understand 'does', 'how', 'much', 'send' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "flux",
+    "text": "how much flux does (x, y, z) send through the surface (sin u cos v, sin u sin v, cos u) for u from 0 to pi and v from 0 to 2 pi",
+    "why": "I didn't understand 'does', 'how', 'much', 'send' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "flux",
+    "text": "how much flux does (0, 0, z) send through the surface (u, v, 1) for u from 0 to 1 and v from 0 to 1",
+    "why": "I didn't understand 'does', 'how', 'much', 'send' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "flux",
+    "text": "how much flux does (0, 0, z) send across the surface (u, v, 1) for u from 0 to 1 and v from 0 to 1",
+    "why": "I didn't understand 'does', 'how', 'much', 'send' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "root",
+    "text": "locate a root of cos x - x for x between 0 and 1",
+    "why": "I didn't understand 'locate' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "root",
+    "text": "locate a root of cos(x) - x for x between 0 and 1",
+    "why": "I didn't understand 'locate' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "root",
+    "text": "locate a root of cosine of x minus x for x between 0 and 1",
+    "why": "I didn't understand 'locate' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "root",
+    "text": "locate a root of cosine of x minus x for x from 0 to 1",
+    "why": "I didn't understand 'locate' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "root",
+    "text": "locate a root of x squared minus 2 for x between 1 and 2",
+    "why": "I didn't understand 'locate' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "root",
+    "text": "locate a root of x squared minus 2 between 1 and 2",
+    "why": "I didn't understand 'locate' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "root",
+    "text": "locate a root of x^2 - 2 for x between 1 and 2",
+    "why": "I didn't understand 'locate' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "root",
+    "text": "locate a root of x^2 - 2 between 1 and 2",
+    "why": "I didn't understand 'locate' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "root",
+    "text": "locate a root of x cubed minus 2 x minus 5 starting at 2",
+    "why": "I didn't understand 'locate' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "root",
+    "text": "locate a root of x^3 - 2x - 5 starting from x = 2",
+    "why": "I didn't understand 'locate' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "root",
+    "text": "locate a root of x cubed minus 2 x minus 5 near 2",
+    "why": "I didn't understand 'locate' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "root",
+    "text": "locate a root of x^3 - 2x - 5 near 2",
+    "why": "I didn't understand 'locate' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find where cosine of x minus x crosses zero between 0 and 1",
+    "why": "I didn't understand 'between', 'crosses', 'where' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find where cos(x) - x crosses zero between 0 and 1",
+    "why": "I didn't understand 'between', 'crosses', 'where' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find where cosine of x minus x crosses zero for x from 0 to 1",
+    "why": "I didn't understand 'crosses', 'where' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find where cos(x) - x crosses zero for x from 0 to 1",
+    "why": "I didn't understand 'crosses', 'where' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find where x squared minus 2 crosses zero for x between 1 and 2",
+    "why": "I didn't understand 'crosses', 'where' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find where x squared minus 2 crosses zero between 1 and 2",
+    "why": "I didn't understand 'between', 'crosses', 'where' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find where x^2 - 2 crosses zero between 1 and 2",
+    "why": "I didn't understand 'between', 'crosses', 'where' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find where x^2 - 2 crosses zero for x between 1 and 2",
+    "why": "I didn't understand 'crosses', 'where' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find where x cubed minus 2 x minus 5 crosses zero starting at 2",
+    "why": "I didn't understand 'crosses', 'starting', 'where' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find where x cubed minus 2 x minus 5 crosses zero near 2",
+    "why": "I didn't understand 'crosses', 'near', 'where' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find where x^3 - 2x - 5 crosses zero near 2",
+    "why": "I didn't understand 'crosses', 'near', 'where' (one-letter variables only; write x*y, not xy)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find where x^3 - 2x - 5 crosses zero starting at 2",
+    "why": "I didn't understand 'crosses', 'starting', 'where' (one-letter variables only; write x*y, not xy)"
+   }
+  ],
+  "rates": {
+   "exact_match": 0.7526881720430108,
+   "intent_accuracy": 0.9444444444444444,
+   "oos_refused": 0.5833333333333334
+  }
+ },
+ "train": {
+  "counts": {
+   "asked": 0,
+   "auto_right": 798,
+   "auto_wrong": 0,
+   "exact": 798,
+   "intent_right": 852,
+   "new_numbers": 0,
+   "oos": 54,
+   "oos_auto_run": 0,
+   "oos_refused": 54,
+   "phrases": 852,
+   "unreadable": 0
+  },
+  "per_intent": {
+   "curl": 1.0,
+   "div": 1.0,
+   "evaluate": 1.0,
+   "flux": 1.0,
+   "grad": 1.0,
+   "integrate": 1.0,
+   "line": 1.0,
+   "out_of_scope": 1.0,
+   "root": 1.0
+  },
+  "problems": [],
+  "rates": {
+   "exact_match": 1.0,
+   "intent_accuracy": 1.0,
+   "oos_refused": 1.0
+  }
+ }
+}

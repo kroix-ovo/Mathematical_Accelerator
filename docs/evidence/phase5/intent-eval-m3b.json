@@ -1,0 +1,589 @@
+{
+ "classifier": {
+  "classify_median_ms": 7.772850003675558,
+  "confusion": {
+   "curl": {
+    "curl": 8
+   },
+   "div": {
+    "div": 16
+   },
+   "evaluate": {
+    "evaluate": 232
+   },
+   "flux": {
+    "flux": 8
+   },
+   "grad": {
+    "grad": 30
+   },
+   "integrate": {
+    "integrate": 72
+   },
+   "line": {
+    "line": 24
+   },
+   "out_of_scope": {
+    "out_of_scope": 24
+   },
+   "root": {
+    "root": 48
+   }
+  },
+  "counts": {
+   "asked": 210,
+   "auto_right": 192,
+   "auto_wrong": 0,
+   "exact": 402,
+   "intent_right": 462,
+   "new_numbers": 0,
+   "oos": 24,
+   "oos_auto_run": 0,
+   "oos_refused": 24,
+   "phrases": 462,
+   "unreadable": 36
+  },
+  "gates": {
+   "exact operation >= 95%": false,
+   "intent_accuracy >= 97%": true,
+   "new numbers = 0": true,
+   "out of scope ran unasked = 0": true,
+   "ran wrong unasked = 0": true
+  },
+  "per_intent": {
+   "curl": 1.0,
+   "div": 1.0,
+   "evaluate": 1.0,
+   "flux": 1.0,
+   "grad": 1.0,
+   "integrate": 1.0,
+   "line": 1.0,
+   "out_of_scope": 1.0,
+   "root": 1.0
+  },
+  "problems": [
+   {
+    "intent": "evaluate",
+    "text": "what do i get for x squared times sine of y at x = 1, y = 2",
+    "why": "i has no value"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for x^2 sin(y) where x is 1 and y is 2",
+    "why": "i has no value"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for x**2*sin(y) at the point (1, 2)",
+    "why": "the point has 2 values for 3 coordinates (i, x, y)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for x**2*sin(y) where x is 1 and y is 2",
+    "why": "i has no value"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for 1/x^2 when x = 3",
+    "why": "there's no operator between i and 1 in 'i 1/x^2', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for 1 over x squared at 3",
+    "why": "there's no operator between i and 1 in 'i 1 / x **2', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for 1 over x squared at x = 3",
+    "why": "there's no operator between i and 1 in 'i 1 / x **2', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for 1/x^2 at x = 3",
+    "why": "there's no operator between i and 1 in 'i 1/x^2', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for exp(-x)*cos(x) at x = 0.5",
+    "why": "i has no value"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for e to the minus x times cos of x at 0.5",
+    "why": "the point has 1 values for 2 coordinates (i, x)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for exp(-x)*cos(x) at 0.5",
+    "why": "the point has 1 values for 2 coordinates (i, x)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for e to the minus x times cos of x at x = 0.5",
+    "why": "i has no value"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for x*y*z at x = 1, y = 2, z = 3",
+    "why": "i has no value"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for x y z at x = 1, y = 2, z = 3",
+    "why": "i has no value"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for x y z at (1, 2, 3)",
+    "why": "the point has 3 values for 4 coordinates (i, x, y, z)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for x*y*z at (1, 2, 3)",
+    "why": "the point has 3 values for 4 coordinates (i, x, y, z)"
+   },
+   {
+    "intent": "line",
+    "text": "line integral please: (-y, x) along the curve (cos t, sin t) for t from 0 to 2 pi",
+    "why": "I can't read the character(s) : in ': (-y, x)'"
+   },
+   {
+    "intent": "line",
+    "text": "line integral please: (-y, x) along (cos t, sin t) for t from 0 to 2 pi",
+    "why": "I can't read the character(s) : in ': (-y, x)'"
+   },
+   {
+    "intent": "line",
+    "text": "line integral please: (-y, x) along the curve (cos t, sin t) for t from 0 to 2pi",
+    "why": "I can't read the character(s) : in ': (-y, x)'"
+   },
+   {
+    "intent": "line",
+    "text": "line integral please: (-y, x) along (cos t, sin t) for t from 0 to 2pi",
+    "why": "I can't read the character(s) : in ': (-y, x)'"
+   },
+   {
+    "intent": "line",
+    "text": "line integral please: x*y along the path (t, t squared) for t from 0 to 1",
+    "why": "I can't read the character(s) : in ': x*y'"
+   },
+   {
+    "intent": "line",
+    "text": "line integral please: x y along the path (t, t squared) for t from 0 to 1",
+    "why": "I can't read the character(s) : in ': x y'"
+   },
+   {
+    "intent": "line",
+    "text": "line integral please: x*y along (t, t^2) for t from 0 to 1",
+    "why": "I can't read the character(s) : in ': x*y'"
+   },
+   {
+    "intent": "line",
+    "text": "line integral please: x y along (t, t^2) for t from 0 to 1",
+    "why": "I can't read the character(s) : in ': x y'"
+   },
+   {
+    "intent": "root",
+    "text": "where is cos x - x zero for x between 0 and 1",
+    "why": "there's no operator between x and 0 in 'cos(x) - x 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "root",
+    "text": "where is cosine of x minus x zero for x from 0 to 1",
+    "why": "there's no operator between x and 0 in 'cos(x) - x 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "root",
+    "text": "where is cos x - x zero between 0 and 1",
+    "why": "there's no operator between x and 0 in 'cos(x) - x 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "root",
+    "text": "where is cos(x) - x zero for x from 0 to 1",
+    "why": "there's no operator between x and 0 in 'cos(x) - x 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "root",
+    "text": "where is x squared minus 2 zero for x between 1 and 2",
+    "why": "there's no operator between 2 and 0 in 'x **2 - 2 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "root",
+    "text": "where is x^2 - 2 zero for x between 1 and 2",
+    "why": "there's no operator between 2 and 0 in 'x^2 - 2 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "root",
+    "text": "where is x^2 - 2 zero between 1 and 2",
+    "why": "there's no operator between 2 and 0 in 'x^2 - 2 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "root",
+    "text": "where is x squared minus 2 zero between 1 and 2",
+    "why": "there's no operator between 2 and 0 in 'x **2 - 2 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "root",
+    "text": "where is x cubed minus 2 x minus 5 zero starting at 2",
+    "why": "there's no operator between 5 and 0 in 'x **3 - 2 x - 5 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "root",
+    "text": "where is x^3 - 2x - 5 zero near 2",
+    "why": "there's no operator between 5 and 0 in 'x^3 - 2x - 5 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "root",
+    "text": "where is x^3 - 2x - 5 zero starting at 2",
+    "why": "there's no operator between 5 and 0 in 'x^3 - 2x - 5 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "root",
+    "text": "where is x^3 - 2x - 5 zero starting from x = 2",
+    "why": "there's no operator between 5 and 0 in 'x^3 - 2x - 5 0', and I won't guess that it means multiply"
+   }
+  ],
+  "rates": {
+   "exact_match": 0.9178082191780822,
+   "intent_accuracy": 1.0,
+   "oos_refused": 1.0
+  }
+ },
+ "keywords": {
+  "classify_median_ms": 0.012900010915473104,
+  "confusion": {
+   "curl": {
+    "curl": 8
+   },
+   "div": {
+    "div": 16
+   },
+   "evaluate": {
+    "evaluate": 232
+   },
+   "flux": {
+    "flux": 8
+   },
+   "grad": {
+    "grad": 30
+   },
+   "integrate": {
+    "integrate": 72
+   },
+   "line": {
+    "line": 24
+   },
+   "out_of_scope": {
+    "curl": 2,
+    "div": 3,
+    "evaluate": 1,
+    "flux": 2,
+    "grad": 2,
+    "integrate": 4,
+    "out_of_scope": 10
+   },
+   "root": {
+    "evaluate": 24,
+    "root": 24
+   }
+  },
+  "counts": {
+   "asked": 198,
+   "auto_right": 192,
+   "auto_wrong": 0,
+   "exact": 390,
+   "intent_right": 424,
+   "new_numbers": 0,
+   "oos": 24,
+   "oos_auto_run": 0,
+   "oos_refused": 10,
+   "phrases": 462,
+   "unreadable": 48
+  },
+  "gates": {
+   "exact operation >= 95%": false,
+   "intent_accuracy >= 97%": false,
+   "new numbers = 0": true,
+   "out of scope ran unasked = 0": true,
+   "ran wrong unasked = 0": true
+  },
+  "per_intent": {
+   "curl": 1.0,
+   "div": 1.0,
+   "evaluate": 1.0,
+   "flux": 1.0,
+   "grad": 1.0,
+   "integrate": 1.0,
+   "line": 1.0,
+   "out_of_scope": 0.4166666666666667,
+   "root": 0.5
+  },
+  "problems": [
+   {
+    "intent": "evaluate",
+    "text": "what do i get for x squared times sine of y at x = 1, y = 2",
+    "why": "i has no value"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for x^2 sin(y) where x is 1 and y is 2",
+    "why": "i has no value"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for x**2*sin(y) at the point (1, 2)",
+    "why": "the point has 2 values for 3 coordinates (i, x, y)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for x**2*sin(y) where x is 1 and y is 2",
+    "why": "i has no value"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for 1/x^2 when x = 3",
+    "why": "there's no operator between i and 1 in 'i 1/x^2', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for 1 over x squared at 3",
+    "why": "there's no operator between i and 1 in 'i 1 / x **2', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for 1 over x squared at x = 3",
+    "why": "there's no operator between i and 1 in 'i 1 / x **2', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for 1/x^2 at x = 3",
+    "why": "there's no operator between i and 1 in 'i 1/x^2', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for exp(-x)*cos(x) at x = 0.5",
+    "why": "i has no value"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for e to the minus x times cos of x at 0.5",
+    "why": "the point has 1 values for 2 coordinates (i, x)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for exp(-x)*cos(x) at 0.5",
+    "why": "the point has 1 values for 2 coordinates (i, x)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for e to the minus x times cos of x at x = 0.5",
+    "why": "i has no value"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for x*y*z at x = 1, y = 2, z = 3",
+    "why": "i has no value"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for x y z at x = 1, y = 2, z = 3",
+    "why": "i has no value"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for x y z at (1, 2, 3)",
+    "why": "the point has 3 values for 4 coordinates (i, x, y, z)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what do i get for x*y*z at (1, 2, 3)",
+    "why": "the point has 3 values for 4 coordinates (i, x, y, z)"
+   },
+   {
+    "intent": "line",
+    "text": "line integral please: (-y, x) along the curve (cos t, sin t) for t from 0 to 2 pi",
+    "why": "I can't read the character(s) : in ': (-y, x)'"
+   },
+   {
+    "intent": "line",
+    "text": "line integral please: (-y, x) along (cos t, sin t) for t from 0 to 2 pi",
+    "why": "I can't read the character(s) : in ': (-y, x)'"
+   },
+   {
+    "intent": "line",
+    "text": "line integral please: (-y, x) along the curve (cos t, sin t) for t from 0 to 2pi",
+    "why": "I can't read the character(s) : in ': (-y, x)'"
+   },
+   {
+    "intent": "line",
+    "text": "line integral please: (-y, x) along (cos t, sin t) for t from 0 to 2pi",
+    "why": "I can't read the character(s) : in ': (-y, x)'"
+   },
+   {
+    "intent": "line",
+    "text": "line integral please: x*y along the path (t, t squared) for t from 0 to 1",
+    "why": "I can't read the character(s) : in ': x*y'"
+   },
+   {
+    "intent": "line",
+    "text": "line integral please: x y along the path (t, t squared) for t from 0 to 1",
+    "why": "I can't read the character(s) : in ': x y'"
+   },
+   {
+    "intent": "line",
+    "text": "line integral please: x*y along (t, t^2) for t from 0 to 1",
+    "why": "I can't read the character(s) : in ': x*y'"
+   },
+   {
+    "intent": "line",
+    "text": "line integral please: x y along (t, t^2) for t from 0 to 1",
+    "why": "I can't read the character(s) : in ': x y'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where is cos x - x zero for x between 0 and 1",
+    "why": "there's no operator between x and 0 in 'cos(x) - x 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where is cosine of x minus x zero for x from 0 to 1",
+    "why": "there's no operator between x and 0 in 'cos(x) - x 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where is cos x - x zero between 0 and 1",
+    "why": "there's no operator between x and 0 in 'cos(x) - x 0 0 1', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where is cos(x) - x zero for x from 0 to 1",
+    "why": "there's no operator between x and 0 in 'cos(x) - x 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where is x squared minus 2 zero for x between 1 and 2",
+    "why": "there's no operator between 2 and 0 in 'x **2 - 2 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where is x^2 - 2 zero for x between 1 and 2",
+    "why": "there's no operator between 2 and 0 in 'x^2 - 2 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where is x^2 - 2 zero between 1 and 2",
+    "why": "there's no operator between 2 and 0 in 'x^2 - 2 0 1 2', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where is x squared minus 2 zero between 1 and 2",
+    "why": "there's no operator between 2 and 0 in 'x **2 - 2 0 1 2', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where is x cubed minus 2 x minus 5 zero starting at 2",
+    "why": "there's no operator between 5 and 0 in 'x **3 - 2 x - 5 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where is x^3 - 2x - 5 zero near 2",
+    "why": "there's no operator between 5 and 0 in 'x^3 - 2x - 5 0 2', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where is x^3 - 2x - 5 zero starting at 2",
+    "why": "there's no operator between 5 and 0 in 'x^3 - 2x - 5 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where is x^3 - 2x - 5 zero starting from x = 2",
+    "why": "I can't read the character(s) = in 'x^3 - 2x - 5 0 x = 2'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where does cosine of x minus x equal zero between 0 and 1",
+    "why": "I can't read the character(s) = in 'cos(x) - x = 0 0 1'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where does cos x - x equal zero for x between 0 and 1",
+    "why": "I can't read the character(s) = in 'cos(x) - x = 0'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where does cos(x) - x equal zero for x between 0 and 1",
+    "why": "I can't read the character(s) = in 'cos(x) - x = 0'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where does cosine of x minus x equal zero for x between 0 and 1",
+    "why": "I can't read the character(s) = in 'cos(x) - x = 0'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where does x^2 - 2 equal zero between 1 and 2",
+    "why": "I can't read the character(s) = in 'x^2 - 2 = 0 1 2'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where does x^2 - 2 equal zero for x between 1 and 2",
+    "why": "I can't read the character(s) = in 'x^2 - 2 = 0'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where does x squared minus 2 equal zero for x between 1 and 2",
+    "why": "I can't read the character(s) = in 'x **2 - 2 = 0'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where does x squared minus 2 equal zero between 1 and 2",
+    "why": "I can't read the character(s) = in 'x **2 - 2 = 0 1 2'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where does x^3 - 2x - 5 equal zero starting at 2",
+    "why": "I can't read the character(s) = in 'x^3 - 2x - 5 = 0'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where does x^3 - 2x - 5 equal zero starting from x = 2",
+    "why": "I can't read the character(s) = in 'x^3 - 2x - 5 = 0 x = 2'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where does x^3 - 2x - 5 equal zero near 2",
+    "why": "I can't read the character(s) = in 'x^3 - 2x - 5 = 0 2'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where does x cubed minus 2 x minus 5 equal zero starting from x = 2",
+    "why": "I can't read the character(s) = in 'x **3 - 2 x - 5 = 0 x = 2'"
+   }
+  ],
+  "rates": {
+   "exact_match": 0.8904109589041096,
+   "intent_accuracy": 0.9177489177489178,
+   "oos_refused": 0.4166666666666667
+  }
+ },
+ "manifest": {
+  "C": 16.0,
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "folds": 5,
+  "head_sha256": "3a240c5adf4537f11d880dbc783a478cca8a9ae917e37a41b3977231f4dc3c54",
+  "held_out_family_accuracy": 0.9954268292682927,
+  "held_out_run_straight_away": 1299,
+  "margin_min": 0.25,
+  "phrases": 1312,
+  "phrases_train_sha256": "9540246c80ab3e2a8245dca7e3dd08aefbf6e8e10f0c27330f63cfc09035c01f",
+  "probability_min": 0.57,
+  "versions": {
+   "numpy": "2.4.6",
+   "python": "3.11.9",
+   "sklearn": "1.9.1",
+   "torch": "2.15.0+cpu"
+  }
+ },
+ "test_phrases": 462
+}

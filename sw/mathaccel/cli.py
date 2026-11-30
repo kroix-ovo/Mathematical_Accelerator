@@ -15,6 +15,10 @@ The calc command runs the calculus tools on the expression unit:
 `calc grad "x**2*y" --at 1,2`, `calc div "(x,y,z)" --at 1,2,3`,
 `calc curl "(-y,x,0)" --at 1,2,0`, `calc root "cos(x)-x" x=0:1`.
 It exits with status 2 when an answer is NaN, infinite, flagged or not converged.
+
+`chat` takes the same requests in words ("5 divided by 9", "integrate x times y
+for x from 0 to 1 and y from 0 to 2") and prints the explicit operation before
+each result. See docs/verification.md.
 """
 
 from __future__ import annotations
@@ -29,6 +33,7 @@ import sympy as sp
 from mathaccel import calc, cref, fp32ref, ulp
 from mathaccel._generated import spec
 from mathaccel._generated.spec import FpuFlag, FpuOp
+from mathaccel.agent import syntax
 from mathaccel.driver.device import connect
 from mathaccel.driver.model import CORDIC_OPS, fpu_evaluate, fpu_kernel_cycles
 from mathaccel.fpgen import stream
@@ -197,47 +202,38 @@ def cmd_fptest(dev, args) -> None:
         raise SystemExit(1)
 
 
+# The text forms themselves live in agent/syntax.py, so `mathaccel chat` reads
+# limits and points exactly the way these options do. These wrappers only turn
+# a bad value into the usual command-line exit message.
+
 def calc_expr(text: str):
     """Parse an expression or a parenthesised vector, such as "(-y, x, 0)"."""
-    parsed = sp.sympify(text)
-    return tuple(parsed) if isinstance(parsed, (tuple, sp.Tuple)) else parsed
+    return syntax.parse_expr(text)
 
 
 def calc_limit(text: str) -> tuple:
     """Parse 'x=0:2*pi' into (symbol, low, high). Limits may use other variables."""
-    name, sep, span = text.partition("=")
-    low, colon, high = span.partition(":")
-    if not (sep and colon):
-        raise SystemExit(f"a limit looks like x=0:1, not {text!r}")
-    return sp.Symbol(name), sp.sympify(low), sp.sympify(high)
+    try:
+        return syntax.parse_limit(text)
+    except syntax.SyntaxRequestError as e:
+        raise SystemExit(str(e)) from e
 
 
 def calc_coords(field, args) -> list:
     """The coordinates, from --coords or else x, y, z used by the expression."""
-    if args.coords:
-        return [sp.Symbol(n) for n in args.coords.split(",")]
-    exprs = field if isinstance(field, tuple) else (field,)
-    count = len(exprs) if isinstance(field, tuple) else None
-    if count is None:
-        used = sorted(s.name for e in exprs for s in e.free_symbols)
-        count = max(("xyz".index(n) + 1 for n in used if n in "xyz"), default=1)
-    return [sp.Symbol(n) for n in "xyz"[:count]]
+    return syntax.default_coords(field, args.coords.split(",") if args.coords else None)
 
 
 def calc_where(args, count: int) -> dict:
     """Where to evaluate: --at 1,2,3 or --grid "0:1:11" per axis."""
-    if args.at:
-        points = [[float(sp.sympify(v)) for v in p.split(",")] for p in args.at]
-        if any(len(p) != count for p in points):
-            raise SystemExit(f"each --at point needs {count} values")
-        return {"at": points}
-    if not args.grid:
-        raise SystemExit("give --at or --grid")
-    axes = []
-    for text in args.grid:
-        low, high, n = text.split(":")
-        axes.append(np.linspace(float(sp.sympify(low)), float(sp.sympify(high)), int(n)))
-    return {"grid": axes}
+    try:
+        if args.at:
+            return {"at": syntax.parse_points(args.at, count)}
+        if not args.grid:
+            raise SystemExit("give --at or --grid")
+        return {"grid": syntax.parse_grid(args.grid)}
+    except syntax.SyntaxRequestError as e:
+        raise SystemExit(str(e).replace("each point", "each --at point")) from e
 
 
 # I keep the CLI as setup and presentation: calc builds the requested
@@ -330,7 +326,13 @@ def main(argv: list[str] | None = None) -> None:
     ft.add_argument("--n", type=int, default=2000, help="vectors per op")
     ft.add_argument("--seed", type=int, default=1)
     add_calc(sub)
+    sub.add_parser("chat", help="type requests in words; each one shows its explicit operation before it runs")
     args = ap.parse_args(argv)
+    # chat opens its own connection, because :port can switch it mid-session.
+    if args.cmd == "chat":
+        from mathaccel.agent import repl
+        repl.run(args.port)
+        return
     # The context manager closes a physical serial port even if a command
     # raises. A dictionary selects the handler with no separate CLI branches.
     with connect(args.port) as dev:

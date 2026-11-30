@@ -1,0 +1,504 @@
+{"explicit": "DIV(7, 3)", "family": "set6: S01", "intent": "evaluate", "split": "set6", "text": "whats 7 divided by 3"}
+{"explicit": "DIV(7, 3)", "family": "set6: S01", "intent": "evaluate", "split": "set6", "text": "divide seven by three"}
+{"explicit": "DIV(7, 3)", "family": "set6: S01", "intent": "evaluate", "split": "set6", "text": "how much is 7 over 3"}
+{"explicit": "DIV(7, 3)", "family": "set6: S01", "intent": "evaluate", "split": "set6", "text": "7 divded by 3"}
+{"explicit": "DIV(7, 3)", "family": "set6: S01", "intent": "evaluate", "split": "set6", "text": "calc seven divided by 3"}
+{"explicit": "DIV(7, 3)", "family": "set6: S01", "intent": "evaluate", "split": "set6", "text": "give me 7 thirds as a decimal"}
+{"explicit": "DIV(7, 3)", "family": "set6: S01", "intent": "evaluate", "split": "set6", "text": "whats the quotient of 7 and 3"}
+{"explicit": "DIV(7, 3)", "family": "set6: S01", "intent": "evaluate", "split": "set6", "text": "can u divide 7 by three"}
+{"explicit": "DIV(7, 3)", "family": "set6: S01", "intent": "evaluate", "split": "set6", "text": "7 divided by 3"}
+{"explicit": "DIV(7, 3)", "family": "set6: S01", "intent": "evaluate", "split": "set6", "text": "whats 7/3 as a decimal"}
+{"explicit": "DIV(7, 3)", "family": "set6: S01", "intent": "evaluate", "split": "set6", "text": "divide seven by three pls"}
+{"explicit": "DIV(7, 3)", "family": "set6: S01", "intent": "evaluate", "split": "set6", "text": "can u get me 7 over 3 real quick"}
+{"explicit": "SQRT(5)", "family": "set6: S02", "intent": "evaluate", "split": "set6", "text": "whats the square root of five"}
+{"explicit": "SQRT(5)", "family": "set6: S02", "intent": "evaluate", "split": "set6", "text": "sqrt of 5"}
+{"explicit": "SQRT(5)", "family": "set6: S02", "intent": "evaluate", "split": "set6", "text": "squareroot 5 pls"}
+{"explicit": "SQRT(5)", "family": "set6: S02", "intent": "evaluate", "split": "set6", "text": "calculate root 5"}
+{"explicit": "SQRT(5)", "family": "set6: S02", "intent": "evaluate", "split": "set6", "text": "whats five to the power of one half"}
+{"explicit": "SQRT(5)", "family": "set6: S02", "intent": "evaluate", "split": "set6", "text": "give me the decimal value of sqrt(5)"}
+{"explicit": "SQRT(5)", "family": "set6: S02", "intent": "evaluate", "split": "set6", "text": "find the sqare root of 5"}
+{"explicit": "SQRT(5)", "family": "set6: S02", "intent": "evaluate", "split": "set6", "text": "raise 5 to .5"}
+{"explicit": "SQRT(5)", "family": "set6: S02", "intent": "evaluate", "split": "set6", "text": "sqrt 5"}
+{"explicit": "SQRT(5)", "family": "set6: S02", "intent": "evaluate", "split": "set6", "text": "sqaure root of five"}
+{"explicit": "SQRT(5)", "family": "set6: S02", "intent": "evaluate", "split": "set6", "text": "5 to the power of 0.5"}
+{"explicit": "SQRT(5)", "family": "set6: S02", "intent": "evaluate", "split": "set6", "text": "whats the root of 5"}
+{"explicit": "t1 = MUL(4, 2); t2 = SUB(10, t1) | t1 = MUL(2, 4); t2 = SUB(10, t1)", "family": "set6: S03", "intent": "evaluate", "split": "set6", "text": "whats 10 minus 4 times 2"}
+{"explicit": "t1 = MUL(4, 2); t2 = SUB(10, t1) | t1 = MUL(2, 4); t2 = SUB(10, t1)", "family": "set6: S03", "intent": "evaluate", "split": "set6", "text": "subtract the product of 4 and 2 from 10"}
+{"explicit": "t1 = MUL(4, 2); t2 = SUB(10, t1) | t1 = MUL(2, 4); t2 = SUB(10, t1)", "family": "set6: S03", "intent": "evaluate", "split": "set6", "text": "ten minus four multiplied by two"}
+{"explicit": "t1 = MUL(4, 2); t2 = SUB(10, t1) | t1 = MUL(2, 4); t2 = SUB(10, t1)", "family": "set6: S03", "intent": "evaluate", "split": "set6", "text": "calc 10 - (4 times 2)"}
+{"explicit": "t1 = MUL(4, 2); t2 = SUB(10, t1) | t1 = MUL(2, 4); t2 = SUB(10, t1)", "family": "set6: S03", "intent": "evaluate", "split": "set6", "text": "take twice 4 away from 10"}
+{"explicit": "t1 = MUL(4, 2); t2 = SUB(10, t1) | t1 = MUL(2, 4); t2 = SUB(10, t1)", "family": "set6: S03", "intent": "evaluate", "split": "set6", "text": "10 minux the product of 4 and 2"}
+{"explicit": "t1 = MUL(4, 2); t2 = SUB(10, t1) | t1 = MUL(2, 4); t2 = SUB(10, t1)", "family": "set6: S03", "intent": "evaluate", "split": "set6", "text": "multiply 4 by 2 then subtract that from 10"}
+{"explicit": "t1 = MUL(4, 2); t2 = SUB(10, t1) | t1 = MUL(2, 4); t2 = SUB(10, t1)", "family": "set6: S03", "intent": "evaluate", "split": "set6", "text": "how much is ten minus two times four"}
+{"explicit": "t1 = MUL(4, 2); t2 = SUB(10, t1) | t1 = MUL(2, 4); t2 = SUB(10, t1)", "family": "set6: S03", "intent": "evaluate", "split": "set6", "text": "10 minus 4 times 2"}
+{"explicit": "t1 = MUL(4, 2); t2 = SUB(10, t1) | t1 = MUL(2, 4); t2 = SUB(10, t1)", "family": "set6: S03", "intent": "evaluate", "split": "set6", "text": "subract 4*2 from 10"}
+{"explicit": "t1 = MUL(4, 2); t2 = SUB(10, t1) | t1 = MUL(2, 4); t2 = SUB(10, t1)", "family": "set6: S03", "intent": "evaluate", "split": "set6", "text": "whats ten take away the product of four and two"}
+{"explicit": "t1 = MUL(4, 2); t2 = SUB(10, t1) | t1 = MUL(2, 4); t2 = SUB(10, t1)", "family": "set6: S03", "intent": "evaluate", "split": "set6", "text": "10-4*2"}
+{"explicit": "t1 = MUL(60, pi); t2 = DIV(t1, 180); t3 = COS(t2)", "family": "set6: S04", "intent": "evaluate", "split": "set6", "text": "cos of 60 degrees"}
+{"explicit": "t1 = MUL(60, pi); t2 = DIV(t1, 180); t3 = COS(t2)", "family": "set6: S04", "intent": "evaluate", "split": "set6", "text": "whats cosine 60 deg"}
+{"explicit": "t1 = MUL(60, pi); t2 = DIV(t1, 180); t3 = COS(t2)", "family": "set6: S04", "intent": "evaluate", "split": "set6", "text": "calculate cos of sixty degrees"}
+{"explicit": "t1 = MUL(60, pi); t2 = DIV(t1, 180); t3 = COS(t2)", "family": "set6: S04", "intent": "evaluate", "split": "set6", "text": "find the cosin of 60 degress"}
+{"explicit": "t1 = MUL(60, pi); t2 = DIV(t1, 180); t3 = COS(t2)", "family": "set6: S04", "intent": "evaluate", "split": "set6", "text": "cosine of a 60 degree angle"}
+{"explicit": "t1 = MUL(60, pi); t2 = DIV(t1, 180); t3 = COS(t2)", "family": "set6: S04", "intent": "evaluate", "split": "set6", "text": "give me cos 60 in degrees"}
+{"explicit": "t1 = MUL(60, pi); t2 = DIV(t1, 180); t3 = COS(t2)", "family": "set6: S04", "intent": "evaluate", "split": "set6", "text": "whats the cosine when theta is 60 degrees"}
+{"explicit": "t1 = MUL(60, pi); t2 = DIV(t1, 180); t3 = COS(t2)", "family": "set6: S04", "intent": "evaluate", "split": "set6", "text": "evaluate cosine at sixty deg"}
+{"explicit": "t1 = MUL(60, pi); t2 = DIV(t1, 180); t3 = COS(t2)", "family": "set6: S04", "intent": "evaluate", "split": "set6", "text": "cosine of 60 deg"}
+{"explicit": "t1 = MUL(60, pi); t2 = DIV(t1, 180); t3 = COS(t2)", "family": "set6: S04", "intent": "evaluate", "split": "set6", "text": "cos 60 degrees"}
+{"explicit": "t1 = MUL(60, pi); t2 = DIV(t1, 180); t3 = COS(t2)", "family": "set6: S04", "intent": "evaluate", "split": "set6", "text": "whats cos of sixty degs"}
+{"explicit": "t1 = MUL(60, pi); t2 = DIV(t1, 180); t3 = COS(t2)", "family": "set6: S04", "intent": "evaluate", "split": "set6", "text": "find the cosine at 60 degress"}
+{"explicit": "LN(2)", "family": "set6: S05", "intent": "evaluate", "split": "set6", "text": "whats ln of two"}
+{"explicit": "LN(2)", "family": "set6: S05", "intent": "evaluate", "split": "set6", "text": "natural log 2"}
+{"explicit": "LN(2)", "family": "set6: S05", "intent": "evaluate", "split": "set6", "text": "calculate log base e of 2"}
+{"explicit": "LN(2)", "family": "set6: S05", "intent": "evaluate", "split": "set6", "text": "find the natural logarithm of two"}
+{"explicit": "LN(2)", "family": "set6: S05", "intent": "evaluate", "split": "set6", "text": "whats the natrual log of 2"}
+{"explicit": "LN(2)", "family": "set6: S05", "intent": "evaluate", "split": "set6", "text": "ln two pls"}
+{"explicit": "LN(2)", "family": "set6: S05", "intent": "evaluate", "split": "set6", "text": "evaluate logarithm of 2 with base e"}
+{"explicit": "LN(2)", "family": "set6: S05", "intent": "evaluate", "split": "set6", "text": "give me the value of ln(2)"}
+{"explicit": "LN(2)", "family": "set6: S05", "intent": "evaluate", "split": "set6", "text": "natural log of 2"}
+{"explicit": "LN(2)", "family": "set6: S05", "intent": "evaluate", "split": "set6", "text": "ln2"}
+{"explicit": "LN(2)", "family": "set6: S05", "intent": "evaluate", "split": "set6", "text": "whats log base e of two"}
+{"explicit": "LN(2)", "family": "set6: S05", "intent": "evaluate", "split": "set6", "text": "compute the natrual logarithm of 2"}
+{"explicit": "EXP(1.5) | t1 = DIV(3, 2); t2 = EXP(t1)", "family": "set6: S06", "intent": "evaluate", "split": "set6", "text": "e to the power of 1.5"}
+{"explicit": "EXP(1.5) | t1 = DIV(3, 2); t2 = EXP(t1)", "family": "set6: S06", "intent": "evaluate", "split": "set6", "text": "whats exp of one point five"}
+{"explicit": "EXP(1.5) | t1 = DIV(3, 2); t2 = EXP(t1)", "family": "set6: S06", "intent": "evaluate", "split": "set6", "text": "raise e to three halves"}
+{"explicit": "EXP(1.5) | t1 = DIV(3, 2); t2 = EXP(t1)", "family": "set6: S06", "intent": "evaluate", "split": "set6", "text": "calculate e raised to 1.5"}
+{"explicit": "EXP(1.5) | t1 = DIV(3, 2); t2 = EXP(t1)", "family": "set6: S06", "intent": "evaluate", "split": "set6", "text": "e to the 1.5 power pls"}
+{"explicit": "EXP(1.5) | t1 = DIV(3, 2); t2 = EXP(t1)", "family": "set6: S06", "intent": "evaluate", "split": "set6", "text": "whats the exponential function at 1.5"}
+{"explicit": "EXP(1.5) | t1 = DIV(3, 2); t2 = EXP(t1)", "family": "set6: S06", "intent": "evaluate", "split": "set6", "text": "evaluate exp with input 1.5"}
+{"explicit": "EXP(1.5) | t1 = DIV(3, 2); t2 = EXP(t1)", "family": "set6: S06", "intent": "evaluate", "split": "set6", "text": "e rasied to one and a half"}
+{"explicit": "EXP(1.5) | t1 = DIV(3, 2); t2 = EXP(t1)", "family": "set6: S06", "intent": "evaluate", "split": "set6", "text": "exp(1.5)"}
+{"explicit": "EXP(1.5) | t1 = DIV(3, 2); t2 = EXP(t1)", "family": "set6: S06", "intent": "evaluate", "split": "set6", "text": "e to the 1.5 power"}
+{"explicit": "EXP(1.5) | t1 = DIV(3, 2); t2 = EXP(t1)", "family": "set6: S06", "intent": "evaluate", "split": "set6", "text": "raise eulers number to 1.5"}
+{"explicit": "EXP(1.5) | t1 = DIV(3, 2); t2 = EXP(t1)", "family": "set6: S06", "intent": "evaluate", "split": "set6", "text": "whats e^1.5"}
+{"explicit": "t1 = DIV(pi, 6); t2 = SIN(t1)", "family": "set6: S07", "intent": "evaluate", "split": "set6", "text": "whats sine of pi over six"}
+{"explicit": "t1 = DIV(pi, 6); t2 = SIN(t1)", "family": "set6: S07", "intent": "evaluate", "split": "set6", "text": "sin of one sixth pi"}
+{"explicit": "t1 = DIV(pi, 6); t2 = SIN(t1)", "family": "set6: S07", "intent": "evaluate", "split": "set6", "text": "calculate sine at pi/6 radians"}
+{"explicit": "t1 = DIV(pi, 6); t2 = SIN(t1)", "family": "set6: S07", "intent": "evaluate", "split": "set6", "text": "find sin with an argument of pi divided by 6"}
+{"explicit": "t1 = DIV(pi, 6); t2 = SIN(t1)", "family": "set6: S07", "intent": "evaluate", "split": "set6", "text": "sine of pi over 6 pls"}
+{"explicit": "t1 = DIV(pi, 6); t2 = SIN(t1)", "family": "set6: S07", "intent": "evaluate", "split": "set6", "text": "whats sin of 30 degrees"}
+{"explicit": "t1 = DIV(pi, 6); t2 = SIN(t1)", "family": "set6: S07", "intent": "evaluate", "split": "set6", "text": "evaluate the sine of one sixth of pi"}
+{"explicit": "t1 = DIV(pi, 6); t2 = SIN(t1)", "family": "set6: S07", "intent": "evaluate", "split": "set6", "text": "sin of pi divded by six"}
+{"explicit": "t1 = DIV(pi, 6); t2 = SIN(t1)", "family": "set6: S07", "intent": "evaluate", "split": "set6", "text": "sine of pi over 6"}
+{"explicit": "t1 = DIV(pi, 6); t2 = SIN(t1)", "family": "set6: S07", "intent": "evaluate", "split": "set6", "text": "sin pi/6 rads"}
+{"explicit": "t1 = DIV(pi, 6); t2 = SIN(t1)", "family": "set6: S07", "intent": "evaluate", "split": "set6", "text": "whats the sin of one sixth pi"}
+{"explicit": "t1 = DIV(pi, 6); t2 = SIN(t1)", "family": "set6: S07", "intent": "evaluate", "split": "set6", "text": "eval sine at pi divded by 6"}
+{"explicit": "MUL(2200, 0.005)", "family": "set6: S08", "intent": "evaluate", "split": "set6", "text": "multiply 2.2 kiloohms by 5 milliamps"}
+{"explicit": "MUL(2200, 0.005)", "family": "set6: S08", "intent": "evaluate", "split": "set6", "text": "whats 2.2kohm times 5ma"}
+{"explicit": "MUL(2200, 0.005)", "family": "set6: S08", "intent": "evaluate", "split": "set6", "text": "calc 2.2 k ohms multiplied by .005 amps"}
+{"explicit": "MUL(2200, 0.005)", "family": "set6: S08", "intent": "evaluate", "split": "set6", "text": "multiply 2200 ohms by 5 mA"}
+{"explicit": "MUL(2200, 0.005)", "family": "set6: S08", "intent": "evaluate", "split": "set6", "text": "whats the product of 2.2k ohms and 5 milliamps"}
+{"explicit": "MUL(2200, 0.005)", "family": "set6: S08", "intent": "evaluate", "split": "set6", "text": "calculate V=IR with I equal to 5ma and R equal to 2.2kohm"}
+{"explicit": null, "family": "set6: S08 held", "intent": "ambiguous", "split": "set6", "text": "whats the voltage across a 2.2k resistor carrying 5ma"}
+{"explicit": null, "family": "set6: S08 held", "intent": "ambiguous", "split": "set6", "text": "if my current is 5 milliamps and resistance is 2.2 kiloohms what voltage do i get"}
+{"explicit": "MUL(2200, 0.005)", "family": "set6: S08", "intent": "evaluate", "split": "set6", "text": "2.2 kohm times 5 ma"}
+{"explicit": "MUL(2200, 0.005)", "family": "set6: S08", "intent": "evaluate", "split": "set6", "text": "multiply 2.2 kilohms by 5 milliamps"}
+{"explicit": "MUL(2200, 0.005)", "family": "set6: S08", "intent": "evaluate", "split": "set6", "text": "2.2k ohms * 5 milliamperes"}
+{"explicit": "MUL(2200, 0.005)", "family": "set6: S08", "intent": "evaluate", "split": "set6", "text": "whats 2.2kohm x 5mA"}
+{"explicit": "ADD(9.5, 3.25) | ADD(3.25, 9.5)", "family": "set6: S09", "intent": "evaluate", "split": "set6", "text": "add 9.5 and 3.25"}
+{"explicit": "ADD(9.5, 3.25) | ADD(3.25, 9.5)", "family": "set6: S09", "intent": "evaluate", "split": "set6", "text": "whats nine point five plus three point two five"}
+{"explicit": "ADD(9.5, 3.25) | ADD(3.25, 9.5)", "family": "set6: S09", "intent": "evaluate", "split": "set6", "text": "9.5 pluss 3.25"}
+{"explicit": "ADD(9.5, 3.25) | ADD(3.25, 9.5)", "family": "set6: S09", "intent": "evaluate", "split": "set6", "text": "sum up 9.5 and 3.25"}
+{"explicit": "ADD(9.5, 3.25) | ADD(3.25, 9.5)", "family": "set6: S09", "intent": "evaluate", "split": "set6", "text": "increase 9.5 by 3.25"}
+{"explicit": "ADD(9.5, 3.25) | ADD(3.25, 9.5)", "family": "set6: S09", "intent": "evaluate", "split": "set6", "text": "whats nine and a half plus three and a quarter"}
+{"explicit": "ADD(9.5, 3.25) | ADD(3.25, 9.5)", "family": "set6: S09", "intent": "evaluate", "split": "set6", "text": "calc the sum of 9.5 and 3.25"}
+{"explicit": "ADD(9.5, 3.25) | ADD(3.25, 9.5)", "family": "set6: S09", "intent": "evaluate", "split": "set6", "text": "can u add 3.25 to 9.5"}
+{"explicit": "ADD(9.5, 3.25) | ADD(3.25, 9.5)", "family": "set6: S09", "intent": "evaluate", "split": "set6", "text": "9.5 plus 3.25"}
+{"explicit": "ADD(9.5, 3.25) | ADD(3.25, 9.5)", "family": "set6: S09", "intent": "evaluate", "split": "set6", "text": "add 3.25 to 9.5"}
+{"explicit": "ADD(9.5, 3.25) | ADD(3.25, 9.5)", "family": "set6: S09", "intent": "evaluate", "split": "set6", "text": "sum of nine point five and three point two five"}
+{"explicit": "ADD(9.5, 3.25) | ADD(3.25, 9.5)", "family": "set6: S09", "intent": "evaluate", "split": "set6", "text": "whats 9.5+3.25"}
+{"explicit": "ATAN2(3, 4)", "family": "set6: S10", "intent": "evaluate", "split": "set6", "text": "atan2 with y=3 and x=4"}
+{"explicit": "ATAN2(3, 4)", "family": "set6: S10", "intent": "evaluate", "split": "set6", "text": "whats atan2 of 3 comma 4"}
+{"explicit": "ATAN2(3, 4)", "family": "set6: S10", "intent": "evaluate", "split": "set6", "text": "evaluate the two argument arctan with arguments 3 and 4"}
+{"explicit": "ATAN2(3, 4)", "family": "set6: S10", "intent": "evaluate", "split": "set6", "text": "calculate atan2 for the point x4 y3"}
+{"explicit": "ATAN2(3, 4)", "family": "set6: S10", "intent": "evaluate", "split": "set6", "text": "give me atan2 where the first input is 3 and second is 4"}
+{"explicit": "ATAN2(3, 4)", "family": "set6: S10", "intent": "evaluate", "split": "set6", "text": "whats arctan2 y equal 3 x equal 4"}
+{"explicit": "ATAN2(3, 4)", "family": "set6: S10", "intent": "evaluate", "split": "set6", "text": "calc atan2 using 3 as y and four as x"}
+{"explicit": "ATAN2(3, 4)", "family": "set6: S10", "intent": "evaluate", "split": "set6", "text": "evaluate atan2 with inputs three then four"}
+{"explicit": "ATAN2(3, 4)", "family": "set6: S10", "intent": "evaluate", "split": "set6", "text": "atan2 of 3 and 4"}
+{"explicit": "ATAN2(3, 4)", "family": "set6: S10", "intent": "evaluate", "split": "set6", "text": "two argument arctan for y=3 x=4"}
+{"explicit": "ATAN2(3, 4)", "family": "set6: S10", "intent": "evaluate", "split": "set6", "text": "whats the 2-arg inverse tangent of (3,4)"}
+{"explicit": "ATAN2(3, 4)", "family": "set6: S10", "intent": "evaluate", "split": "set6", "text": "angle in radians when y is 3 and x is 4 using atan2"}
+{"explicit": "map_eval(x**3*cos(y), [x, y], at=(2, 1))", "family": "set6: S11", "intent": "evaluate", "split": "set6", "text": "evaluate x cubed times cosine of y at x2 y1"}
+{"explicit": "map_eval(x**3*cos(y), [x, y], at=(2, 1))", "family": "set6: S11", "intent": "evaluate", "split": "set6", "text": "plug 2 into x and 1 into y for x^3 times cos(y)"}
+{"explicit": "map_eval(x**3*cos(y), [x, y], at=(2, 1))", "family": "set6: S11", "intent": "evaluate", "split": "set6", "text": "whats x to the third multiplied by cos of y when x is 2 y is 1"}
+{"explicit": "map_eval(x**3*cos(y), [x, y], at=(2, 1))", "family": "set6: S11", "intent": "evaluate", "split": "set6", "text": "calc x cubed times cos(y) x=2 y=1"}
+{"explicit": "map_eval(x**3*cos(y), [x, y], at=(2, 1))", "family": "set6: S11", "intent": "evaluate", "split": "set6", "text": "x raised to three times cosine of y at the point 2,1"}
+{"explicit": "map_eval(x**3*cos(y), [x, y], at=(2, 1))", "family": "set6: S11", "intent": "evaluate", "split": "set6", "text": "evaluate the product of x cubed and cos y with x equal two y equal one"}
+{"explicit": "map_eval(x**3*cos(y), [x, y], at=(2, 1))", "family": "set6: S11", "intent": "evaluate", "split": "set6", "text": "whats x cube times cosine y if x=2 and y=1"}
+{"explicit": "map_eval(x**3*cos(y), [x, y], at=(2, 1))", "family": "set6: S11", "intent": "evaluate", "split": "set6", "text": "substitute x=2 y=1 into x^3*cos(y)"}
+{"explicit": "map_eval(x**3*cos(y), [x, y], at=(2, 1))", "family": "set6: S11", "intent": "evaluate", "split": "set6", "text": "x^3 cos(y) at x=2 y=1"}
+{"explicit": "map_eval(x**3*cos(y), [x, y], at=(2, 1))", "family": "set6: S11", "intent": "evaluate", "split": "set6", "text": "plug x=2 and y=1 into x cubed times cosine of y"}
+{"explicit": "map_eval(x**3*cos(y), [x, y], at=(2, 1))", "family": "set6: S11", "intent": "evaluate", "split": "set6", "text": "eval x^3*cos(y) for x=2, y=1"}
+{"explicit": "map_eval(x**3*cos(y), [x, y], at=(2, 1))", "family": "set6: S11", "intent": "evaluate", "split": "set6", "text": "what do i get for x cubed cos y at (2, 1)"}
+{"explicit": "map_eval(exp(-2*x), [x], at=(0.25))", "family": "set6: S12", "intent": "evaluate", "split": "set6", "text": "e raised to negative twice x when x is .25"}
+{"explicit": "map_eval(exp(-2*x), [x], at=(0.25))", "family": "set6: S12", "intent": "evaluate", "split": "set6", "text": "eval exp(-2*x) at a quarter"}
+{"explicit": "map_eval(exp(-2*x), [x], at=(0.25))", "family": "set6: S12", "intent": "evaluate", "split": "set6", "text": "whats e to the minus 2 times x with x=.25 all in the exponent"}
+{"explicit": "map_eval(exp(-2*x), [x], at=(0.25))", "family": "set6: S12", "intent": "evaluate", "split": "set6", "text": "calculate exponential of negative two x at x=.25"}
+{"explicit": "map_eval(exp(-2*x), [x], at=(0.25))", "family": "set6: S12", "intent": "evaluate", "split": "set6", "text": "plug .25 into e raised to the power of -2x"}
+{"explicit": "map_eval(exp(-2*x), [x], at=(0.25))", "family": "set6: S12", "intent": "evaluate", "split": "set6", "text": "evaluate exp of minus twice x when x is one fourth"}
+{"explicit": "map_eval(exp(-2*x), [x], at=(0.25))", "family": "set6: S12", "intent": "evaluate", "split": "set6", "text": "e to the power negative 2*x at x=0.25"}
+{"explicit": "map_eval(exp(-2*x), [x], at=(0.25))", "family": "set6: S12", "intent": "evaluate", "split": "set6", "text": "whats e to the negitive of two times x if x is a quarter"}
+{"explicit": "map_eval(exp(-2*x), [x], at=(0.25))", "family": "set6: S12", "intent": "evaluate", "split": "set6", "text": "e^-2x at x=0.25"}
+{"explicit": "map_eval(exp(-2*x), [x], at=(0.25))", "family": "set6: S12", "intent": "evaluate", "split": "set6", "text": "evaluate exp(-2*x) when x is .25"}
+{"explicit": "map_eval(exp(-2*x), [x], at=(0.25))", "family": "set6: S12", "intent": "evaluate", "split": "set6", "text": "e to the minus 2x for x = 0.25"}
+{"explicit": "map_eval(exp(-2*x), [x], at=(0.25))", "family": "set6: S12", "intent": "evaluate", "split": "set6", "text": "plug 0.25 into e^(-2x)"}
+{"explicit": "map_eval(x + y + z, [x, y, z], at=(2, 3, 4))", "family": "set6: S13", "intent": "evaluate", "split": "set6", "text": "add x y and z with values 2 3 4 respectively"}
+{"explicit": "map_eval(x + y + z, [x, y, z], at=(2, 3, 4))", "family": "set6: S13", "intent": "evaluate", "split": "set6", "text": "eval x plus y plus z at 2,3,4"}
+{"explicit": "map_eval(x + y + z, [x, y, z], at=(2, 3, 4))", "family": "set6: S13", "intent": "evaluate", "split": "set6", "text": "whats the sum of xyz where x=2 y=3 z=4"}
+{"explicit": "map_eval(x + y + z, [x, y, z], at=(2, 3, 4))", "family": "set6: S13", "intent": "evaluate", "split": "set6", "text": "calculate x+y+z at the point 2 3 4"}
+{"explicit": "map_eval(x + y + z, [x, y, z], at=(2, 3, 4))", "family": "set6: S13", "intent": "evaluate", "split": "set6", "text": "add together x y z when they are two three four"}
+{"explicit": "map_eval(x + y + z, [x, y, z], at=(2, 3, 4))", "family": "set6: S13", "intent": "evaluate", "split": "set6", "text": "plug 2 3 and 4 into x plus y plus z respectively"}
+{"explicit": "map_eval(x + y + z, [x, y, z], at=(2, 3, 4))", "family": "set6: S13", "intent": "evaluate", "split": "set6", "text": "find the value of x+y+z if x is 2 y is 3 z is 4"}
+{"explicit": "map_eval(x + y + z, [x, y, z], at=(2, 3, 4))", "family": "set6: S13", "intent": "evaluate", "split": "set6", "text": "sum the three variables x=2 y=3 z=4"}
+{"explicit": "map_eval(x + y + z, [x, y, z], at=(2, 3, 4))", "family": "set6: S13", "intent": "evaluate", "split": "set6", "text": "x+y+z at 2,3,4"}
+{"explicit": "map_eval(x + y + z, [x, y, z], at=(2, 3, 4))", "family": "set6: S13", "intent": "evaluate", "split": "set6", "text": "sum of x y and z when x=2 y=3 z=4"}
+{"explicit": "map_eval(x + y + z, [x, y, z], at=(2, 3, 4))", "family": "set6: S13", "intent": "evaluate", "split": "set6", "text": "eval x + y + z at point (2, 3, 4)"}
+{"explicit": "map_eval(x + y + z, [x, y, z], at=(2, 3, 4))", "family": "set6: S13", "intent": "evaluate", "split": "set6", "text": "add x, y, z at (2,3,4)"}
+{"explicit": "map_eval(y**2, [y], grid=[y=0:2:4])", "family": "set6: S14", "intent": "evaluate", "split": "set6", "text": "evaluate y squared at 4 evenly spaced points from 0 to 2"}
+{"explicit": "map_eval(y**2, [y], grid=[y=0:2:4])", "family": "set6: S14", "intent": "evaluate", "split": "set6", "text": "give me four uniform samples of y^2 between zero and two including endpoints"}
+{"explicit": "map_eval(y**2, [y], grid=[y=0:2:4])", "family": "set6: S14", "intent": "evaluate", "split": "set6", "text": "calc y squared over 0 through 2 using 4 points equally spaced"}
+{"explicit": "map_eval(y**2, [y], grid=[y=0:2:4])", "family": "set6: S14", "intent": "evaluate", "split": "set6", "text": "sample y^2 four times from y=0 to y=2 including both ends"}
+{"explicit": "map_eval(y**2, [y], grid=[y=0:2:4])", "family": "set6: S14", "intent": "evaluate", "split": "set6", "text": "evaluate y squred on four equaly spaced values from 0 to 2"}
+{"explicit": "map_eval(y**2, [y], grid=[y=0:2:4])", "family": "set6: S14", "intent": "evaluate", "split": "set6", "text": "give me 4 evenly distributed evaluations of y squared starting at zero ending at two"}
+{"explicit": "map_eval(y**2, [y], grid=[y=0:2:4])", "family": "set6: S14", "intent": "evaluate", "split": "set6", "text": "calculate y^2 at 4 uniform positions in the closed interval 0 to 2"}
+{"explicit": "map_eval(y**2, [y], grid=[y=0:2:4])", "family": "set6: S14", "intent": "evaluate", "split": "set6", "text": "square four equally spaced y values between 0 and 2 inclusive"}
+{"explicit": "map_eval(y**2, [y], grid=[y=0:2:4])", "family": "set6: S14", "intent": "evaluate", "split": "set6", "text": "y^2 at 4 evenly spaced pts from 0 to 2"}
+{"explicit": "map_eval(y**2, [y], grid=[y=0:2:4])", "family": "set6: S14", "intent": "evaluate", "split": "set6", "text": "square y on a 4 point uniform grid over [0, 2]"}
+{"explicit": "map_eval(y**2, [y], grid=[y=0:2:4])", "family": "set6: S14", "intent": "evaluate", "split": "set6", "text": "linspace 0 to 2 with 4 points and compute y squared"}
+{"explicit": "map_eval(y**2, [y], grid=[y=0:2:4])", "family": "set6: S14", "intent": "evaluate", "split": "set6", "text": "give me y^2 for 4 equally spaced y values between 0 and 2 inclusive"}
+{"explicit": "map_eval(1/(x + 1), [x], at=(4))", "family": "set6: S15", "intent": "evaluate", "split": "set6", "text": "evaluate one over the quantity x plus one at x4"}
+{"explicit": "map_eval(1/(x + 1), [x], at=(4))", "family": "set6: S15", "intent": "evaluate", "split": "set6", "text": "reciprocal of x+1 when x is 4"}
+{"explicit": "map_eval(1/(x + 1), [x], at=(4))", "family": "set6: S15", "intent": "evaluate", "split": "set6", "text": "plug four into 1/(x+1)"}
+{"explicit": "map_eval(1/(x + 1), [x], at=(4))", "family": "set6: S15", "intent": "evaluate", "split": "set6", "text": "whats 1 divided by the sum of x and 1 when x equals 4"}
+{"explicit": "map_eval(1/(x + 1), [x], at=(4))", "family": "set6: S15", "intent": "evaluate", "split": "set6", "text": "calculate the inverse of the quantity x plus one at x=4"}
+{"explicit": "map_eval(1/(x + 1), [x], at=(4))", "family": "set6: S15", "intent": "evaluate", "split": "set6", "text": "eval one over x plus one with both terms in denominator x=4"}
+{"explicit": "map_eval(1/(x + 1), [x], at=(4))", "family": "set6: S15", "intent": "evaluate", "split": "set6", "text": "find 1/(x plus one) at four"}
+{"explicit": "map_eval(1/(x + 1), [x], at=(4))", "family": "set6: S15", "intent": "evaluate", "split": "set6", "text": "whats the reciprical of x+1 if x is four"}
+{"explicit": "map_eval(1/(x + 1), [x], at=(4))", "family": "set6: S15", "intent": "evaluate", "split": "set6", "text": "1 over (x+1) at x=4"}
+{"explicit": "map_eval(1/(x + 1), [x], at=(4))", "family": "set6: S15", "intent": "evaluate", "split": "set6", "text": "eval 1/(x + 1) when x is 4"}
+{"explicit": "map_eval(1/(x + 1), [x], at=(4))", "family": "set6: S15", "intent": "evaluate", "split": "set6", "text": "reciprocal of x plus 1 for x=4"}
+{"explicit": "map_eval(1/(x + 1), [x], at=(4))", "family": "set6: S15", "intent": "evaluate", "split": "set6", "text": "plug x=4 into (x+1)^-1"}
+{"explicit": "integrate_nd(x**3, [x=1:3])", "family": "set6: S16", "intent": "integrate", "split": "set6", "text": "integrate x cubed from 1 to 3"}
+{"explicit": "integrate_nd(x**3, [x=1:3])", "family": "set6: S16", "intent": "integrate", "split": "set6", "text": "int x to the third frm one to three"}
+{"explicit": "integrate_nd(x**3, [x=1:3])", "family": "set6: S16", "intent": "integrate", "split": "set6", "text": "area under x^3 between 1 and 3"}
+{"explicit": "integrate_nd(x**3, [x=1:3])", "family": "set6: S16", "intent": "integrate", "split": "set6", "text": "calculate definite integral of x cubed with bounds 1 and 3"}
+{"explicit": "integrate_nd(x**3, [x=1:3])", "family": "set6: S16", "intent": "integrate", "split": "set6", "text": "integrate x cube dx starting at 1 ending at 3"}
+{"explicit": "integrate_nd(x**3, [x=1:3])", "family": "set6: S16", "intent": "integrate", "split": "set6", "text": "find the integral of x to the power three from one thru three"}
+{"explicit": "integrate_nd(x**3, [x=1:3])", "family": "set6: S16", "intent": "integrate", "split": "set6", "text": "intergrate x cubed over x=1 to x=3"}
+{"explicit": "integrate_nd(x**3, [x=1:3])", "family": "set6: S16", "intent": "integrate", "split": "set6", "text": "whats the accumulated area under x cubed from 1 till 3"}
+{"explicit": "integrate_nd(x**3, [x=1:3])", "family": "set6: S16", "intent": "integrate", "split": "set6", "text": "integrate x^3 from 1 to 3"}
+{"explicit": "integrate_nd(x**3, [x=1:3])", "family": "set6: S16", "intent": "integrate", "split": "set6", "text": "definite integral of x cubed dx on [1,3]"}
+{"explicit": "integrate_nd(x**3, [x=1:3])", "family": "set6: S16", "intent": "integrate", "split": "set6", "text": "area under x^3 between 1 and 3"}
+{"explicit": "integrate_nd(x**3, [x=1:3])", "family": "set6: S16", "intent": "integrate", "split": "set6", "text": "int_1^3 x^3 dx pls"}
+{"explicit": "integrate_nd(cos(x), [x=0:pi/2])", "family": "set6: S17", "intent": "integrate", "split": "set6", "text": "integrate cosine x from zero to half pi"}
+{"explicit": "integrate_nd(cos(x), [x=0:pi/2])", "family": "set6: S17", "intent": "integrate", "split": "set6", "text": "int cos(x) from 0 to pi/2"}
+{"explicit": "integrate_nd(cos(x), [x=0:pi/2])", "family": "set6: S17", "intent": "integrate", "split": "set6", "text": "area under cos of x between zero and pi over 2"}
+{"explicit": "integrate_nd(cos(x), [x=0:pi/2])", "family": "set6: S17", "intent": "integrate", "split": "set6", "text": "calculate integral of cosine x with upper bound pi divided by two and lower bound zero"}
+{"explicit": "integrate_nd(cos(x), [x=0:pi/2])", "family": "set6: S17", "intent": "integrate", "split": "set6", "text": "intergrate cos(x) between 0 and half of pi"}
+{"explicit": "integrate_nd(cos(x), [x=0:pi/2])", "family": "set6: S17", "intent": "integrate", "split": "set6", "text": "int cosine of x dx 0 thru pi/2"}
+{"explicit": "integrate_nd(cos(x), [x=0:pi/2])", "family": "set6: S17", "intent": "integrate", "split": "set6", "text": "find the definite integral of cos x starting at zero ending at half pi"}
+{"explicit": "integrate_nd(cos(x), [x=0:pi/2])", "family": "set6: S17", "intent": "integrate", "split": "set6", "text": "integrate cosine with respect to x from 0 to one half pi"}
+{"explicit": "integrate_nd(cos(x), [x=0:pi/2])", "family": "set6: S17", "intent": "integrate", "split": "set6", "text": "integral of cos x from 0 to pi/2"}
+{"explicit": "integrate_nd(cos(x), [x=0:pi/2])", "family": "set6: S17", "intent": "integrate", "split": "set6", "text": "integrate cosine of x over [0, pi/2]"}
+{"explicit": "integrate_nd(cos(x), [x=0:pi/2])", "family": "set6: S17", "intent": "integrate", "split": "set6", "text": "area under cos(x) from x=0 to x=pi/2"}
+{"explicit": "integrate_nd(cos(x), [x=0:pi/2])", "family": "set6: S17", "intent": "integrate", "split": "set6", "text": "def integral cos(x) dx bounds 0 to half pi"}
+{"explicit": "integrate_nd(exp(-x), [x=0:2])", "family": "set6: S18", "intent": "integrate", "split": "set6", "text": "integrate e to the negative x from 0 to 2"}
+{"explicit": "integrate_nd(exp(-x), [x=0:2])", "family": "set6: S18", "intent": "integrate", "split": "set6", "text": "int exp(-x) frm zero to two"}
+{"explicit": "integrate_nd(exp(-x), [x=0:2])", "family": "set6: S18", "intent": "integrate", "split": "set6", "text": "whats the area under e raised to minus x between 0 and 2"}
+{"explicit": "integrate_nd(exp(-x), [x=0:2])", "family": "set6: S18", "intent": "integrate", "split": "set6", "text": "calculate integral of exponential of negative x over 0 to 2"}
+{"explicit": "integrate_nd(exp(-x), [x=0:2])", "family": "set6: S18", "intent": "integrate", "split": "set6", "text": "integrate e to the neg x dx 0 thru 2"}
+{"explicit": "integrate_nd(exp(-x), [x=0:2])", "family": "set6: S18", "intent": "integrate", "split": "set6", "text": "find definite int of e to the minux x with bounds 0 and 2"}
+{"explicit": "integrate_nd(exp(-x), [x=0:2])", "family": "set6: S18", "intent": "integrate", "split": "set6", "text": "integrate exp of negative x starting at zero ending at two"}
+{"explicit": "integrate_nd(exp(-x), [x=0:2])", "family": "set6: S18", "intent": "integrate", "split": "set6", "text": "how much area is under e^-x between x=0 and x=2"}
+{"explicit": "integrate_nd(exp(-x), [x=0:2])", "family": "set6: S18", "intent": "integrate", "split": "set6", "text": "integrate e^(-x) from 0 to 2"}
+{"explicit": "integrate_nd(exp(-x), [x=0:2])", "family": "set6: S18", "intent": "integrate", "split": "set6", "text": "definite integral of exp(-x) dx on [0, 2]"}
+{"explicit": "integrate_nd(exp(-x), [x=0:2])", "family": "set6: S18", "intent": "integrate", "split": "set6", "text": "compute int_0^2 e to the minus x dx"}
+{"explicit": "integrate_nd(exp(-x), [x=0:2])", "family": "set6: S18", "intent": "integrate", "split": "set6", "text": "area under e^-x between 0 and 2"}
+{"explicit": "integrate_nd(x + y, [x=0:2, y=0:1])", "family": "set6: S19", "intent": "integrate", "split": "set6", "text": "double integrate x plus y where x goes 0 to 2 y goes 0 to 1"}
+{"explicit": "integrate_nd(x + y, [x=0:2, y=0:1])", "family": "set6: S19", "intent": "integrate", "split": "set6", "text": "dbl int x+y x0-2 y0-1"}
+{"explicit": "integrate_nd(x + y, [x=0:2, y=0:1])", "family": "set6: S19", "intent": "integrate", "split": "set6", "text": "integrate the sum of x and y over x between 0 and 2 and y between 0 and 1"}
+{"explicit": "integrate_nd(x + y, [x=0:2, y=0:1])", "family": "set6: S19", "intent": "integrate", "split": "set6", "text": "find volume under z=x+y for x from zero to two y from zero to one"}
+{"explicit": "integrate_nd(x + y, [x=0:2, y=0:1])", "family": "set6: S19", "intent": "integrate", "split": "set6", "text": "calc 2d integral of x+y with x bounds 0,2 and y bounds 0,1"}
+{"explicit": "integrate_nd(x + y, [x=0:2, y=0:1])", "family": "set6: S19", "intent": "integrate", "split": "set6", "text": "integrate x plus y over rectangle x=0 thru 2 and y=0 thru 1"}
+{"explicit": "integrate_nd(x + y, [x=0:2, y=0:1])", "family": "set6: S19", "intent": "integrate", "split": "set6", "text": "find double intergral of x+y both lower bounds 0 upper x is 2 upper y is 1"}
+{"explicit": "integrate_nd(x + y, [x=0:2, y=0:1])", "family": "set6: S19", "intent": "integrate", "split": "set6", "text": "integrate x+y with respect to both variables x 0 to 2 y 0 to 1"}
+{"explicit": "integrate_nd(x + y, [x=0:2, y=0:1])", "family": "set6: S19", "intent": "integrate", "split": "set6", "text": "double integral of x+y for x in [0,2] and y in [0,1]"}
+{"explicit": "integrate_nd(x + y, [x=0:2, y=0:1])", "family": "set6: S19", "intent": "integrate", "split": "set6", "text": "integrate (x + y) dx dy over x=0..2, y=0..1"}
+{"explicit": "integrate_nd(x + y, [x=0:2, y=0:1])", "family": "set6: S19", "intent": "integrate", "split": "set6", "text": "2d integral of x plus y on rectangle 0<=x<=2, 0<=y<=1"}
+{"explicit": "integrate_nd(x + y, [x=0:2, y=0:1])", "family": "set6: S19", "intent": "integrate", "split": "set6", "text": "double int of (x+y) with x from 0 to 2 and y from 0 to 1"}
+{"explicit": "integrate_nd(x**2*y, [x=0:1, y=0:3])", "family": "set6: S20", "intent": "integrate", "split": "set6", "text": "double integral of x squared times y x from 0 to 1 y from 0 to 3"}
+{"explicit": "integrate_nd(x**2*y, [x=0:1, y=0:3])", "family": "set6: S20", "intent": "integrate", "split": "set6", "text": "dbl integrate x^2*y over x0-1 y0-3"}
+{"explicit": "integrate_nd(x**2*y, [x=0:1, y=0:3])", "family": "set6: S20", "intent": "integrate", "split": "set6", "text": "find volume under x squared multiplied by y on x between zero and one y between zero and three"}
+{"explicit": "integrate_nd(x**2*y, [x=0:1, y=0:3])", "family": "set6: S20", "intent": "integrate", "split": "set6", "text": "calc integral in two dimensions of x^2 times y where x ranges 0 to 1 and y ranges 0 to 3"}
+{"explicit": "integrate_nd(x**2*y, [x=0:1, y=0:3])", "family": "set6: S20", "intent": "integrate", "split": "set6", "text": "integrate x squred times y wrt x and y bounds x=0,1 y=0,3"}
+{"explicit": "integrate_nd(x**2*y, [x=0:1, y=0:3])", "family": "set6: S20", "intent": "integrate", "split": "set6", "text": "evaluate the double int of x squared y over rectangle x 0 to 1 y 0 to 3"}
+{"explicit": "integrate_nd(x**2*y, [x=0:1, y=0:3])", "family": "set6: S20", "intent": "integrate", "split": "set6", "text": "double integrate product of x squared and y with both starting at zero x ends at one y ends at three"}
+{"explicit": "integrate_nd(x**2*y, [x=0:1, y=0:3])", "family": "set6: S20", "intent": "integrate", "split": "set6", "text": "int x^2*y over x from zero to one and y from zero thru three"}
+{"explicit": "integrate_nd(x**2*y, [x=0:1, y=0:3])", "family": "set6: S20", "intent": "integrate", "split": "set6", "text": "double integral of x^2*y over [0,1]x[0,3]"}
+{"explicit": "integrate_nd(x**2*y, [x=0:1, y=0:3])", "family": "set6: S20", "intent": "integrate", "split": "set6", "text": "integrate x squared times y for x from 0 to 1 and y from 0 to 3"}
+{"explicit": "integrate_nd(x**2*y, [x=0:1, y=0:3])", "family": "set6: S20", "intent": "integrate", "split": "set6", "text": "2d integral of x^2 y on 0<=x<=1, 0<=y<=3"}
+{"explicit": "integrate_nd(x**2*y, [x=0:1, y=0:3])", "family": "set6: S20", "intent": "integrate", "split": "set6", "text": "double int x^2*y dx dy bounds x=0..1 y=0..3"}
+{"explicit": "integrate_nd(x + y + z, [x=0:2, y=0:2, z=0:2])", "family": "set6: S21", "intent": "integrate", "split": "set6", "text": "triple integrate x+y+z all three variables from 0 to 2"}
+{"explicit": "integrate_nd(x + y + z, [x=0:2, y=0:2, z=0:2])", "family": "set6: S21", "intent": "integrate", "split": "set6", "text": "triple int of x plus y plus z where x y z each go zero to two"}
+{"explicit": "integrate_nd(x + y + z, [x=0:2, y=0:2, z=0:2])", "family": "set6: S21", "intent": "integrate", "split": "set6", "text": "integrate the sum of xyz variables over x0-2 y0-2 z0-2"}
+{"explicit": "integrate_nd(x + y + z, [x=0:2, y=0:2, z=0:2])", "family": "set6: S21", "intent": "integrate", "split": "set6", "text": "calculate 3d integral of x+y+z with identical limits 0 and 2 on all axes"}
+{"explicit": "integrate_nd(x + y + z, [x=0:2, y=0:2, z=0:2])", "family": "set6: S21", "intent": "integrate", "split": "set6", "text": "integrate x plus y plus z over the cube defined by x y and z between zero and two"}
+{"explicit": "integrate_nd(x + y + z, [x=0:2, y=0:2, z=0:2])", "family": "set6: S21", "intent": "integrate", "split": "set6", "text": "trple integral of x+y+z from 0 to 2 for every variable"}
+{"explicit": "integrate_nd(x + y + z, [x=0:2, y=0:2, z=0:2])", "family": "set6: S21", "intent": "integrate", "split": "set6", "text": "find the volume integral of x+y+z over the region 0 to 2 in x y and z"}
+{"explicit": null, "family": "set6: S21 held", "intent": "ambiguous", "split": "set6", "text": "integrate x+y+z over a cube with side length 2"}
+{"explicit": "integrate_nd(x + y + z, [x=0:2, y=0:2, z=0:2])", "family": "set6: S21", "intent": "integrate", "split": "set6", "text": "triple integral of x+y+z over [0,2]^3"}
+{"explicit": "integrate_nd(x + y + z, [x=0:2, y=0:2, z=0:2])", "family": "set6: S21", "intent": "integrate", "split": "set6", "text": "integrate (x + y + z) for x, y, z all from 0 to 2"}
+{"explicit": "integrate_nd(x + y + z, [x=0:2, y=0:2, z=0:2])", "family": "set6: S21", "intent": "integrate", "split": "set6", "text": "3d integral of x plus y plus z on cube 0<=x,y,z<=2"}
+{"explicit": "integrate_nd(x + y + z, [x=0:2, y=0:2, z=0:2])", "family": "set6: S21", "intent": "integrate", "split": "set6", "text": "triple int of (x+y+z) over the 2x2x2 box from 0 to 2"}
+{"explicit": "integrate_nd(x/(x**2 + 1), [x=0:1])", "family": "set6: S22", "intent": "integrate", "split": "set6", "text": "integrate x divided by the quantity one plus x squared from zero to one"}
+{"explicit": "integrate_nd(x/(x**2 + 1), [x=0:1])", "family": "set6: S22", "intent": "integrate", "split": "set6", "text": "int x/(1+x^2) frm 0 to 1"}
+{"explicit": "integrate_nd(x/(x**2 + 1), [x=0:1])", "family": "set6: S22", "intent": "integrate", "split": "set6", "text": "find area under x over the sum of 1 and x squared between 0 and 1"}
+{"explicit": "integrate_nd(x/(x**2 + 1), [x=0:1])", "family": "set6: S22", "intent": "integrate", "split": "set6", "text": "calculate the integral with numerator x denominator 1+x^2 bounds zero and one"}
+{"explicit": "integrate_nd(x/(x**2 + 1), [x=0:1])", "family": "set6: S22", "intent": "integrate", "split": "set6", "text": "integrate x over (one plus x squared) from 0 thru 1"}
+{"explicit": "integrate_nd(x/(x**2 + 1), [x=0:1])", "family": "set6: S22", "intent": "integrate", "split": "set6", "text": "whats definite int of x/(1+x squared) from 0 to 1"}
+{"explicit": "integrate_nd(x/(x**2 + 1), [x=0:1])", "family": "set6: S22", "intent": "integrate", "split": "set6", "text": "intergrate the fraction x divided by the quantity 1 plus x^2 with x going 0 to 1"}
+{"explicit": "integrate_nd(x/(x**2 + 1), [x=0:1])", "family": "set6: S22", "intent": "integrate", "split": "set6", "text": "integral of x/(1+x^2) dx lower 0 upper 1"}
+{"explicit": "integrate_nd(x/(x**2 + 1), [x=0:1])", "family": "set6: S22", "intent": "integrate", "split": "set6", "text": "integrate x/(1+x^2) from 0 to 1"}
+{"explicit": "integrate_nd(x/(x**2 + 1), [x=0:1])", "family": "set6: S22", "intent": "integrate", "split": "set6", "text": "def integral of x over (1 + x squared) dx on [0,1]"}
+{"explicit": "integrate_nd(x/(x**2 + 1), [x=0:1])", "family": "set6: S22", "intent": "integrate", "split": "set6", "text": "int_0^1 x/(1+x^2) dx"}
+{"explicit": "integrate_nd(x/(x**2 + 1), [x=0:1])", "family": "set6: S22", "intent": "integrate", "split": "set6", "text": "area under x/(1+x^2) between x=0 and x=1"}
+{"explicit": "integrate_nd(sqrt(1 - x**2), [x=-1:1])", "family": "set6: S23", "intent": "integrate", "split": "set6", "text": "integrate square root of the quantity one minus x squared from -1 to 1"}
+{"explicit": "integrate_nd(sqrt(1 - x**2), [x=-1:1])", "family": "set6: S23", "intent": "integrate", "split": "set6", "text": "int sqrt(1-x^2) frm negative one to one"}
+{"explicit": "integrate_nd(sqrt(1 - x**2), [x=-1:1])", "family": "set6: S23", "intent": "integrate", "split": "set6", "text": "find area under root of 1 minus x squared all inside the root from -1 to 1"}
+{"explicit": "integrate_nd(sqrt(1 - x**2), [x=-1:1])", "family": "set6: S23", "intent": "integrate", "split": "set6", "text": "calculate integral of (1-x^2) raised to .5 between minus one and one"}
+{"explicit": "integrate_nd(sqrt(1 - x**2), [x=-1:1])", "family": "set6: S23", "intent": "integrate", "split": "set6", "text": "intergrate sqrt of (1-x squared) x goes -1 thru 1"}
+{"explicit": "integrate_nd(sqrt(1 - x**2), [x=-1:1])", "family": "set6: S23", "intent": "integrate", "split": "set6", "text": "evaluate definite integral of the square root of one minus x squared lower -1 upper 1"}
+{"explicit": null, "family": "set6: S23 held", "intent": "ambiguous", "split": "set6", "text": "find the area under the upper half of a unit circle"}
+{"explicit": null, "family": "set6: S23 held", "intent": "ambiguous", "split": "set6", "text": "integrate the upper semicircle of radius one from negative one to one"}
+{"explicit": "integrate_nd(sqrt(1 - x**2), [x=-1:1])", "family": "set6: S23", "intent": "integrate", "split": "set6", "text": "integrate sqrt(1-x^2) from -1 to 1"}
+{"explicit": "integrate_nd(sqrt(1 - x**2), [x=-1:1])", "family": "set6: S23", "intent": "integrate", "split": "set6", "text": "integral of square root of (1 minus x squared) dx between -1 and 1"}
+{"explicit": "integrate_nd(sqrt(1 - x**2), [x=-1:1])", "family": "set6: S23", "intent": "integrate", "split": "set6", "text": "compute int_-1^1 sqrt(1 - x^2) dx"}
+{"explicit": "integrate_nd(sqrt(1 - x**2), [x=-1:1])", "family": "set6: S23", "intent": "integrate", "split": "set6", "text": "area under (1-x^2)^0.5 on [-1, 1]"}
+{"explicit": "line_integral((y, -x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "set6: S24", "intent": "line", "split": "set6", "text": "calculate circulation of field y,-x along r(t)=(cos(t),sin(t)) t=0 to 2pi"}
+{"explicit": "line_integral((y, -x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "set6: S24", "intent": "line", "split": "set6", "text": "line integrate F with components y and negative x along x=cos(t) y=sin(t) for t from zero to two pi"}
+{"explicit": "line_integral((y, -x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "set6: S24", "intent": "line", "split": "set6", "text": "whats work done by field (y,-x) on the path cos(t),sin(t) t goes 0 thru 2pi"}
+{"explicit": "line_integral((y, -x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "set6: S24", "intent": "line", "split": "set6", "text": "vector line int of y comma minus x along r=(cos t,sin t) bounds t=0,2pi"}
+{"explicit": "line_integral((y, -x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "set6: S24", "intent": "line", "split": "set6", "text": "find closed line integral of F=(y,-x) around path x cosine t and y sine t from 0 to two pi"}
+{"explicit": "line_integral((y, -x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "set6: S24", "intent": "line", "split": "set6", "text": "calc circulation of y i minus x j along x=cos(t), y=sin(t) t between zero and 2pi"}
+{"explicit": null, "family": "set6: S24 held", "intent": "ambiguous", "split": "set6", "text": "find circulation of y,-x around the unit circle counterclockwise"}
+{"explicit": null, "family": "set6: S24 held", "intent": "ambiguous", "split": "set6", "text": "whats the work done by F=(y,-x) going ccw around a circle of radius 1 centered at zero"}
+{"explicit": "line_integral((y, -x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "set6: S24", "intent": "line", "split": "set6", "text": "line integral of (y, -x) dot dr around r(t)=(cos t, sin t) t=0..2pi"}
+{"explicit": "line_integral((y, -x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "set6: S24", "intent": "line", "split": "set6", "text": "circulation of F=(y,-x) along r(t)=(cos(t),sin(t)) for t from 0 to 2pi"}
+{"explicit": "line_integral((y, -x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "set6: S24", "intent": "line", "split": "set6", "text": "closed path integral of (y, -x) dot dr over r(t)=(cos t, sin t), 0<=t<=2pi"}
+{"explicit": "line_integral((y, -x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "set6: S24", "intent": "line", "split": "set6", "text": "compute work done by (y, -x) around (cos t, sin t) from t=0 to 2pi"}
+{"explicit": "line_integral(x + y, curve=(t, 2*t), t=0:1)", "family": "set6: S25", "intent": "line", "split": "set6", "text": "scalar line integral of x plus y along r(t)=(t,2*t) t from 0 to 1"}
+{"explicit": "line_integral(x + y, curve=(t, 2*t), t=0:1)", "family": "set6: S25", "intent": "line", "split": "set6", "text": "integrate x+y wrt arc length where x=t y=2t and t goes zero to one"}
+{"explicit": "line_integral(x + y, curve=(t, 2*t), t=0:1)", "family": "set6: S25", "intent": "line", "split": "set6", "text": "calc line int x+y ds along t comma twice t for t between 0 and 1"}
+{"explicit": "line_integral(x + y, curve=(t, 2*t), t=0:1)", "family": "set6: S25", "intent": "line", "split": "set6", "text": "find scalar line intergral of x+y using path x=t y=2*t from t=0 thru t=1"}
+{"explicit": "line_integral(x + y, curve=(t, 2*t), t=0:1)", "family": "set6: S25", "intent": "line", "split": "set6", "text": "integrate the sum of x and y over arc length with parametrization (t,2*t) starting at t=0 ending at t=1"}
+{"explicit": "line_integral(x + y, curve=(t, 2*t), t=0:1)", "family": "set6: S25", "intent": "line", "split": "set6", "text": "line integral of x+y ds r=(t,2t) t bounds zero and one"}
+{"explicit": null, "family": "set6: S25 held", "intent": "ambiguous", "split": "set6", "text": "find scalar line integral of x+y along the straight line from (0,0) to (1,2)"}
+{"explicit": null, "family": "set6: S25 held", "intent": "ambiguous", "split": "set6", "text": "integrate x+y along the line y=2x from the origin to the point 1,2"}
+{"explicit": "line_integral(x + y, curve=(t, 2*t), t=0:1)", "family": "set6: S25", "intent": "line", "split": "set6", "text": "scalar line integral of (x+y) along r(t)=(t, 2t) from t=0 to 1"}
+{"explicit": "line_integral(x + y, curve=(t, 2*t), t=0:1)", "family": "set6: S25", "intent": "line", "split": "set6", "text": "integrate x + y ds along line r(t) = (t, 2*t) for t in [0,1]"}
+{"explicit": "line_integral(x + y, curve=(t, 2*t), t=0:1)", "family": "set6: S25", "intent": "line", "split": "set6", "text": "path integral of x plus y over r(t)=(t, 2t), 0<=t<=1"}
+{"explicit": "line_integral(x + y, curve=(t, 2*t), t=0:1)", "family": "set6: S25", "intent": "line", "split": "set6", "text": "line int of (x+y) on curve (t, 2t) t=0..1"}
+{"explicit": "surface_flux((1, 0, 0), surface=(0, u, v), u=0:1, v=0:1)", "family": "set6: S26", "intent": "flux", "split": "set6", "text": "flux of field 1,0,0 thru surface r=(0,u,v) u and v both 0 to 1"}
+{"explicit": "surface_flux((1, 0, 0), surface=(0, u, v), u=0:1, v=0:1)", "family": "set6: S26", "intent": "flux", "split": "set6", "text": "find positive x directed flux of F=(1,0,0) through x=0 y=u z=v where u v range zero to one"}
+{"explicit": "surface_flux((1, 0, 0), surface=(0, u, v), u=0:1, v=0:1)", "family": "set6: S26", "intent": "flux", "split": "set6", "text": "calculate flux for vector one zero zero over parametrization (0,u,v) u0-1 v0-1"}
+{"explicit": "surface_flux((1, 0, 0), surface=(0, u, v), u=0:1, v=0:1)", "family": "set6: S26", "intent": "flux", "split": "set6", "text": "surface flux of constant field (1,0,0) where r(u,v)=(0,u,v) and both parameters go 0 to 1"}
+{"explicit": "surface_flux((1, 0, 0), surface=(0, u, v), u=0:1, v=0:1)", "family": "set6: S26", "intent": "flux", "split": "set6", "text": "calc flux thru surface with x=0 y=u z=v for field F=(1,0,0) u and v bounds 0,1"}
+{"explicit": "surface_flux((1, 0, 0), surface=(0, u, v), u=0:1, v=0:1)", "family": "set6: S26", "intent": "flux", "split": "set6", "text": "find flux of unit vector in x direction through r=(0,u,v) with u and v each between zero and one"}
+{"explicit": null, "family": "set6: S26 held", "intent": "ambiguous", "split": "set6", "text": "whats flux of field 1,0,0 through the unit square on the yz plane toward positive x"}
+{"explicit": null, "family": "set6: S26 held", "intent": "ambiguous", "split": "set6", "text": "calculate flux of a constant field (1,0,0) through a unit square on x=0 with normal pointing in positive x"}
+{"explicit": "surface_flux((1, 0, 0), surface=(0, u, v), u=0:1, v=0:1)", "family": "set6: S26", "intent": "flux", "split": "set6", "text": "flux of F=(1,0,0) thru r(u,v)=(0,u,v) for u,v in [0,1]"}
+{"explicit": "surface_flux((1, 0, 0), surface=(0, u, v), u=0:1, v=0:1)", "family": "set6: S26", "intent": "flux", "split": "set6", "text": "surface integral of (1, 0, 0) over r(u,v)=(0, u, v), u=0..1, v=0..1"}
+{"explicit": "surface_flux((1, 0, 0), surface=(0, u, v), u=0:1, v=0:1)", "family": "set6: S26", "intent": "flux", "split": "set6", "text": "compute flux of field (1,0,0) across patch r(u,v)=(0,u,v) with u,v from 0 to 1"}
+{"explicit": "surface_flux((1, 0, 0), surface=(0, u, v), u=0:1, v=0:1)", "family": "set6: S26", "intent": "flux", "split": "set6", "text": "flux of (1,0,0) through (0,u,v) on [0,1]x[0,1]"}
+{"explicit": "surface_flux((x, y, z), surface=(u, v, 1), u=0:2, v=0:2)", "family": "set6: S27", "intent": "flux", "split": "set6", "text": "flux of F=(x,y,z) thru r=(u,v,1) with u v both 0 to 2"}
+{"explicit": "surface_flux((x, y, z), surface=(u, v, 1), u=0:2, v=0:2)", "family": "set6: S27", "intent": "flux", "split": "set6", "text": "calc upward flux of vector x,y,z through x=u y=v z=1 where u and v go zero to two"}
+{"explicit": "surface_flux((x, y, z), surface=(u, v, 1), u=0:2, v=0:2)", "family": "set6: S27", "intent": "flux", "split": "set6", "text": "find flux of field x i plus y j plus z k over surface (u,v,1) u0-2 v0-2"}
+{"explicit": "surface_flux((x, y, z), surface=(u, v, 1), u=0:2, v=0:2)", "family": "set6: S27", "intent": "flux", "split": "set6", "text": "surface integral flux for F=(x,y,z) and parametrization u comma v comma one both parameters 0 thru 2"}
+{"explicit": "surface_flux((x, y, z), surface=(u, v, 1), u=0:2, v=0:2)", "family": "set6: S27", "intent": "flux", "split": "set6", "text": "whats flux thru r(u,v)=(u,v,1) for field x,y,z starting u v at zero ending both at 2"}
+{"explicit": "surface_flux((x, y, z), surface=(u, v, 1), u=0:2, v=0:2)", "family": "set6: S27", "intent": "flux", "split": "set6", "text": "calculate flux of xyz vector components through surface x=u y=v z=1 u and v limits zero and two normal up"}
+{"explicit": null, "family": "set6: S27 held", "intent": "ambiguous", "split": "set6", "text": "flux of field (x,y,z) through a square at z=1 with x and y ranging from 0 to 2 normal upwards"}
+{"explicit": null, "family": "set6: S27 held", "intent": "ambiguous", "split": "set6", "text": "find upward flux of F=(x,y,z) through the 2 by 2 square at height 1 in the first quadrant"}
+{"explicit": "surface_flux((x, y, z), surface=(u, v, 1), u=0:2, v=0:2)", "family": "set6: S27", "intent": "flux", "split": "set6", "text": "flux of F=(x,y,z) thru r(u,v)=(u,v,1) for u=0..2, v=0..2"}
+{"explicit": "surface_flux((x, y, z), surface=(u, v, 1), u=0:2, v=0:2)", "family": "set6: S27", "intent": "flux", "split": "set6", "text": "surface integral of (x, y, z) over r(u,v)=(u, v, 1) on [0,2]x[0,2]"}
+{"explicit": "surface_flux((x, y, z), surface=(u, v, 1), u=0:2, v=0:2)", "family": "set6: S27", "intent": "flux", "split": "set6", "text": "find flux of vector field (x,y,z) across plane patch (u,v,1) with u and v from 0 to 2"}
+{"explicit": "surface_flux((x, y, z), surface=(u, v, 1), u=0:2, v=0:2)", "family": "set6: S27", "intent": "flux", "split": "set6", "text": "flux of (x,y,z) through surface r(u,v)=(u,v,1), 0<=u<=2, 0<=v<=2"}
+{"explicit": "surface_flux((0, 0, z**2), surface=(u, v, 3), u=0:1, v=0:1)", "family": "set6: S28", "intent": "flux", "split": "set6", "text": "flux of field zero zero z squared thru surface r=(u,v,3) both u v from 0 to 1"}
+{"explicit": "surface_flux((0, 0, z**2), surface=(u, v, 3), u=0:1, v=0:1)", "family": "set6: S28", "intent": "flux", "split": "set6", "text": "calculate upward flux of F=(0,0,z^2) with x=u y=v z=3 and u v bounds 0,1"}
+{"explicit": "surface_flux((0, 0, z**2), surface=(u, v, 3), u=0:1, v=0:1)", "family": "set6: S28", "intent": "flux", "split": "set6", "text": "calc flux for vector 0,0,z squared through (u,v,3) where each parameter goes zero to one"}
+{"explicit": "surface_flux((0, 0, z**2), surface=(u, v, 3), u=0:1, v=0:1)", "family": "set6: S28", "intent": "flux", "split": "set6", "text": "find surface flux of F=(0,0,z^2) r(u,v)=(u,v,3) u and v are 0 thru 1"}
+{"explicit": "surface_flux((0, 0, z**2), surface=(u, v, 3), u=0:1, v=0:1)", "family": "set6: S28", "intent": "flux", "split": "set6", "text": "flux of z squared in the k direction over surface x=u y=v z=3 u0-1 v0-1"}
+{"explicit": "surface_flux((0, 0, z**2), surface=(u, v, 3), u=0:1, v=0:1)", "family": "set6: S28", "intent": "flux", "split": "set6", "text": "calculate the upward flux of field 0,0,z^2 using parametrization u comma v comma three and both parameters 0 to 1"}
+{"explicit": null, "family": "set6: S28 held", "intent": "ambiguous", "split": "set6", "text": "whats the upward flux of F=(0,0,z squared) through the unit square at z=3"}
+{"explicit": null, "family": "set6: S28 held", "intent": "ambiguous", "split": "set6", "text": "find flux of field zero zero z squared through a horizontal square at height three with upward normal and x y from 0 to 1"}
+{"explicit": "surface_flux((0, 0, z**2), surface=(u, v, 3), u=0:1, v=0:1)", "family": "set6: S28", "intent": "flux", "split": "set6", "text": "flux of F=(0,0,z^2) thru r(u,v)=(u,v,3) for u,v in [0,1]"}
+{"explicit": "surface_flux((0, 0, z**2), surface=(u, v, 3), u=0:1, v=0:1)", "family": "set6: S28", "intent": "flux", "split": "set6", "text": "surface integral of (0, 0, z^2) over r(u,v)=(u, v, 3), u=0..1, v=0..1"}
+{"explicit": "surface_flux((0, 0, z**2), surface=(u, v, 3), u=0:1, v=0:1)", "family": "set6: S28", "intent": "flux", "split": "set6", "text": "compute flux of (0,0,z squared) across r(u,v)=(u,v,3) on [0,1]x[0,1]"}
+{"explicit": "surface_flux((0, 0, z**2), surface=(u, v, 3), u=0:1, v=0:1)", "family": "set6: S28", "intent": "flux", "split": "set6", "text": "flux integral of (0,0,z^2) through surface (u,v,3) with u,v from 0 to 1"}
+{"explicit": "grad(x*y**2, [x, y], at=(2, 1))", "family": "set6: S29", "intent": "grad", "split": "set6", "text": "gradient of x times y squared at 2,1"}
+{"explicit": "grad(x*y**2, [x, y], at=(2, 1))", "family": "set6: S29", "intent": "grad", "split": "set6", "text": "calc grad x*y^2 where x=2 y=1"}
+{"explicit": "grad(x*y**2, [x, y], at=(2, 1))", "family": "set6: S29", "intent": "grad", "split": "set6", "text": "whats del of x multiplied by y squared at the point two one"}
+{"explicit": "grad(x*y**2, [x, y], at=(2, 1))", "family": "set6: S29", "intent": "grad", "split": "set6", "text": "find gradent of x times y squred when x is two and y is one"}
+{"explicit": "grad(x*y**2, [x, y], at=(2, 1))", "family": "set6: S29", "intent": "grad", "split": "set6", "text": "evaluate gradient of xy^2 at x2 y1"}
+{"explicit": "grad(x*y**2, [x, y], at=(2, 1))", "family": "set6: S29", "intent": "grad", "split": "set6", "text": "grad of the product of x and y squared at (2,1)"}
+{"explicit": "grad(x*y**2, [x, y], at=(2, 1))", "family": "set6: S29", "intent": "grad", "split": "set6", "text": "calculate gradient vector for x*y^2 evaluated at 2,1"}
+{"explicit": "grad(x*y**2, [x, y], at=(2, 1))", "family": "set6: S29", "intent": "grad", "split": "set6", "text": "find grad x times the square of y then evaluate at x=2 y=1"}
+{"explicit": "grad(x*y**2, [x, y], at=(2, 1))", "family": "set6: S29", "intent": "grad", "split": "set6", "text": "grad of x*y^2 at (2,1)"}
+{"explicit": "grad(x*y**2, [x, y], at=(2, 1))", "family": "set6: S29", "intent": "grad", "split": "set6", "text": "gradient of x times y squared evaluated at x=2, y=1"}
+{"explicit": "grad(x*y**2, [x, y], at=(2, 1))", "family": "set6: S29", "intent": "grad", "split": "set6", "text": "find nabla(x y^2) at point (2, 1)"}
+{"explicit": "grad(x*y**2, [x, y], at=(2, 1))", "family": "set6: S29", "intent": "grad", "split": "set6", "text": "partial derivatives vector of x*y^2 at (2,1)"}
+{"explicit": "grad(x + y + z, [x, y, z], at=(1, 1, 1))", "family": "set6: S30", "intent": "grad", "split": "set6", "text": "find gradient of x+y+z at 1,1,1"}
+{"explicit": "grad(x + y + z, [x, y, z], at=(1, 1, 1))", "family": "set6: S30", "intent": "grad", "split": "set6", "text": "whats grad of x plus y plus z at all ones"}
+{"explicit": "grad(x + y + z, [x, y, z], at=(1, 1, 1))", "family": "set6: S30", "intent": "grad", "split": "set6", "text": "evaluate gradient of the sum of x y z at the point one one one"}
+{"explicit": "grad(x + y + z, [x, y, z], at=(1, 1, 1))", "family": "set6: S30", "intent": "grad", "split": "set6", "text": "calc grad x+y+z x=y=z=1"}
+{"explicit": "grad(x + y + z, [x, y, z], at=(1, 1, 1))", "family": "set6: S30", "intent": "grad", "split": "set6", "text": "gradent of x plus y plus z where all three variables are 1"}
+{"explicit": "grad(x + y + z, [x, y, z], at=(1, 1, 1))", "family": "set6: S30", "intent": "grad", "split": "set6", "text": "calculate gradient vector for the sum x+y+z at (1,1,1)"}
+{"explicit": "grad(x + y + z, [x, y, z], at=(1, 1, 1))", "family": "set6: S30", "intent": "grad", "split": "set6", "text": "whats del of the scalar function x+y+z at x=1 y=1 z=1"}
+{"explicit": "grad(x + y + z, [x, y, z], at=(1, 1, 1))", "family": "set6: S30", "intent": "grad", "split": "set6", "text": "evaluate grad for x plus y plus z when each variable equals one"}
+{"explicit": "grad(x + y + z, [x, y, z], at=(1, 1, 1))", "family": "set6: S30", "intent": "grad", "split": "set6", "text": "grad of x+y+z at (1, 1, 1)"}
+{"explicit": "grad(x + y + z, [x, y, z], at=(1, 1, 1))", "family": "set6: S30", "intent": "grad", "split": "set6", "text": "gradient of (x + y + z) evaluated at (1,1,1)"}
+{"explicit": "grad(x + y + z, [x, y, z], at=(1, 1, 1))", "family": "set6: S30", "intent": "grad", "split": "set6", "text": "compute nabla(x + y + z) at x=1 y=1 z=1"}
+{"explicit": "grad(x + y + z, [x, y, z], at=(1, 1, 1))", "family": "set6: S30", "intent": "grad", "split": "set6", "text": "whats the gradient vector of x+y+z at point (1,1,1)"}
+{"explicit": "grad(sin(x), [x], at=(0.5))", "family": "set6: S31", "intent": "grad", "split": "set6", "text": "derivative of sine x at .5"}
+{"explicit": "grad(sin(x), [x], at=(0.5))", "family": "set6: S31", "intent": "grad", "split": "set6", "text": "whats the slope of sin(x) when x is one half"}
+{"explicit": "grad(sin(x), [x], at=(0.5))", "family": "set6: S31", "intent": "grad", "split": "set6", "text": "differentiate sin x and evaluate at x=.5"}
+{"explicit": "grad(sin(x), [x], at=(0.5))", "family": "set6: S31", "intent": "grad", "split": "set6", "text": "calc deriv of sine at x=0.5"}
+{"explicit": "grad(sin(x), [x], at=(0.5))", "family": "set6: S31", "intent": "grad", "split": "set6", "text": "find instantaneous slope of sine of x at x equals a half"}
+{"explicit": "grad(sin(x), [x], at=(0.5))", "family": "set6: S31", "intent": "grad", "split": "set6", "text": "evaluate derivative wrt x of sin(x) at point .5"}
+{"explicit": "grad(sin(x), [x], at=(0.5))", "family": "set6: S31", "intent": "grad", "split": "set6", "text": "whats the first derivitive of sin x at 0.5"}
+{"explicit": "grad(sin(x), [x], at=(0.5))", "family": "set6: S31", "intent": "grad", "split": "set6", "text": "differentiate sine of x then plug in one half for x"}
+{"explicit": "grad(sin(x), [x], at=(0.5))", "family": "set6: S31", "intent": "grad", "split": "set6", "text": "derivative of sin(x) at x=0.5"}
+{"explicit": "grad(sin(x), [x], at=(0.5))", "family": "set6: S31", "intent": "grad", "split": "set6", "text": "d/dx of sine x when x is .5"}
+{"explicit": "grad(sin(x), [x], at=(0.5))", "family": "set6: S31", "intent": "grad", "split": "set6", "text": "slope of sin(x) at x = 0.5"}
+{"explicit": "grad(sin(x), [x], at=(0.5))", "family": "set6: S31", "intent": "grad", "split": "set6", "text": "differentiate sin x and eval at 0.5"}
+{"explicit": "div((x**2, y**2, z**2), [x, y, z], at=(1, 2, 3))", "family": "set6: S32", "intent": "div", "split": "set6", "text": "divergence of x squared y squared z squared vector at 1,2,3"}
+{"explicit": "div((x**2, y**2, z**2), [x, y, z], at=(1, 2, 3))", "family": "set6: S32", "intent": "div", "split": "set6", "text": "calc div F=(x^2,y^2,z^2) at x1 y2 z3"}
+{"explicit": "div((x**2, y**2, z**2), [x, y, z], at=(1, 2, 3))", "family": "set6: S32", "intent": "div", "split": "set6", "text": "find del dot the vector with components x squared y squared and z squared at 1 2 3"}
+{"explicit": "div((x**2, y**2, z**2), [x, y, z], at=(1, 2, 3))", "family": "set6: S32", "intent": "div", "split": "set6", "text": "whats divergance of x^2 i plus y^2 j plus z^2 k at (1,2,3)"}
+{"explicit": "div((x**2, y**2, z**2), [x, y, z], at=(1, 2, 3))", "family": "set6: S32", "intent": "div", "split": "set6", "text": "evaluate div of field (x squared,y squared,z squared) at one two three"}
+{"explicit": "div((x**2, y**2, z**2), [x, y, z], at=(1, 2, 3))", "family": "set6: S32", "intent": "div", "split": "set6", "text": "find divergence of a vector whose components are the square of x y and z at x=1 y=2 z=3"}
+{"explicit": "div((x**2, y**2, z**2), [x, y, z], at=(1, 2, 3))", "family": "set6: S32", "intent": "div", "split": "set6", "text": "calc div of x^2,y^2,z^2 where x equals one y equals two z equals three"}
+{"explicit": "div((x**2, y**2, z**2), [x, y, z], at=(1, 2, 3))", "family": "set6: S32", "intent": "div", "split": "set6", "text": "divergence for F=(x squred,y squred,z squred) at 1,2,3"}
+{"explicit": "div((x**2, y**2, z**2), [x, y, z], at=(1, 2, 3))", "family": "set6: S32", "intent": "div", "split": "set6", "text": "div of (x^2, y^2, z^2) at (1,2,3)"}
+{"explicit": "div((x**2, y**2, z**2), [x, y, z], at=(1, 2, 3))", "family": "set6: S32", "intent": "div", "split": "set6", "text": "divergence of vector field (x^2, y^2, z^2) at point (1, 2, 3)"}
+{"explicit": "div((x**2, y**2, z**2), [x, y, z], at=(1, 2, 3))", "family": "set6: S32", "intent": "div", "split": "set6", "text": "compute nabla dot (x^2,y^2,z^2) at x=1, y=2, z=3"}
+{"explicit": "div((x**2, y**2, z**2), [x, y, z], at=(1, 2, 3))", "family": "set6: S32", "intent": "div", "split": "set6", "text": "whats the divergence of F=(x squared, y squared, z squared) at (1,2,3)"}
+{"explicit": "div((y, x), [x, y], at=(1, 1))", "family": "set6: S33", "intent": "div", "split": "set6", "text": "divergence of the 2d vector y,x at 1,1"}
+{"explicit": "div((y, x), [x, y], at=(1, 1))", "family": "set6: S33", "intent": "div", "split": "set6", "text": "calc div F=(y,x) with x and y equal to one"}
+{"explicit": "div((y, x), [x, y], at=(1, 1))", "family": "set6: S33", "intent": "div", "split": "set6", "text": "whats del dot vector y comma x at (1,1)"}
+{"explicit": "div((y, x), [x, y], at=(1, 1))", "family": "set6: S33", "intent": "div", "split": "set6", "text": "evaluate divergence of y i plus x j at point one one"}
+{"explicit": "div((y, x), [x, y], at=(1, 1))", "family": "set6: S33", "intent": "div", "split": "set6", "text": "find divergance of field with x component y and y component x at 1,1"}
+{"explicit": "div((y, x), [x, y], at=(1, 1))", "family": "set6: S33", "intent": "div", "split": "set6", "text": "div of the vector (y,x) where x=1 y=1"}
+{"explicit": "div((y, x), [x, y], at=(1, 1))", "family": "set6: S33", "intent": "div", "split": "set6", "text": "calculate 2d divergence of F with components y and x at all ones"}
+{"explicit": "div((y, x), [x, y], at=(1, 1))", "family": "set6: S33", "intent": "div", "split": "set6", "text": "whats divergence of y in the i direction and x in the j direction when both x y are 1"}
+{"explicit": "div((y, x), [x, y], at=(1, 1))", "family": "set6: S33", "intent": "div", "split": "set6", "text": "div of (y, x) at (1,1)"}
+{"explicit": "div((y, x), [x, y], at=(1, 1))", "family": "set6: S33", "intent": "div", "split": "set6", "text": "divergence of 2d field (y, x) evaluated at (1, 1)"}
+{"explicit": "div((y, x), [x, y], at=(1, 1))", "family": "set6: S33", "intent": "div", "split": "set6", "text": "nabla dot (y, x) at x=1 y=1"}
+{"explicit": "div((y, x), [x, y], at=(1, 1))", "family": "set6: S33", "intent": "div", "split": "set6", "text": "find the divergence of F=(y, x) at (1,1)"}
+{"explicit": "curl_at((z, x, y), [x, y, z], at=(1, 2, 3))", "family": "set6: S34", "intent": "curl", "split": "set6", "text": "curl of vector field z,x,y at 1,2,3"}
+{"explicit": "curl_at((z, x, y), [x, y, z], at=(1, 2, 3))", "family": "set6: S34", "intent": "curl", "split": "set6", "text": "calc curl F=(z,x,y) x=1 y=2 z=3"}
+{"explicit": "curl_at((z, x, y), [x, y, z], at=(1, 2, 3))", "family": "set6: S34", "intent": "curl", "split": "set6", "text": "whats del cross the vector z comma x comma y at one two three"}
+{"explicit": "curl_at((z, x, y), [x, y, z], at=(1, 2, 3))", "family": "set6: S34", "intent": "curl", "split": "set6", "text": "find curl of z i plus x j plus y k at (1,2,3)"}
+{"explicit": "curl_at((z, x, y), [x, y, z], at=(1, 2, 3))", "family": "set6: S34", "intent": "curl", "split": "set6", "text": "evaluate the curl of field with components z then x then y at 1 2 3"}
+{"explicit": "curl_at((z, x, y), [x, y, z], at=(1, 2, 3))", "family": "set6: S34", "intent": "curl", "split": "set6", "text": "curl of F=(z,x,y) where x is one y is two z is three"}
+{"explicit": "curl_at((z, x, y), [x, y, z], at=(1, 2, 3))", "family": "set6: S34", "intent": "curl", "split": "set6", "text": "calculate rotation curl for vector z,x,y at x1 y2 z3"}
+{"explicit": "curl_at((z, x, y), [x, y, z], at=(1, 2, 3))", "family": "set6: S34", "intent": "curl", "split": "set6", "text": "find the curl of z in i direction x in j direction y in k direction at 1,2,3"}
+{"explicit": "curl_at((z, x, y), [x, y, z], at=(1, 2, 3))", "family": "set6: S34", "intent": "curl", "split": "set6", "text": "curl of (z, x, y) at (1,2,3)"}
+{"explicit": "curl_at((z, x, y), [x, y, z], at=(1, 2, 3))", "family": "set6: S34", "intent": "curl", "split": "set6", "text": "nabla cross (z, x, y) evaluated at (1, 2, 3)"}
+{"explicit": "curl_at((z, x, y), [x, y, z], at=(1, 2, 3))", "family": "set6: S34", "intent": "curl", "split": "set6", "text": "compute the curl of F=(z, x, y) at point (1,2,3)"}
+{"explicit": "curl_at((z, x, y), [x, y, z], at=(1, 2, 3))", "family": "set6: S34", "intent": "curl", "split": "set6", "text": "whats the curl vector of (z, x, y) when x=1, y=2, z=3"}
+{"explicit": "curl_at((0, 0, x*y), [x, y, z], at=(1, 1, 0))", "family": "set6: S35", "intent": "curl", "split": "set6", "text": "curl of vector zero zero xy at 1,1,0"}
+{"explicit": "curl_at((0, 0, x*y), [x, y, z], at=(1, 1, 0))", "family": "set6: S35", "intent": "curl", "split": "set6", "text": "find curl F=(0,0,x*y) where x=y=1 z=0"}
+{"explicit": "curl_at((0, 0, x*y), [x, y, z], at=(1, 1, 0))", "family": "set6: S35", "intent": "curl", "split": "set6", "text": "calc del cross the vector with zero x and y components and xy as z component at 1,1,0"}
+{"explicit": "curl_at((0, 0, x*y), [x, y, z], at=(1, 1, 0))", "family": "set6: S35", "intent": "curl", "split": "set6", "text": "whats the curl of xy in the k direction at point one one zero"}
+{"explicit": "curl_at((0, 0, x*y), [x, y, z], at=(1, 1, 0))", "family": "set6: S35", "intent": "curl", "split": "set6", "text": "evaluate curl of field (0,0,x times y) at x1 y1 z0"}
+{"explicit": "curl_at((0, 0, x*y), [x, y, z], at=(1, 1, 0))", "family": "set6: S35", "intent": "curl", "split": "set6", "text": "find curl for F=xy k at x=1 y=1 z=0"}
+{"explicit": "curl_at((0, 0, x*y), [x, y, z], at=(1, 1, 0))", "family": "set6: S35", "intent": "curl", "split": "set6", "text": "curl of vector zero comma zero comma x multiplied by y at (1,1,0)"}
+{"explicit": "curl_at((0, 0, x*y), [x, y, z], at=(1, 1, 0))", "family": "set6: S35", "intent": "curl", "split": "set6", "text": "calculate the curl of field (0,0,xy) when x and y are one and z is zero"}
+{"explicit": "curl_at((0, 0, x*y), [x, y, z], at=(1, 1, 0))", "family": "set6: S35", "intent": "curl", "split": "set6", "text": "curl of (0, 0, xy) at (1,1,0)"}
+{"explicit": "curl_at((0, 0, x*y), [x, y, z], at=(1, 1, 0))", "family": "set6: S35", "intent": "curl", "split": "set6", "text": "compute nabla cross (0, 0, x*y) at (1, 1, 0)"}
+{"explicit": "curl_at((0, 0, x*y), [x, y, z], at=(1, 1, 0))", "family": "set6: S35", "intent": "curl", "split": "set6", "text": "curl of vector field (0, 0, xy) evaluated at x=1, y=1, z=0"}
+{"explicit": "curl_at((0, 0, x*y), [x, y, z], at=(1, 1, 0))", "family": "set6: S35", "intent": "curl", "split": "set6", "text": "find curl (0, 0, x*y) at (1,1,0)"}
+{"explicit": "root_find(x**3 - x - 1, x, bracket=x=1:2, method=bisect)", "family": "set6: S36", "intent": "root", "split": "set6", "text": "find root of x cubed minus x minus one between 1 and 2"}
+{"explicit": "root_find(x**3 - x - 1, x, bracket=x=1:2, method=bisect)", "family": "set6: S36", "intent": "root", "split": "set6", "text": "whats the zero of x^3-x-1 on interval one to two"}
+{"explicit": "root_find(x**3 - x - 1, x, bracket=x=1:2, method=bisect)", "family": "set6: S36", "intent": "root", "split": "set6", "text": "find where x cubed equals x plus 1 for x between 1 and 2"}
+{"explicit": "root_find(x**3 - x - 1, x, bracket=x=1:2, method=bisect)", "family": "set6: S36", "intent": "root", "split": "set6", "text": "numerical root of x^3-x-1 lower bound 1 upper 2"}
+{"explicit": "root_find(x**3 - x - 1, x, bracket=x=1:2, method=bisect)", "family": "set6: S36", "intent": "root", "split": "set6", "text": "find x such that x cubed minus x minus 1 is zero in range 1-2"}
+{"explicit": "root_find(x**3 - x - 1, x, bracket=x=1:2, method=bisect)", "family": "set6: S36", "intent": "root", "split": "set6", "text": "calc the root of x cubed minux x minux 1 from one to two"}
+{"explicit": "root_find(x**3 - x - 1, x, bracket=x=1:2, method=bisect)", "family": "set6: S36", "intent": "root", "split": "set6", "text": "where does x^3-x-1 cross zero between x=1 and x=2"}
+{"explicit": "root_find(x**3 - x - 1, x, bracket=x=1:2, method=bisect)", "family": "set6: S36", "intent": "root", "split": "set6", "text": "find the numerical solution to x cubed equals x+1 restricted to 1 through 2"}
+{"explicit": "root_find(x**3 - x - 1, x, bracket=x=1:2, method=bisect)", "family": "set6: S36", "intent": "root", "split": "set6", "text": "solve x^3 - x - 1 = 0 on [1, 2]"}
+{"explicit": "root_find(x**3 - x - 1, x, bracket=x=1:2, method=bisect)", "family": "set6: S36", "intent": "root", "split": "set6", "text": "find root of x^3 - x = 1 in [1,2]"}
+{"explicit": "root_find(x**3 - x - 1, x, bracket=x=1:2, method=bisect)", "family": "set6: S36", "intent": "root", "split": "set6", "text": "where does x^3-x-1 hit zero between 1 and 2"}
+{"explicit": "root_find(x**3 - x - 1, x, bracket=x=1:2, method=bisect)", "family": "set6: S36", "intent": "root", "split": "set6", "text": "numerical root for x cubed minus x minus 1 = 0 for x in [1, 2]"}
+{"explicit": "root_find(-x + exp(-x), x, bracket=x=0:1, method=bisect)", "family": "set6: S37", "intent": "root", "split": "set6", "text": "find where e to the negative x equals x between zero and one"}
+{"explicit": "root_find(-x + exp(-x), x, bracket=x=0:1, method=bisect)", "family": "set6: S37", "intent": "root", "split": "set6", "text": "numerical root of exp(-x)-x from 0 to 1"}
+{"explicit": "root_find(-x + exp(-x), x, bracket=x=0:1, method=bisect)", "family": "set6: S37", "intent": "root", "split": "set6", "text": "whats the zero of e raised to minus x minus x outside the exponent on 0 to 1"}
+{"explicit": "root_find(-x + exp(-x), x, bracket=x=0:1, method=bisect)", "family": "set6: S37", "intent": "root", "split": "set6", "text": "find x where exp(-x)=x in interval 0,1"}
+{"explicit": "root_find(-x + exp(-x), x, bracket=x=0:1, method=bisect)", "family": "set6: S37", "intent": "root", "split": "set6", "text": "calc root of exponential of negative x minus x with bounds 0 and 1"}
+{"explicit": "root_find(-x + exp(-x), x, bracket=x=0:1, method=bisect)", "family": "set6: S37", "intent": "root", "split": "set6", "text": "find the crossing of e^-x and x between 0 and 1"}
+{"explicit": "root_find(-x + exp(-x), x, bracket=x=0:1, method=bisect)", "family": "set6: S37", "intent": "root", "split": "set6", "text": "whats x when e to the neg x equals x restricted to zero thru one"}
+{"explicit": "root_find(-x + exp(-x), x, bracket=x=0:1, method=bisect)", "family": "set6: S37", "intent": "root", "split": "set6", "text": "find where exp of negative x equals x for x in the range 0 to 1"}
+{"explicit": "root_find(-x + exp(-x), x, bracket=x=0:1, method=bisect)", "family": "set6: S37", "intent": "root", "split": "set6", "text": "find x in [0,1] such that e^-x - x = 0"}
+{"explicit": "root_find(-x + exp(-x), x, bracket=x=0:1, method=bisect)", "family": "set6: S37", "intent": "root", "split": "set6", "text": "root of exp(-x) - x = 0 on the interval [0, 1]"}
+{"explicit": "root_find(-x + exp(-x), x, bracket=x=0:1, method=bisect)", "family": "set6: S37", "intent": "root", "split": "set6", "text": "solve e^(-x) - x = 0 for x between 0 and 1"}
+{"explicit": "root_find(-x + exp(-x), x, bracket=x=0:1, method=bisect)", "family": "set6: S37", "intent": "root", "split": "set6", "text": "where is e to the minus x minus x equal to zero in [0,1]"}
+{"explicit": "root_find(x**2 - 3, x, start=x=2, method=newton)", "family": "set6: S38", "intent": "root", "split": "set6", "text": "find root of x squared minus three with initial guess 2"}
+{"explicit": "root_find(x**2 - 3, x, start=x=2, method=newton)", "family": "set6: S38", "intent": "root", "split": "set6", "text": "numerical zero of x^2-3 start at x=2"}
+{"explicit": "root_find(x**2 - 3, x, start=x=2, method=newton)", "family": "set6: S38", "intent": "root", "split": "set6", "text": "find where x squared equals 3 starting from two"}
+{"explicit": "root_find(x**2 - 3, x, start=x=2, method=newton)", "family": "set6: S38", "intent": "root", "split": "set6", "text": "calc root x^2-3 using starting value 2"}
+{"explicit": "root_find(x**2 - 3, x, start=x=2, method=newton)", "family": "set6: S38", "intent": "root", "split": "set6", "text": "whats the root of x squred minus 3 if we start at x=2"}
+{"explicit": "root_find(x**2 - 3, x, start=x=2, method=newton)", "family": "set6: S38", "intent": "root", "split": "set6", "text": "find x such that x^2-3 is zero initial guess two"}
+{"explicit": "root_find(x**2 - 3, x, start=x=2, method=newton)", "family": "set6: S38", "intent": "root", "split": "set6", "text": "numericaly find the zero of x squared minus three beginning at x=2"}
+{"explicit": "root_find(x**2 - 3, x, start=x=2, method=newton)", "family": "set6: S38", "intent": "root", "split": "set6", "text": "find root of x^2-3 starting frm two"}
+{"explicit": "root_find(x**2 - 3, x, start=x=2, method=newton)", "family": "set6: S38", "intent": "root", "split": "set6", "text": "find root of x^2 - 3 = 0 starting at x=2"}
+{"explicit": "root_find(x**2 - 3, x, start=x=2, method=newton)", "family": "set6: S38", "intent": "root", "split": "set6", "text": "newtons method on x^2 - 3 = 0 with initial guess 2"}
+{"explicit": "root_find(x**2 - 3, x, start=x=2, method=newton)", "family": "set6: S38", "intent": "root", "split": "set6", "text": "solve x^2 - 3 = 0 starting from x0 = 2"}
+{"explicit": "root_find(x**2 - 3, x, start=x=2, method=newton)", "family": "set6: S38", "intent": "root", "split": "set6", "text": "root of x squared minus 3 = 0 starting at x=2"}
+{"explicit": null, "family": "set6: R01", "intent": "out_of_scope", "split": "set6", "text": "derive the equation for the electric field of a point charge"}
+{"explicit": null, "family": "set6: R01", "intent": "out_of_scope", "split": "set6", "text": "explain why integration and differentiation are inverses"}
+{"explicit": null, "family": "set6: R01", "intent": "out_of_scope", "split": "set6", "text": "solve this system of equations x+y=8 and x-y=2"}
+{"explicit": null, "family": "set6: R01", "intent": "out_of_scope", "split": "set6", "text": "can you check if my calculus homework is right"}
+{"explicit": null, "family": "set6: R01", "intent": "out_of_scope", "split": "set6", "text": "prove that the square root of 2 is irrational"}
+{"explicit": null, "family": "set6: R01", "intent": "out_of_scope", "split": "set6", "text": "show me how to derive the quadratic formula"}
+{"explicit": null, "family": "set6: R01", "intent": "out_of_scope", "split": "set6", "text": "explain how greens theorem works"}
+{"explicit": null, "family": "set6: R01", "intent": "out_of_scope", "split": "set6", "text": "solve the differential equation dy/dx=y symbolically"}
+{"explicit": null, "family": "set6: R01", "intent": "out_of_scope", "split": "set6", "text": "solve x^2 - 5x + 6 = 0 algebraically for x"}
+{"explicit": null, "family": "set6: R01", "intent": "out_of_scope", "split": "set6", "text": "derive the product rule for derivatives step by step"}
+{"explicit": null, "family": "set6: R01", "intent": "out_of_scope", "split": "set6", "text": "explain why the integral of 1/x is ln|x|"}
+{"explicit": null, "family": "set6: R01", "intent": "out_of_scope", "split": "set6", "text": "check my work: is d/dx(x^2 * sin x) equal to 2x cos x"}
+{"explicit": null, "family": "set6: R02", "intent": "out_of_scope", "split": "set6", "text": "integrate e to the minus x"}
+{"explicit": null, "family": "set6: R02", "intent": "out_of_scope", "split": "set6", "text": "whats derivative of cos x"}
+{"explicit": null, "family": "set6: R02", "intent": "out_of_scope", "split": "set6", "text": "find antiderivative of x squared"}
+{"explicit": null, "family": "set6: R02", "intent": "out_of_scope", "split": "set6", "text": "take the double integral of xy"}
+{"explicit": null, "family": "set6: R02", "intent": "out_of_scope", "split": "set6", "text": "differentiate x cubed plus x"}
+{"explicit": null, "family": "set6: R02", "intent": "out_of_scope", "split": "set6", "text": "int one over x"}
+{"explicit": null, "family": "set6: R02", "intent": "out_of_scope", "split": "set6", "text": "find partial derivative of x squared times y with respect to x"}
+{"explicit": null, "family": "set6: R02", "intent": "out_of_scope", "split": "set6", "text": "calculate integral of sine of x dx"}
+{"explicit": null, "family": "set6: R02", "intent": "out_of_scope", "split": "set6", "text": "integrate x^3 - 2x dx"}
+{"explicit": null, "family": "set6: R02", "intent": "out_of_scope", "split": "set6", "text": "whats the derivative of cos(x) * ln(x)"}
+{"explicit": null, "family": "set6: R02", "intent": "out_of_scope", "split": "set6", "text": "find the indefinite integral of e^(3x)"}
+{"explicit": null, "family": "set6: R02", "intent": "out_of_scope", "split": "set6", "text": "differentiate x^4 + 5x with respect to x"}
+{"explicit": null, "family": "set6: A01", "intent": "ambiguous", "split": "set6", "text": "eval x2 plus 3 at x=4"}
+{"explicit": null, "family": "set6: A01", "intent": "ambiguous", "split": "set6", "text": "integrate x3 from zero to two"}
+{"explicit": null, "family": "set6: A01", "intent": "ambiguous", "split": "set6", "text": "whats y2 minus 1 when y is 5"}
+{"explicit": null, "family": "set6: A01", "intent": "ambiguous", "split": "set6", "text": "derivative of x4 at x=2"}
+{"explicit": null, "family": "set6: A01", "intent": "ambiguous", "split": "set6", "text": "calculate x2+y3 where x=1 y=2"}
+{"explicit": null, "family": "set6: A01", "intent": "ambiguous", "split": "set6", "text": "int e to the negative x2 from 0 to 1"}
+{"explicit": null, "family": "set6: A01", "intent": "ambiguous", "split": "set6", "text": "eval 1/(x2+1) when x=3"}
+{"explicit": null, "family": "set6: A01", "intent": "ambiguous", "split": "set6", "text": "find the root of x3-x-1 between 1 and 2"}
+{"explicit": null, "family": "set6: A01", "intent": "ambiguous", "split": "set6", "text": "whats 1/3x when x = 2"}
+{"explicit": null, "family": "set6: A01", "intent": "ambiguous", "split": "set6", "text": "eval e^3x at x = 1"}
+{"explicit": null, "family": "set6: A01", "intent": "ambiguous", "split": "set6", "text": "compute 10^2x for x = 4"}
+{"explicit": null, "family": "set6: A01", "intent": "ambiguous", "split": "set6", "text": "find 5^2x at x = 3"}
+{"explicit": null, "family": "set6: A02", "intent": "ask_first", "split": "set6", "text": "integrate sin x plus 3 from 0 to 1"}
+{"explicit": null, "family": "set6: A02", "intent": "ask_first", "split": "set6", "text": "eval cos x times 2 when x=1"}
+{"explicit": null, "family": "set6: A02", "intent": "ask_first", "split": "set6", "text": "whats ln x minus 1 at x=4"}
+{"explicit": null, "family": "set6: A02", "intent": "ask_first", "split": "set6", "text": "integrate exp x divided by 2 from zero to one"}
+{"explicit": null, "family": "set6: A02", "intent": "ask_first", "split": "set6", "text": "calculate sqrt x plus 4 at x=5"}
+{"explicit": null, "family": "set6: A02", "intent": "ask_first", "split": "set6", "text": "derivative of sin x squared at x=2"}
+{"explicit": null, "family": "set6: A02", "intent": "ask_first", "split": "set6", "text": "eval cos x minus 2 when x is 3"}
+{"explicit": null, "family": "set6: A02", "intent": "ask_first", "split": "set6", "text": "integrate exp negative x plus 1 from 0 to 2"}
+{"explicit": null, "family": "set6: A02", "intent": "ask_first", "split": "set6", "text": "sin x + 2 at x = 1"}
+{"explicit": null, "family": "set6: A02", "intent": "ask_first", "split": "set6", "text": "cos x * 3 at x = 0.5"}
+{"explicit": null, "family": "set6: A02", "intent": "ask_first", "split": "set6", "text": "ln x + 4 at x = 2"}
+{"explicit": null, "family": "set6: A02", "intent": "ask_first", "split": "set6", "text": "sqrt x + 5 at x = 4"}

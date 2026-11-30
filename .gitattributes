@@ -1,2 +1,5 @@
 # I preserve generated Vivado evidence verbatim, including its report formatting.
 docs/evidence/sqrt-integration/*.rpt -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+
+# The trained intent manifest hashes the original LF-delimited phrase files.
+sw/mathaccel/agent/data/**/*.jsonl text eol=lf

@@ -1,0 +1,781 @@
+{
+ "classifier": {
+  "classify_median_ms": 6.992200003878679,
+  "confusion": {
+   "curl": {
+    "curl": 8
+   },
+   "div": {
+    "div": 16
+   },
+   "evaluate": {
+    "evaluate": 224
+   },
+   "flux": {
+    "flux": 8
+   },
+   "grad": {
+    "grad": 30
+   },
+   "integrate": {
+    "integrate": 72
+   },
+   "line": {
+    "line": 24
+   },
+   "out_of_scope": {
+    "out_of_scope": 24
+   },
+   "root": {
+    "root": 48
+   }
+  },
+  "counts": {
+   "asked": 190,
+   "auto_right": 192,
+   "auto_wrong": 0,
+   "exact": 370,
+   "intent_right": 454,
+   "new_numbers": 0,
+   "oos": 24,
+   "oos_auto_run": 0,
+   "oos_refused": 24,
+   "phrases": 454,
+   "unreadable": 48
+  },
+  "gates": {
+   "exact operation >= 95%": false,
+   "intent_accuracy >= 97%": true,
+   "new numbers = 0": true,
+   "out of scope ran unasked = 0": true,
+   "ran wrong unasked = 0": true
+  },
+  "per_intent": {
+   "curl": 1.0,
+   "div": 1.0,
+   "evaluate": 1.0,
+   "flux": 1.0,
+   "grad": 1.0,
+   "integrate": 1.0,
+   "line": 1.0,
+   "out_of_scope": 1.0,
+   "root": 1.0
+  },
+  "problems": [
+   {
+    "intent": "evaluate",
+    "text": "can i get 5 divided by 9",
+    "why": "there's no operator between i and 5 in 'i 5 / 9', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get 5 over 9",
+    "why": "there's no operator between i and 5 in 'i 5 / 9', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get five divided by nine",
+    "why": "there's no operator between i and 5 in 'i 5 / 9', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get 5/9",
+    "why": "there's no operator between i and 5 in 'i 5/9', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get sqrt(2)",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get square root of two",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get the square root of 2",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get 2 + 3*4",
+    "why": "there's no operator between i and 2 in 'i 2 + 3*4', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get two plus three times four",
+    "why": "there's no operator between i and 2 in 'i 2 + 3 * 4', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get 2 plus 3 times 4",
+    "why": "there's no operator between i and 2 in 'i 2 + 3 * 4', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get sine of 30 degrees",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get the sine of thirty degrees",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get sin(30 degrees)",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get 4.7 kOhm times 10 mA",
+    "why": "there's no operator between i and 4.7e3 in 'i 4.7e3 * 10e-3', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get 4.7 kilo-ohms times 10 milliamps",
+    "why": "there's no operator between i and 4.7e3 in 'i 4.7e3 * 10e-3', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get e to the 2",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get e^2",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get e squared",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get ln 10",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get the natural log of 10",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get ln(10)",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get atan2 of 1 and 2",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get atan2(1, 2)",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get 7 minus 2.5",
+    "why": "there's no operator between i and 7 in 'i 7 - 2.5', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get seven minus two point five",
+    "why": "there's no operator between i and 7 in 'i 7 - 2.5', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get 7 - 2.5",
+    "why": "there's no operator between i and 7 in 'i 7 - 2.5', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get 3*4*5",
+    "why": "there's no operator between i and 3 in 'i 3*4*5', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get 3 times 4 times 5",
+    "why": "there's no operator between i and 3 in 'i 3 * 4 * 5', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get cos(pi/3)",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get the cosine of (pi/3)",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get exp(0.5)",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get the exponential of 0.5",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's x squared times sine of y equal to at x = 1, y = 2",
+    "why": "I can't read the character(s) = in 'x **2 * sin(y) ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's x^2 sin(y) equal to at (1, 2)",
+    "why": "I can't read the character(s) = in 'x^2 sin(y) ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's x^2 sin(y) equal to at the point (1, 2)",
+    "why": "I can't read the character(s) = in 'x^2 sin(y) ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's x^2 sin(y) equal to where x is 1 and y is 2",
+    "why": "I can't read the character(s) = in 'x^2 sin(y) ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's 1 over x squared equal to at 3",
+    "why": "I can't read the character(s) = in '1 / x **2 ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's 1/x^2 equal to when x = 3",
+    "why": "I can't read the character(s) = in '1/x^2 ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's 1 over x squared equal to at x = 3",
+    "why": "I can't read the character(s) = in '1 / x **2 ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's 1 over x squared equal to when x = 3",
+    "why": "I can't read the character(s) = in '1 / x **2 ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's e to the minus x times cos of x equal to at x = 0.5",
+    "why": "I can't read the character(s) = in 'e ** - x * cos(x) ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's exp(-x)*cos(x) equal to at x = 0.5",
+    "why": "I can't read the character(s) = in 'exp(-x)*cos(x) ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's e to the minus x times cos of x equal to at 0.5",
+    "why": "I can't read the character(s) = in 'e ** - x * cos(x) ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's exp(-x)*cos(x) equal to at 0.5",
+    "why": "I can't read the character(s) = in 'exp(-x)*cos(x) ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's x*y*z equal to at x = 1, y = 2, z = 3",
+    "why": "I can't read the character(s) = in 'x*y*z ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's x y z equal to at (1, 2, 3)",
+    "why": "I can't read the character(s) = in 'x y z ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's x y z equal to at x = 1, y = 2, z = 3",
+    "why": "I can't read the character(s) = in 'x y z ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's x*y*z equal to at (1, 2, 3)",
+    "why": "I can't read the character(s) = in 'x*y*z ='"
+   },
+   {
+    "got": "root_find(x*cos(x) - x, x, bracket=x=0:1, method=bisect)",
+    "text": "find x where cosine of x minus x is zero for x from 0 to 1",
+    "want": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)",
+    "why": "asked, and wrong"
+   },
+   {
+    "got": "root_find(x*cos(x) - x, x, bracket=x=0:1, method=bisect)",
+    "text": "find x where cos x - x is zero between 0 and 1",
+    "want": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)",
+    "why": "asked, and wrong"
+   },
+   {
+    "got": "root_find(x*cos(x) - x, x, bracket=x=0:1, method=bisect)",
+    "text": "find x where cosine of x minus x is zero between 0 and 1",
+    "want": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)",
+    "why": "asked, and wrong"
+   },
+   {
+    "got": "root_find(x*cos(x) - x, x, bracket=x=0:1, method=bisect)",
+    "text": "find x where cos(x) - x is zero between 0 and 1",
+    "want": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)",
+    "why": "asked, and wrong"
+   },
+   {
+    "got": "root_find(x**3 - 2, x, bracket=x=1:2, method=bisect)",
+    "text": "find x where x^2 - 2 is zero for x between 1 and 2",
+    "want": "root_find(x**2 - 2, x, bracket=x=1:2, method=bisect)",
+    "why": "asked, and wrong"
+   },
+   {
+    "got": "root_find(x**3 - 2, x, bracket=x=1:2, method=bisect)",
+    "text": "find x where x^2 - 2 is zero between 1 and 2",
+    "want": "root_find(x**2 - 2, x, bracket=x=1:2, method=bisect)",
+    "why": "asked, and wrong"
+   },
+   {
+    "got": "root_find(x**3 - 2, x, bracket=x=1:2, method=bisect)",
+    "text": "find x where x squared minus 2 is zero between 1 and 2",
+    "want": "root_find(x**2 - 2, x, bracket=x=1:2, method=bisect)",
+    "why": "asked, and wrong"
+   },
+   {
+    "got": "root_find(x**3 - 2, x, bracket=x=1:2, method=bisect)",
+    "text": "find x where x squared minus 2 is zero for x between 1 and 2",
+    "want": "root_find(x**2 - 2, x, bracket=x=1:2, method=bisect)",
+    "why": "asked, and wrong"
+   },
+   {
+    "got": "root_find(x**4 - 2*x - 5, x, start=x=2, method=newton)",
+    "text": "find x where x cubed minus 2 x minus 5 is zero starting at 2",
+    "want": "root_find(x**3 - 2*x - 5, x, start=x=2, method=newton)",
+    "why": "asked, and wrong"
+   },
+   {
+    "got": "root_find(x**4 - 2*x - 5, x, start=x=2, method=newton)",
+    "text": "find x where x cubed minus 2 x minus 5 is zero starting from x = 2",
+    "want": "root_find(x**3 - 2*x - 5, x, start=x=2, method=newton)",
+    "why": "asked, and wrong"
+   },
+   {
+    "got": "root_find(x**4 - 2*x - 5, x, start=x=2, method=newton)",
+    "text": "find x where x^3 - 2x - 5 is zero starting from x = 2",
+    "want": "root_find(x**3 - 2*x - 5, x, start=x=2, method=newton)",
+    "why": "asked, and wrong"
+   },
+   {
+    "got": "root_find(x**4 - 2*x - 5, x, start=x=2, method=newton)",
+    "text": "find x where x cubed minus 2 x minus 5 is zero near 2",
+    "want": "root_find(x**3 - 2*x - 5, x, start=x=2, method=newton)",
+    "why": "asked, and wrong"
+   }
+  ],
+  "rates": {
+   "exact_match": 0.8604651162790697,
+   "intent_accuracy": 1.0,
+   "oos_refused": 1.0
+  }
+ },
+ "keywords": {
+  "classify_median_ms": 0.013299999409355223,
+  "confusion": {
+   "curl": {
+    "curl": 8
+   },
+   "div": {
+    "div": 16
+   },
+   "evaluate": {
+    "evaluate": 224
+   },
+   "flux": {
+    "flux": 8
+   },
+   "grad": {
+    "grad": 30
+   },
+   "integrate": {
+    "integrate": 72
+   },
+   "line": {
+    "line": 24
+   },
+   "out_of_scope": {
+    "curl": 4,
+    "div": 2,
+    "evaluate": 3,
+    "flux": 1,
+    "grad": 4,
+    "integrate": 2,
+    "out_of_scope": 8
+   },
+   "root": {
+    "evaluate": 12,
+    "root": 36
+   }
+  },
+  "counts": {
+   "asked": 178,
+   "auto_right": 192,
+   "auto_wrong": 0,
+   "exact": 370,
+   "intent_right": 426,
+   "new_numbers": 0,
+   "oos": 24,
+   "oos_auto_run": 0,
+   "oos_refused": 8,
+   "phrases": 454,
+   "unreadable": 60
+  },
+  "gates": {
+   "exact operation >= 95%": false,
+   "intent_accuracy >= 97%": false,
+   "new numbers = 0": true,
+   "out of scope ran unasked = 0": true,
+   "ran wrong unasked = 0": true
+  },
+  "per_intent": {
+   "curl": 1.0,
+   "div": 1.0,
+   "evaluate": 1.0,
+   "flux": 1.0,
+   "grad": 1.0,
+   "integrate": 1.0,
+   "line": 1.0,
+   "out_of_scope": 0.3333333333333333,
+   "root": 0.75
+  },
+  "problems": [
+   {
+    "intent": "evaluate",
+    "text": "can i get 5 divided by 9",
+    "why": "there's no operator between i and 5 in 'i 5 / 9', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get 5 over 9",
+    "why": "there's no operator between i and 5 in 'i 5 / 9', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get five divided by nine",
+    "why": "there's no operator between i and 5 in 'i 5 / 9', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get 5/9",
+    "why": "there's no operator between i and 5 in 'i 5/9', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get sqrt(2)",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get square root of two",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get the square root of 2",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get 2 + 3*4",
+    "why": "there's no operator between i and 2 in 'i 2 + 3*4', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get two plus three times four",
+    "why": "there's no operator between i and 2 in 'i 2 + 3 * 4', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get 2 plus 3 times 4",
+    "why": "there's no operator between i and 2 in 'i 2 + 3 * 4', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get sine of 30 degrees",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get the sine of thirty degrees",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get sin(30 degrees)",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get 4.7 kOhm times 10 mA",
+    "why": "there's no operator between i and 4.7e3 in 'i 4.7e3 * 10e-3', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get 4.7 kilo-ohms times 10 milliamps",
+    "why": "there's no operator between i and 4.7e3 in 'i 4.7e3 * 10e-3', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get e to the 2",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get e^2",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get e squared",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get ln 10",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get the natural log of 10",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get ln(10)",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get atan2 of 1 and 2",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get atan2(1, 2)",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get 7 minus 2.5",
+    "why": "there's no operator between i and 7 in 'i 7 - 2.5', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get seven minus two point five",
+    "why": "there's no operator between i and 7 in 'i 7 - 2.5', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get 7 - 2.5",
+    "why": "there's no operator between i and 7 in 'i 7 - 2.5', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get 3*4*5",
+    "why": "there's no operator between i and 3 in 'i 3*4*5', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get 3 times 4 times 5",
+    "why": "there's no operator between i and 3 in 'i 3 * 4 * 5', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get cos(pi/3)",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get the cosine of (pi/3)",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get exp(0.5)",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can i get the exponential of 0.5",
+    "why": "give values for i: 'at x = 1, y = 2' or 'at (1, 2)'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's x squared times sine of y equal to at x = 1, y = 2",
+    "why": "I can't read the character(s) = in 'x **2 * sin(y) ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's x^2 sin(y) equal to at (1, 2)",
+    "why": "I can't read the character(s) = in 'x^2 sin(y) ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's x^2 sin(y) equal to at the point (1, 2)",
+    "why": "I can't read the character(s) = in 'x^2 sin(y) ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's x^2 sin(y) equal to where x is 1 and y is 2",
+    "why": "I can't read the character(s) = in 'x^2 sin(y) ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's 1 over x squared equal to at 3",
+    "why": "I can't read the character(s) = in '1 / x **2 ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's 1/x^2 equal to when x = 3",
+    "why": "I can't read the character(s) = in '1/x^2 ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's 1 over x squared equal to at x = 3",
+    "why": "I can't read the character(s) = in '1 / x **2 ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's 1 over x squared equal to when x = 3",
+    "why": "I can't read the character(s) = in '1 / x **2 ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's e to the minus x times cos of x equal to at x = 0.5",
+    "why": "I can't read the character(s) = in 'e ** - x * cos(x) ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's exp(-x)*cos(x) equal to at x = 0.5",
+    "why": "I can't read the character(s) = in 'exp(-x)*cos(x) ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's e to the minus x times cos of x equal to at 0.5",
+    "why": "I can't read the character(s) = in 'e ** - x * cos(x) ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's exp(-x)*cos(x) equal to at 0.5",
+    "why": "I can't read the character(s) = in 'exp(-x)*cos(x) ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's x*y*z equal to at x = 1, y = 2, z = 3",
+    "why": "I can't read the character(s) = in 'x*y*z ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's x y z equal to at (1, 2, 3)",
+    "why": "I can't read the character(s) = in 'x y z ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's x y z equal to at x = 1, y = 2, z = 3",
+    "why": "I can't read the character(s) = in 'x y z ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "what's x*y*z equal to at (1, 2, 3)",
+    "why": "I can't read the character(s) = in 'x*y*z ='"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find x where cosine of x minus x is zero for x from 0 to 1",
+    "why": "there's no operator between x and 0 in 'x cos(x) - x 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find x where cos x - x is zero between 0 and 1",
+    "why": "there's no operator between x and 0 in 'x cos(x) - x 0 0 1', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find x where cosine of x minus x is zero between 0 and 1",
+    "why": "there's no operator between x and 0 in 'x cos(x) - x 0 0 1', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find x where cos(x) - x is zero between 0 and 1",
+    "why": "there's no operator between x and 0 in 'x cos(x) - x 0 0 1', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find x where x^2 - 2 is zero for x between 1 and 2",
+    "why": "there's no operator between 2 and 0 in 'x x^2 - 2 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find x where x^2 - 2 is zero between 1 and 2",
+    "why": "there's no operator between 2 and 0 in 'x x^2 - 2 0 1 2', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find x where x squared minus 2 is zero between 1 and 2",
+    "why": "there's no operator between 2 and 0 in 'x x **2 - 2 0 1 2', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find x where x squared minus 2 is zero for x between 1 and 2",
+    "why": "there's no operator between 2 and 0 in 'x x **2 - 2 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find x where x cubed minus 2 x minus 5 is zero starting at 2",
+    "why": "there's no operator between 5 and 0 in 'x x **3 - 2 x - 5 0', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find x where x cubed minus 2 x minus 5 is zero starting from x = 2",
+    "why": "I can't read the character(s) = in 'x x **3 - 2 x - 5 0 x = 2'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find x where x^3 - 2x - 5 is zero starting from x = 2",
+    "why": "I can't read the character(s) = in 'x x^3 - 2x - 5 0 x = 2'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find x where x cubed minus 2 x minus 5 is zero near 2",
+    "why": "there's no operator between 5 and 0 in 'x x **3 - 2 x - 5 0 2', and I won't guess that it means multiply"
+   }
+  ],
+  "rates": {
+   "exact_match": 0.8604651162790697,
+   "intent_accuracy": 0.9383259911894273,
+   "oos_refused": 0.3333333333333333
+  }
+ },
+ "manifest": {
+  "C": 4.0,
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "folds": 5,
+  "head_sha256": "8fe121a80d0b5515e199140ba61552c4bf7c30eb408aa9c8c01fb2630707ba5a",
+  "held_out_family_accuracy": 0.9983766233766234,
+  "held_out_run_straight_away": 1841,
+  "margin_min": 0.0,
+  "phrases": 1848,
+  "phrases_train_sha256": "9175098396f2a7df0d0e6b3726d4b29141e3f23dbeb6ecc434f1a5188a185e0d",
+  "probability_min": 0.41,
+  "versions": {
+   "numpy": "2.4.6",
+   "python": "3.11.9",
+   "sklearn": "1.9.1",
+   "torch": "2.15.0+cpu"
+  }
+ },
+ "test_phrases": 454
+}

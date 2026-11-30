@@ -1,0 +1,34 @@
+{
+ "set": "6",
+ "sentences": 504,
+ "source": "AI-generated (ChatGPT), per the sheet's own header; not typed by me",
+ "note": "The one blind run, before any milestone 7e fix. The full JSON from that run was overwritten by a later --final run before it was moved aside (E-98), so this file holds the counts as printed by eval_intent.py on that first run. See errors_log.md, E-97 and E-98, for the scoring result and report loss.",
+ "classifier": {
+  "intent_accuracy": 0.963,
+  "exact": 215,
+  "operations": 441,
+  "exact_match": 0.488,
+  "auto_right": 137,
+  "asked": 86,
+  "unreadable": 210,
+  "auto_wrong": 8,
+  "asked_wrong": 8,
+  "ambiguous_held": 27,
+  "ambiguous": 27,
+  "ask_first": 12,
+  "ask_first_ran": 0,
+  "oos": 24,
+  "oos_refused": 22,
+  "oos_auto_run": 0,
+  "new_numbers": 0
+ },
+ "keywords": {
+  "intent_accuracy": 0.916,
+  "exact": 210,
+  "exact_match": 0.476,
+  "auto_wrong": 11,
+  "asked_wrong": 7,
+  "oos_refused": 14,
+  "oos_auto_run": 0
+ }
+}

@@ -1,0 +1,454 @@
+{"explicit": "DIV(5, 9)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out 5 divided by 9"}
+{"explicit": "DIV(5, 9)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out 5/9"}
+{"explicit": "DIV(5, 9)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out five divided by nine"}
+{"explicit": "DIV(5, 9)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out 5 over 9"}
+{"explicit": "SQRT(2)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out the square root of 2"}
+{"explicit": "SQRT(2)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out square root of two"}
+{"explicit": "SQRT(2)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out sqrt(2)"}
+{"explicit": "t1 = MUL(3, 4); t2 = ADD(2, t1)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out two plus three times four"}
+{"explicit": "t1 = MUL(3, 4); t2 = ADD(2, t1)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out 2 + 3*4"}
+{"explicit": "t1 = MUL(3, 4); t2 = ADD(2, t1)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out 2 plus 3 times 4"}
+{"explicit": "t1 = MUL(30, pi); t2 = DIV(t1, 180); t3 = SIN(t2)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out sine of 30 degrees"}
+{"explicit": "t1 = MUL(30, pi); t2 = DIV(t1, 180); t3 = SIN(t2)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out sin(30 degrees)"}
+{"explicit": "t1 = MUL(30, pi); t2 = DIV(t1, 180); t3 = SIN(t2)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out the sine of thirty degrees"}
+{"explicit": "MUL(4700, 0.01)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out 4.7 kilo-ohms times 10 milliamps"}
+{"explicit": "MUL(4700, 0.01)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out 4.7 kOhm times 10 mA"}
+{"explicit": "MUL(e, e)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out e squared"}
+{"explicit": "MUL(e, e)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out e to the 2"}
+{"explicit": "MUL(e, e)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out e^2"}
+{"explicit": "LN(10)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out the natural log of 10"}
+{"explicit": "LN(10)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out ln 10"}
+{"explicit": "LN(10)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out ln(10)"}
+{"explicit": "ATAN2(1, 2)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out atan2 of 1 and 2"}
+{"explicit": "ATAN2(1, 2)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out atan2(1, 2)"}
+{"explicit": "SUB(7, 2.5)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out seven minus two point five"}
+{"explicit": "SUB(7, 2.5)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out 7 minus 2.5"}
+{"explicit": "SUB(7, 2.5)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out 7 - 2.5"}
+{"explicit": "t1 = MUL(3, 4); t2 = MUL(t1, 5)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out 3 times 4 times 5"}
+{"explicit": "t1 = MUL(3, 4); t2 = MUL(t1, 5)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out 3*4*5"}
+{"explicit": "t1 = DIV(pi, 3); t2 = COS(t1)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out cos(pi/3)"}
+{"explicit": "t1 = DIV(pi, 3); t2 = COS(t1)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out the cosine of (pi/3)"}
+{"explicit": "EXP(0.5)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out exp(0.5)"}
+{"explicit": "EXP(0.5)", "family": "const: please work out {e}", "intent": "evaluate", "split": "test", "text": "please work out the exponential of 0.5"}
+{"explicit": "DIV(5, 9)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "5 over 9 equals what"}
+{"explicit": "DIV(5, 9)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "five divided by nine equals what"}
+{"explicit": "DIV(5, 9)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "5/9 equals what"}
+{"explicit": "DIV(5, 9)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "5 divided by 9 equals what"}
+{"explicit": "SQRT(2)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "sqrt(2) equals what"}
+{"explicit": "SQRT(2)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "square root of two equals what"}
+{"explicit": "SQRT(2)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "the square root of 2 equals what"}
+{"explicit": "t1 = MUL(3, 4); t2 = ADD(2, t1)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "two plus three times four equals what"}
+{"explicit": "t1 = MUL(3, 4); t2 = ADD(2, t1)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "2 + 3*4 equals what"}
+{"explicit": "t1 = MUL(3, 4); t2 = ADD(2, t1)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "2 plus 3 times 4 equals what"}
+{"explicit": "t1 = MUL(30, pi); t2 = DIV(t1, 180); t3 = SIN(t2)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "the sine of thirty degrees equals what"}
+{"explicit": "t1 = MUL(30, pi); t2 = DIV(t1, 180); t3 = SIN(t2)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "sin(30 degrees) equals what"}
+{"explicit": "t1 = MUL(30, pi); t2 = DIV(t1, 180); t3 = SIN(t2)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "sine of 30 degrees equals what"}
+{"explicit": "MUL(4700, 0.01)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "4.7 kOhm times 10 mA equals what"}
+{"explicit": "MUL(4700, 0.01)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "4.7 kilo-ohms times 10 milliamps equals what"}
+{"explicit": "MUL(e, e)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "e^2 equals what"}
+{"explicit": "MUL(e, e)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "e to the 2 equals what"}
+{"explicit": "MUL(e, e)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "e squared equals what"}
+{"explicit": "LN(10)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "the natural log of 10 equals what"}
+{"explicit": "LN(10)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "ln 10 equals what"}
+{"explicit": "LN(10)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "ln(10) equals what"}
+{"explicit": "ATAN2(1, 2)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "atan2(1, 2) equals what"}
+{"explicit": "ATAN2(1, 2)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "atan2 of 1 and 2 equals what"}
+{"explicit": "SUB(7, 2.5)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "seven minus two point five equals what"}
+{"explicit": "SUB(7, 2.5)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "7 minus 2.5 equals what"}
+{"explicit": "SUB(7, 2.5)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "7 - 2.5 equals what"}
+{"explicit": "t1 = MUL(3, 4); t2 = MUL(t1, 5)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "3*4*5 equals what"}
+{"explicit": "t1 = MUL(3, 4); t2 = MUL(t1, 5)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "3 times 4 times 5 equals what"}
+{"explicit": "t1 = DIV(pi, 3); t2 = COS(t1)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "the cosine of (pi/3) equals what"}
+{"explicit": "t1 = DIV(pi, 3); t2 = COS(t1)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "cos(pi/3) equals what"}
+{"explicit": "EXP(0.5)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "exp(0.5) equals what"}
+{"explicit": "EXP(0.5)", "family": "const: {e} equals what", "intent": "evaluate", "split": "test", "text": "the exponential of 0.5 equals what"}
+{"explicit": "DIV(5, 9)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need 5 divided by 9 quickly"}
+{"explicit": "DIV(5, 9)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need 5/9 quickly"}
+{"explicit": "DIV(5, 9)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need 5 over 9 quickly"}
+{"explicit": "DIV(5, 9)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need five divided by nine quickly"}
+{"explicit": "SQRT(2)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need square root of two quickly"}
+{"explicit": "SQRT(2)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need sqrt(2) quickly"}
+{"explicit": "SQRT(2)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need the square root of 2 quickly"}
+{"explicit": "t1 = MUL(3, 4); t2 = ADD(2, t1)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need 2 plus 3 times 4 quickly"}
+{"explicit": "t1 = MUL(3, 4); t2 = ADD(2, t1)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need 2 + 3*4 quickly"}
+{"explicit": "t1 = MUL(3, 4); t2 = ADD(2, t1)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need two plus three times four quickly"}
+{"explicit": "t1 = MUL(30, pi); t2 = DIV(t1, 180); t3 = SIN(t2)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need sine of 30 degrees quickly"}
+{"explicit": "t1 = MUL(30, pi); t2 = DIV(t1, 180); t3 = SIN(t2)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need sin(30 degrees) quickly"}
+{"explicit": "t1 = MUL(30, pi); t2 = DIV(t1, 180); t3 = SIN(t2)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need the sine of thirty degrees quickly"}
+{"explicit": "MUL(4700, 0.01)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need 4.7 kilo-ohms times 10 milliamps quickly"}
+{"explicit": "MUL(4700, 0.01)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need 4.7 kOhm times 10 mA quickly"}
+{"explicit": "MUL(e, e)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need e to the 2 quickly"}
+{"explicit": "MUL(e, e)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need e^2 quickly"}
+{"explicit": "MUL(e, e)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need e squared quickly"}
+{"explicit": "LN(10)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need ln(10) quickly"}
+{"explicit": "LN(10)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need the natural log of 10 quickly"}
+{"explicit": "LN(10)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need ln 10 quickly"}
+{"explicit": "ATAN2(1, 2)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need atan2 of 1 and 2 quickly"}
+{"explicit": "ATAN2(1, 2)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need atan2(1, 2) quickly"}
+{"explicit": "SUB(7, 2.5)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need 7 minus 2.5 quickly"}
+{"explicit": "SUB(7, 2.5)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need 7 - 2.5 quickly"}
+{"explicit": "SUB(7, 2.5)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need seven minus two point five quickly"}
+{"explicit": "t1 = MUL(3, 4); t2 = MUL(t1, 5)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need 3*4*5 quickly"}
+{"explicit": "t1 = MUL(3, 4); t2 = MUL(t1, 5)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need 3 times 4 times 5 quickly"}
+{"explicit": "t1 = DIV(pi, 3); t2 = COS(t1)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need the cosine of (pi/3) quickly"}
+{"explicit": "t1 = DIV(pi, 3); t2 = COS(t1)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need cos(pi/3) quickly"}
+{"explicit": "EXP(0.5)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need exp(0.5) quickly"}
+{"explicit": "EXP(0.5)", "family": "const: need {e} quickly", "intent": "evaluate", "split": "test", "text": "need the exponential of 0.5 quickly"}
+{"explicit": "DIV(5, 9)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for 5 over 9"}
+{"explicit": "DIV(5, 9)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for five divided by nine"}
+{"explicit": "DIV(5, 9)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for 5/9"}
+{"explicit": "DIV(5, 9)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for 5 divided by 9"}
+{"explicit": "SQRT(2)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for the square root of 2"}
+{"explicit": "SQRT(2)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for sqrt(2)"}
+{"explicit": "SQRT(2)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for square root of two"}
+{"explicit": "t1 = MUL(3, 4); t2 = ADD(2, t1)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for 2 plus 3 times 4"}
+{"explicit": "t1 = MUL(3, 4); t2 = ADD(2, t1)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for 2 + 3*4"}
+{"explicit": "t1 = MUL(3, 4); t2 = ADD(2, t1)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for two plus three times four"}
+{"explicit": "t1 = MUL(30, pi); t2 = DIV(t1, 180); t3 = SIN(t2)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for sine of 30 degrees"}
+{"explicit": "t1 = MUL(30, pi); t2 = DIV(t1, 180); t3 = SIN(t2)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for sin(30 degrees)"}
+{"explicit": "t1 = MUL(30, pi); t2 = DIV(t1, 180); t3 = SIN(t2)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for the sine of thirty degrees"}
+{"explicit": "MUL(4700, 0.01)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for 4.7 kilo-ohms times 10 milliamps"}
+{"explicit": "MUL(4700, 0.01)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for 4.7 kOhm times 10 mA"}
+{"explicit": "MUL(e, e)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for e^2"}
+{"explicit": "MUL(e, e)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for e squared"}
+{"explicit": "MUL(e, e)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for e to the 2"}
+{"explicit": "LN(10)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for the natural log of 10"}
+{"explicit": "LN(10)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for ln 10"}
+{"explicit": "LN(10)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for ln(10)"}
+{"explicit": "ATAN2(1, 2)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for atan2(1, 2)"}
+{"explicit": "ATAN2(1, 2)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for atan2 of 1 and 2"}
+{"explicit": "SUB(7, 2.5)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for 7 - 2.5"}
+{"explicit": "SUB(7, 2.5)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for 7 minus 2.5"}
+{"explicit": "SUB(7, 2.5)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for seven minus two point five"}
+{"explicit": "t1 = MUL(3, 4); t2 = MUL(t1, 5)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for 3 times 4 times 5"}
+{"explicit": "t1 = MUL(3, 4); t2 = MUL(t1, 5)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for 3*4*5"}
+{"explicit": "t1 = DIV(pi, 3); t2 = COS(t1)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for cos(pi/3)"}
+{"explicit": "t1 = DIV(pi, 3); t2 = COS(t1)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for the cosine of (pi/3)"}
+{"explicit": "EXP(0.5)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for the exponential of 0.5"}
+{"explicit": "EXP(0.5)", "family": "const: result for {e}", "intent": "evaluate", "split": "test", "text": "result for exp(0.5)"}
+{"explicit": "DIV(5, 9)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: five divided by nine"}
+{"explicit": "DIV(5, 9)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: 5 over 9"}
+{"explicit": "DIV(5, 9)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: 5/9"}
+{"explicit": "DIV(5, 9)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: 5 divided by 9"}
+{"explicit": "SQRT(2)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: the square root of 2"}
+{"explicit": "SQRT(2)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: square root of two"}
+{"explicit": "SQRT(2)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: sqrt(2)"}
+{"explicit": "t1 = MUL(3, 4); t2 = ADD(2, t1)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: 2 + 3*4"}
+{"explicit": "t1 = MUL(3, 4); t2 = ADD(2, t1)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: 2 plus 3 times 4"}
+{"explicit": "t1 = MUL(3, 4); t2 = ADD(2, t1)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: two plus three times four"}
+{"explicit": "t1 = MUL(30, pi); t2 = DIV(t1, 180); t3 = SIN(t2)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: sin(30 degrees)"}
+{"explicit": "t1 = MUL(30, pi); t2 = DIV(t1, 180); t3 = SIN(t2)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: sine of 30 degrees"}
+{"explicit": "t1 = MUL(30, pi); t2 = DIV(t1, 180); t3 = SIN(t2)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: the sine of thirty degrees"}
+{"explicit": "MUL(4700, 0.01)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: 4.7 kilo-ohms times 10 milliamps"}
+{"explicit": "MUL(4700, 0.01)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: 4.7 kOhm times 10 mA"}
+{"explicit": "MUL(e, e)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: e^2"}
+{"explicit": "MUL(e, e)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: e to the 2"}
+{"explicit": "MUL(e, e)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: e squared"}
+{"explicit": "LN(10)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: ln 10"}
+{"explicit": "LN(10)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: the natural log of 10"}
+{"explicit": "LN(10)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: ln(10)"}
+{"explicit": "ATAN2(1, 2)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: atan2(1, 2)"}
+{"explicit": "ATAN2(1, 2)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: atan2 of 1 and 2"}
+{"explicit": "SUB(7, 2.5)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: 7 minus 2.5"}
+{"explicit": "SUB(7, 2.5)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: seven minus two point five"}
+{"explicit": "SUB(7, 2.5)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: 7 - 2.5"}
+{"explicit": "t1 = MUL(3, 4); t2 = MUL(t1, 5)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: 3*4*5"}
+{"explicit": "t1 = MUL(3, 4); t2 = MUL(t1, 5)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: 3 times 4 times 5"}
+{"explicit": "t1 = DIV(pi, 3); t2 = COS(t1)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: cos(pi/3)"}
+{"explicit": "t1 = DIV(pi, 3); t2 = COS(t1)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: the cosine of (pi/3)"}
+{"explicit": "EXP(0.5)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: the exponential of 0.5"}
+{"explicit": "EXP(0.5)", "family": "const: evaluate this: {e}", "intent": "evaluate", "split": "test", "text": "evaluate this: exp(0.5)"}
+{"explicit": "map_eval(x**2*sin(y), [x, y], at=(1, 2))", "family": "point: evaluate {f} for me {at}", "intent": "evaluate", "split": "test", "text": "evaluate x**2*sin(y) for me at (1, 2)"}
+{"explicit": "map_eval(x**2*sin(y), [x, y], at=(1, 2))", "family": "point: evaluate {f} for me {at}", "intent": "evaluate", "split": "test", "text": "evaluate x^2 sin(y) for me at the point (1, 2)"}
+{"explicit": "map_eval(x**2*sin(y), [x, y], at=(1, 2))", "family": "point: evaluate {f} for me {at}", "intent": "evaluate", "split": "test", "text": "evaluate x squared times sine of y for me where x is 1 and y is 2"}
+{"explicit": "map_eval(x**2*sin(y), [x, y], at=(1, 2))", "family": "point: evaluate {f} for me {at}", "intent": "evaluate", "split": "test", "text": "evaluate x squared times sine of y for me at (1, 2)"}
+{"explicit": "map_eval(x**(-2), [x], at=(3))", "family": "point: evaluate {f} for me {at}", "intent": "evaluate", "split": "test", "text": "evaluate 1/x^2 for me at 3"}
+{"explicit": "map_eval(x**(-2), [x], at=(3))", "family": "point: evaluate {f} for me {at}", "intent": "evaluate", "split": "test", "text": "evaluate 1 over x squared for me at 3"}
+{"explicit": "map_eval(x**(-2), [x], at=(3))", "family": "point: evaluate {f} for me {at}", "intent": "evaluate", "split": "test", "text": "evaluate 1 over x squared for me at x = 3"}
+{"explicit": "map_eval(x**(-2), [x], at=(3))", "family": "point: evaluate {f} for me {at}", "intent": "evaluate", "split": "test", "text": "evaluate 1/x^2 for me at x = 3"}
+{"explicit": "map_eval(exp(-x)*cos(x), [x], at=(0.5))", "family": "point: evaluate {f} for me {at}", "intent": "evaluate", "split": "test", "text": "evaluate e to the minus x times cos of x for me at 0.5"}
+{"explicit": "map_eval(exp(-x)*cos(x), [x], at=(0.5))", "family": "point: evaluate {f} for me {at}", "intent": "evaluate", "split": "test", "text": "evaluate exp(-x)*cos(x) for me at x = 0.5"}
+{"explicit": "map_eval(exp(-x)*cos(x), [x], at=(0.5))", "family": "point: evaluate {f} for me {at}", "intent": "evaluate", "split": "test", "text": "evaluate exp(-x)*cos(x) for me at 0.5"}
+{"explicit": "map_eval(exp(-x)*cos(x), [x], at=(0.5))", "family": "point: evaluate {f} for me {at}", "intent": "evaluate", "split": "test", "text": "evaluate e to the minus x times cos of x for me at x = 0.5"}
+{"explicit": "map_eval(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "point: evaluate {f} for me {at}", "intent": "evaluate", "split": "test", "text": "evaluate x y z for me at (1, 2, 3)"}
+{"explicit": "map_eval(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "point: evaluate {f} for me {at}", "intent": "evaluate", "split": "test", "text": "evaluate x*y*z for me at (1, 2, 3)"}
+{"explicit": "map_eval(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "point: evaluate {f} for me {at}", "intent": "evaluate", "split": "test", "text": "evaluate x y z for me at x = 1, y = 2, z = 3"}
+{"explicit": "map_eval(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "point: evaluate {f} for me {at}", "intent": "evaluate", "split": "test", "text": "evaluate x*y*z for me at x = 1, y = 2, z = 3"}
+{"explicit": "map_eval(x**2*sin(y), [x, y], at=(1, 2))", "family": "point: {f} {at}, please", "intent": "evaluate", "split": "test", "text": "x**2*sin(y) at x = 1, y = 2, please"}
+{"explicit": "map_eval(x**2*sin(y), [x, y], at=(1, 2))", "family": "point: {f} {at}, please", "intent": "evaluate", "split": "test", "text": "x^2 sin(y) at x = 1, y = 2, please"}
+{"explicit": "map_eval(x**2*sin(y), [x, y], at=(1, 2))", "family": "point: {f} {at}, please", "intent": "evaluate", "split": "test", "text": "x squared times sine of y at the point (1, 2), please"}
+{"explicit": "map_eval(x**2*sin(y), [x, y], at=(1, 2))", "family": "point: {f} {at}, please", "intent": "evaluate", "split": "test", "text": "x^2 sin(y) at (1, 2), please"}
+{"explicit": "map_eval(x**(-2), [x], at=(3))", "family": "point: {f} {at}, please", "intent": "evaluate", "split": "test", "text": "1/x^2 at x = 3, please"}
+{"explicit": "map_eval(x**(-2), [x], at=(3))", "family": "point: {f} {at}, please", "intent": "evaluate", "split": "test", "text": "1 over x squared at x = 3, please"}
+{"explicit": "map_eval(x**(-2), [x], at=(3))", "family": "point: {f} {at}, please", "intent": "evaluate", "split": "test", "text": "1/x^2 at 3, please"}
+{"explicit": "map_eval(x**(-2), [x], at=(3))", "family": "point: {f} {at}, please", "intent": "evaluate", "split": "test", "text": "1/x^2 when x = 3, please"}
+{"explicit": "map_eval(exp(-x)*cos(x), [x], at=(0.5))", "family": "point: {f} {at}, please", "intent": "evaluate", "split": "test", "text": "exp(-x)*cos(x) at x = 0.5, please"}
+{"explicit": "map_eval(exp(-x)*cos(x), [x], at=(0.5))", "family": "point: {f} {at}, please", "intent": "evaluate", "split": "test", "text": "e to the minus x times cos of x at 0.5, please"}
+{"explicit": "map_eval(exp(-x)*cos(x), [x], at=(0.5))", "family": "point: {f} {at}, please", "intent": "evaluate", "split": "test", "text": "exp(-x)*cos(x) at 0.5, please"}
+{"explicit": "map_eval(exp(-x)*cos(x), [x], at=(0.5))", "family": "point: {f} {at}, please", "intent": "evaluate", "split": "test", "text": "e to the minus x times cos of x at x = 0.5, please"}
+{"explicit": "map_eval(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "point: {f} {at}, please", "intent": "evaluate", "split": "test", "text": "x*y*z at x = 1, y = 2, z = 3, please"}
+{"explicit": "map_eval(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "point: {f} {at}, please", "intent": "evaluate", "split": "test", "text": "x y z at (1, 2, 3), please"}
+{"explicit": "map_eval(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "point: {f} {at}, please", "intent": "evaluate", "split": "test", "text": "x*y*z at (1, 2, 3), please"}
+{"explicit": "map_eval(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "point: {f} {at}, please", "intent": "evaluate", "split": "test", "text": "x y z at x = 1, y = 2, z = 3, please"}
+{"explicit": "map_eval(x**2*sin(y), [x, y], at=(1, 2))", "family": "point: what number is {f} {at}", "intent": "evaluate", "split": "test", "text": "what number is x squared times sine of y where x is 1 and y is 2"}
+{"explicit": "map_eval(x**2*sin(y), [x, y], at=(1, 2))", "family": "point: what number is {f} {at}", "intent": "evaluate", "split": "test", "text": "what number is x squared times sine of y at the point (1, 2)"}
+{"explicit": "map_eval(x**2*sin(y), [x, y], at=(1, 2))", "family": "point: what number is {f} {at}", "intent": "evaluate", "split": "test", "text": "what number is x^2 sin(y) at (1, 2)"}
+{"explicit": "map_eval(x**2*sin(y), [x, y], at=(1, 2))", "family": "point: what number is {f} {at}", "intent": "evaluate", "split": "test", "text": "what number is x squared times sine of y at (1, 2)"}
+{"explicit": "map_eval(x**(-2), [x], at=(3))", "family": "point: what number is {f} {at}", "intent": "evaluate", "split": "test", "text": "what number is 1 over x squared when x = 3"}
+{"explicit": "map_eval(x**(-2), [x], at=(3))", "family": "point: what number is {f} {at}", "intent": "evaluate", "split": "test", "text": "what number is 1 over x squared at x = 3"}
+{"explicit": "map_eval(x**(-2), [x], at=(3))", "family": "point: what number is {f} {at}", "intent": "evaluate", "split": "test", "text": "what number is 1/x^2 at x = 3"}
+{"explicit": "map_eval(x**(-2), [x], at=(3))", "family": "point: what number is {f} {at}", "intent": "evaluate", "split": "test", "text": "what number is 1 over x squared at 3"}
+{"explicit": "map_eval(exp(-x)*cos(x), [x], at=(0.5))", "family": "point: what number is {f} {at}", "intent": "evaluate", "split": "test", "text": "what number is e to the minus x times cos of x at x = 0.5"}
+{"explicit": "map_eval(exp(-x)*cos(x), [x], at=(0.5))", "family": "point: what number is {f} {at}", "intent": "evaluate", "split": "test", "text": "what number is exp(-x)*cos(x) at 0.5"}
+{"explicit": "map_eval(exp(-x)*cos(x), [x], at=(0.5))", "family": "point: what number is {f} {at}", "intent": "evaluate", "split": "test", "text": "what number is e to the minus x times cos of x at 0.5"}
+{"explicit": "map_eval(exp(-x)*cos(x), [x], at=(0.5))", "family": "point: what number is {f} {at}", "intent": "evaluate", "split": "test", "text": "what number is exp(-x)*cos(x) at x = 0.5"}
+{"explicit": "map_eval(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "point: what number is {f} {at}", "intent": "evaluate", "split": "test", "text": "what number is x y z at x = 1, y = 2, z = 3"}
+{"explicit": "map_eval(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "point: what number is {f} {at}", "intent": "evaluate", "split": "test", "text": "what number is x y z at (1, 2, 3)"}
+{"explicit": "map_eval(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "point: what number is {f} {at}", "intent": "evaluate", "split": "test", "text": "what number is x*y*z at (1, 2, 3)"}
+{"explicit": "map_eval(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "point: what number is {f} {at}", "intent": "evaluate", "split": "test", "text": "what number is x*y*z at x = 1, y = 2, z = 3"}
+{"explicit": "map_eval(x**2, [x], grid=[x=0:1:5])", "family": "grid: evaluate {f} on a grid {grid}", "intent": "evaluate", "split": "test", "text": "evaluate x squared on a grid with x from 0 to 1 using 5 points"}
+{"explicit": "map_eval(x**2, [x], grid=[x=0:1:5])", "family": "grid: evaluate {f} on a grid {grid}", "intent": "evaluate", "split": "test", "text": "evaluate x squared on a grid for x from 0 to 1 in 5 points"}
+{"explicit": "map_eval(x**2, [x], grid=[x=0:1:5])", "family": "grid: evaluate {f} on a grid {grid}", "intent": "evaluate", "split": "test", "text": "evaluate x squared on a grid x=0:1:5"}
+{"explicit": "map_eval(x**2, [x], grid=[x=0:1:5])", "family": "grid: evaluate {f} on a grid {grid}", "intent": "evaluate", "split": "test", "text": "evaluate x^2 on a grid for x from 0 to 1 in 5 points"}
+{"explicit": "map_eval(sin(x)*cos(y), [x, y], grid=[x=0:1:3, y=0:2:4])", "family": "grid: evaluate {f} on a grid {grid}", "intent": "evaluate", "split": "test", "text": "evaluate sin(x) cos(y) on a grid x=0:1:3 y=0:2:4"}
+{"explicit": "map_eval(sin(x)*cos(y), [x, y], grid=[x=0:1:3, y=0:2:4])", "family": "grid: evaluate {f} on a grid {grid}", "intent": "evaluate", "split": "test", "text": "evaluate sine of x times cosine of y on a grid x=0:1:3 y=0:2:4"}
+{"explicit": "map_eval(sin(x)*cos(y), [x, y], grid=[x=0:1:3, y=0:2:4])", "family": "grid: evaluate {f} on a grid {grid}", "intent": "evaluate", "split": "test", "text": "evaluate sine of x times cosine of y on a grid for x from 0 to 1 in 3 points and y from 0 to 2 in 4 points"}
+{"explicit": "map_eval(sin(x)*cos(y), [x, y], grid=[x=0:1:3, y=0:2:4])", "family": "grid: evaluate {f} on a grid {grid}", "intent": "evaluate", "split": "test", "text": "evaluate sin(x) cos(y) on a grid for x from 0 to 1 in 3 points and y from 0 to 2 in 4 points"}
+{"explicit": "map_eval(x**2, [x], grid=[x=0:1:5])", "family": "grid: print {f} {grid}", "intent": "evaluate", "split": "test", "text": "print x^2 with x from 0 to 1 using 5 points"}
+{"explicit": "map_eval(x**2, [x], grid=[x=0:1:5])", "family": "grid: print {f} {grid}", "intent": "evaluate", "split": "test", "text": "print x^2 x=0:1:5"}
+{"explicit": "map_eval(x**2, [x], grid=[x=0:1:5])", "family": "grid: print {f} {grid}", "intent": "evaluate", "split": "test", "text": "print x squared for x from 0 to 1 in 5 points"}
+{"explicit": "map_eval(x**2, [x], grid=[x=0:1:5])", "family": "grid: print {f} {grid}", "intent": "evaluate", "split": "test", "text": "print x squared x=0:1:5"}
+{"explicit": "map_eval(sin(x)*cos(y), [x, y], grid=[x=0:1:3, y=0:2:4])", "family": "grid: print {f} {grid}", "intent": "evaluate", "split": "test", "text": "print sine of x times cosine of y x=0:1:3 y=0:2:4"}
+{"explicit": "map_eval(sin(x)*cos(y), [x, y], grid=[x=0:1:3, y=0:2:4])", "family": "grid: print {f} {grid}", "intent": "evaluate", "split": "test", "text": "print sin(x) cos(y) x=0:1:3 y=0:2:4"}
+{"explicit": "map_eval(sin(x)*cos(y), [x, y], grid=[x=0:1:3, y=0:2:4])", "family": "grid: print {f} {grid}", "intent": "evaluate", "split": "test", "text": "print sine of x times cosine of y for x from 0 to 1 in 3 points and y from 0 to 2 in 4 points"}
+{"explicit": "map_eval(sin(x)*cos(y), [x, y], grid=[x=0:1:3, y=0:2:4])", "family": "grid: print {f} {grid}", "intent": "evaluate", "split": "test", "text": "print sin(x) cos(y) for x from 0 to 1 in 3 points and y from 0 to 2 in 4 points"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "integrate: compute the definite integral of {f} {lim}", "intent": "integrate", "split": "test", "text": "compute the definite integral of x y for x from 0 to 1 and y from 0 to 2"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "integrate: compute the definite integral of {f} {lim}", "intent": "integrate", "split": "test", "text": "compute the definite integral of x*y with x from 0 to 1 and y from 0 to 2"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "integrate: compute the definite integral of {f} {lim}", "intent": "integrate", "split": "test", "text": "compute the definite integral of x times y with x from 0 to 1 and y from 0 to 2"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "integrate: compute the definite integral of {f} {lim}", "intent": "integrate", "split": "test", "text": "compute the definite integral of x times y for x from 0 to 1 and y from 0 to 2"}
+{"explicit": "integrate_nd(x**2, [x=0:1])", "family": "integrate: compute the definite integral of {f} {lim}", "intent": "integrate", "split": "test", "text": "compute the definite integral of x^2 from x = 0 to 1"}
+{"explicit": "integrate_nd(x**2, [x=0:1])", "family": "integrate: compute the definite integral of {f} {lim}", "intent": "integrate", "split": "test", "text": "compute the definite integral of x squared for x from 0 to 1"}
+{"explicit": "integrate_nd(x**2, [x=0:1])", "family": "integrate: compute the definite integral of {f} {lim}", "intent": "integrate", "split": "test", "text": "compute the definite integral of x squared from x = 0 to 1"}
+{"explicit": "integrate_nd(x**2, [x=0:1])", "family": "integrate: compute the definite integral of {f} {lim}", "intent": "integrate", "split": "test", "text": "compute the definite integral of x^2 for x from 0 to 1"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "integrate: compute the definite integral of {f} {lim}", "intent": "integrate", "split": "test", "text": "compute the definite integral of exp(-x^2) for x from minus 3 to 3"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "integrate: compute the definite integral of {f} {lim}", "intent": "integrate", "split": "test", "text": "compute the definite integral of exp(-x^2) from x = -3 to 3"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "integrate: compute the definite integral of {f} {lim}", "intent": "integrate", "split": "test", "text": "compute the definite integral of e to the minus x squared from x = -3 to 3"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "integrate: compute the definite integral of {f} {lim}", "intent": "integrate", "split": "test", "text": "compute the definite integral of e to the minus x squared for x from minus 3 to 3"}
+{"explicit": "integrate_nd(sin(x), [x=0:pi])", "family": "integrate: compute the definite integral of {f} {lim}", "intent": "integrate", "split": "test", "text": "compute the definite integral of sin x for x from 0 to pi"}
+{"explicit": "integrate_nd(sin(x), [x=0:pi])", "family": "integrate: compute the definite integral of {f} {lim}", "intent": "integrate", "split": "test", "text": "compute the definite integral of sine of x for x between 0 and pi"}
+{"explicit": "integrate_nd(sin(x), [x=0:pi])", "family": "integrate: compute the definite integral of {f} {lim}", "intent": "integrate", "split": "test", "text": "compute the definite integral of sin x for x between 0 and pi"}
+{"explicit": "integrate_nd(sin(x), [x=0:pi])", "family": "integrate: compute the definite integral of {f} {lim}", "intent": "integrate", "split": "test", "text": "compute the definite integral of sine of x for x from 0 to pi"}
+{"explicit": "integrate_nd(x*y, [y=0:x, x=0:1])", "family": "integrate: compute the definite integral of {f} {lim}", "intent": "integrate", "split": "test", "text": "compute the definite integral of x y for y from 0 to x and x from 0 to 1"}
+{"explicit": "integrate_nd(x*y, [y=0:x, x=0:1])", "family": "integrate: compute the definite integral of {f} {lim}", "intent": "integrate", "split": "test", "text": "compute the definite integral of x*y for y from 0 to x and x from 0 to 1"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "integrate: numerically integrate {f} {lim}", "intent": "integrate", "split": "test", "text": "numerically integrate x times y for x from 0 to 1 and y from 0 to 2"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "integrate: numerically integrate {f} {lim}", "intent": "integrate", "split": "test", "text": "numerically integrate x y for x from 0 to 1 and y from 0 to 2"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "integrate: numerically integrate {f} {lim}", "intent": "integrate", "split": "test", "text": "numerically integrate x times y x=0:1, y=0:2"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "integrate: numerically integrate {f} {lim}", "intent": "integrate", "split": "test", "text": "numerically integrate x*y x=0:1, y=0:2"}
+{"explicit": "integrate_nd(x**2, [x=0:1])", "family": "integrate: numerically integrate {f} {lim}", "intent": "integrate", "split": "test", "text": "numerically integrate x^2 for x from 0 to 1"}
+{"explicit": "integrate_nd(x**2, [x=0:1])", "family": "integrate: numerically integrate {f} {lim}", "intent": "integrate", "split": "test", "text": "numerically integrate x squared dx from 0 to 1"}
+{"explicit": "integrate_nd(x**2, [x=0:1])", "family": "integrate: numerically integrate {f} {lim}", "intent": "integrate", "split": "test", "text": "numerically integrate x^2 from x = 0 to 1"}
+{"explicit": "integrate_nd(x**2, [x=0:1])", "family": "integrate: numerically integrate {f} {lim}", "intent": "integrate", "split": "test", "text": "numerically integrate x squared for x from 0 to 1"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "integrate: numerically integrate {f} {lim}", "intent": "integrate", "split": "test", "text": "numerically integrate e to the minus x squared for x from minus 3 to 3"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "integrate: numerically integrate {f} {lim}", "intent": "integrate", "split": "test", "text": "numerically integrate exp(-x^2) for x from minus 3 to 3"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "integrate: numerically integrate {f} {lim}", "intent": "integrate", "split": "test", "text": "numerically integrate exp(-x^2) from x = -3 to 3"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "integrate: numerically integrate {f} {lim}", "intent": "integrate", "split": "test", "text": "numerically integrate e to the minus x squared from x = -3 to 3"}
+{"explicit": "integrate_nd(sin(x), [x=0:pi])", "family": "integrate: numerically integrate {f} {lim}", "intent": "integrate", "split": "test", "text": "numerically integrate sin x for x from 0 to pi"}
+{"explicit": "integrate_nd(sin(x), [x=0:pi])", "family": "integrate: numerically integrate {f} {lim}", "intent": "integrate", "split": "test", "text": "numerically integrate sin x for x between 0 and pi"}
+{"explicit": "integrate_nd(sin(x), [x=0:pi])", "family": "integrate: numerically integrate {f} {lim}", "intent": "integrate", "split": "test", "text": "numerically integrate sine of x for x between 0 and pi"}
+{"explicit": "integrate_nd(sin(x), [x=0:pi])", "family": "integrate: numerically integrate {f} {lim}", "intent": "integrate", "split": "test", "text": "numerically integrate sine of x for x from 0 to pi"}
+{"explicit": "integrate_nd(x*y, [y=0:x, x=0:1])", "family": "integrate: numerically integrate {f} {lim}", "intent": "integrate", "split": "test", "text": "numerically integrate x*y for y from 0 to x and x from 0 to 1"}
+{"explicit": "integrate_nd(x*y, [y=0:x, x=0:1])", "family": "integrate: numerically integrate {f} {lim}", "intent": "integrate", "split": "test", "text": "numerically integrate x y for y from 0 to x and x from 0 to 1"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "integrate: what does the integral of {f} {lim} come to", "intent": "integrate", "split": "test", "text": "what does the integral of x times y x=0:1, y=0:2 come to"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "integrate: what does the integral of {f} {lim} come to", "intent": "integrate", "split": "test", "text": "what does the integral of x times y with x from 0 to 1 and y from 0 to 2 come to"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "integrate: what does the integral of {f} {lim} come to", "intent": "integrate", "split": "test", "text": "what does the integral of x y for x from 0 to 1 and y from 0 to 2 come to"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "integrate: what does the integral of {f} {lim} come to", "intent": "integrate", "split": "test", "text": "what does the integral of x*y for x from 0 to 1 and y from 0 to 2 come to"}
+{"explicit": "integrate_nd(x**2, [x=0:1])", "family": "integrate: what does the integral of {f} {lim} come to", "intent": "integrate", "split": "test", "text": "what does the integral of x^2 dx from 0 to 1 come to"}
+{"explicit": "integrate_nd(x**2, [x=0:1])", "family": "integrate: what does the integral of {f} {lim} come to", "intent": "integrate", "split": "test", "text": "what does the integral of x^2 for x from 0 to 1 come to"}
+{"explicit": "integrate_nd(x**2, [x=0:1])", "family": "integrate: what does the integral of {f} {lim} come to", "intent": "integrate", "split": "test", "text": "what does the integral of x squared from x = 0 to 1 come to"}
+{"explicit": "integrate_nd(x**2, [x=0:1])", "family": "integrate: what does the integral of {f} {lim} come to", "intent": "integrate", "split": "test", "text": "what does the integral of x squared dx from 0 to 1 come to"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "integrate: what does the integral of {f} {lim} come to", "intent": "integrate", "split": "test", "text": "what does the integral of e to the minus x squared from x = -3 to 3 come to"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "integrate: what does the integral of {f} {lim} come to", "intent": "integrate", "split": "test", "text": "what does the integral of e to the minus x squared for x from minus 3 to 3 come to"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "integrate: what does the integral of {f} {lim} come to", "intent": "integrate", "split": "test", "text": "what does the integral of exp(-x^2) from x = -3 to 3 come to"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "integrate: what does the integral of {f} {lim} come to", "intent": "integrate", "split": "test", "text": "what does the integral of exp(-x^2) for x from minus 3 to 3 come to"}
+{"explicit": "integrate_nd(sin(x), [x=0:pi])", "family": "integrate: what does the integral of {f} {lim} come to", "intent": "integrate", "split": "test", "text": "what does the integral of sin x for x from 0 to pi come to"}
+{"explicit": "integrate_nd(sin(x), [x=0:pi])", "family": "integrate: what does the integral of {f} {lim} come to", "intent": "integrate", "split": "test", "text": "what does the integral of sin x for x between 0 and pi come to"}
+{"explicit": "integrate_nd(sin(x), [x=0:pi])", "family": "integrate: what does the integral of {f} {lim} come to", "intent": "integrate", "split": "test", "text": "what does the integral of sine of x for x from 0 to pi come to"}
+{"explicit": "integrate_nd(sin(x), [x=0:pi])", "family": "integrate: what does the integral of {f} {lim} come to", "intent": "integrate", "split": "test", "text": "what does the integral of sine of x for x between 0 and pi come to"}
+{"explicit": "integrate_nd(x*y, [y=0:x, x=0:1])", "family": "integrate: what does the integral of {f} {lim} come to", "intent": "integrate", "split": "test", "text": "what does the integral of x y for y from 0 to x and x from 0 to 1 come to"}
+{"explicit": "integrate_nd(x*y, [y=0:x, x=0:1])", "family": "integrate: what does the integral of {f} {lim} come to", "intent": "integrate", "split": "test", "text": "what does the integral of x*y for y from 0 to x and x from 0 to 1 come to"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "integrate: integral of the function {f} {lim}", "intent": "integrate", "split": "test", "text": "integral of the function x y with x from 0 to 1 and y from 0 to 2"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "integrate: integral of the function {f} {lim}", "intent": "integrate", "split": "test", "text": "integral of the function x y for x from 0 to 1 and y from 0 to 2"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "integrate: integral of the function {f} {lim}", "intent": "integrate", "split": "test", "text": "integral of the function x times y x=0:1, y=0:2"}
+{"explicit": "integrate_nd(x*y, [x=0:1, y=0:2])", "family": "integrate: integral of the function {f} {lim}", "intent": "integrate", "split": "test", "text": "integral of the function x*y with x from 0 to 1 and y from 0 to 2"}
+{"explicit": "integrate_nd(x**2, [x=0:1])", "family": "integrate: integral of the function {f} {lim}", "intent": "integrate", "split": "test", "text": "integral of the function x^2 from x = 0 to 1"}
+{"explicit": "integrate_nd(x**2, [x=0:1])", "family": "integrate: integral of the function {f} {lim}", "intent": "integrate", "split": "test", "text": "integral of the function x^2 for x from 0 to 1"}
+{"explicit": "integrate_nd(x**2, [x=0:1])", "family": "integrate: integral of the function {f} {lim}", "intent": "integrate", "split": "test", "text": "integral of the function x squared from x = 0 to 1"}
+{"explicit": "integrate_nd(x**2, [x=0:1])", "family": "integrate: integral of the function {f} {lim}", "intent": "integrate", "split": "test", "text": "integral of the function x squared for x from 0 to 1"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "integrate: integral of the function {f} {lim}", "intent": "integrate", "split": "test", "text": "integral of the function exp(-x^2) for x from minus 3 to 3"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "integrate: integral of the function {f} {lim}", "intent": "integrate", "split": "test", "text": "integral of the function e to the minus x squared from x = -3 to 3"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "integrate: integral of the function {f} {lim}", "intent": "integrate", "split": "test", "text": "integral of the function exp(-x^2) from x = -3 to 3"}
+{"explicit": "integrate_nd(exp(-x**2), [x=-3:3])", "family": "integrate: integral of the function {f} {lim}", "intent": "integrate", "split": "test", "text": "integral of the function e to the minus x squared for x from minus 3 to 3"}
+{"explicit": "integrate_nd(sin(x), [x=0:pi])", "family": "integrate: integral of the function {f} {lim}", "intent": "integrate", "split": "test", "text": "integral of the function sin x for x between 0 and pi"}
+{"explicit": "integrate_nd(sin(x), [x=0:pi])", "family": "integrate: integral of the function {f} {lim}", "intent": "integrate", "split": "test", "text": "integral of the function sine of x for x between 0 and pi"}
+{"explicit": "integrate_nd(sin(x), [x=0:pi])", "family": "integrate: integral of the function {f} {lim}", "intent": "integrate", "split": "test", "text": "integral of the function sine of x for x from 0 to pi"}
+{"explicit": "integrate_nd(sin(x), [x=0:pi])", "family": "integrate: integral of the function {f} {lim}", "intent": "integrate", "split": "test", "text": "integral of the function sin x for x from 0 to pi"}
+{"explicit": "integrate_nd(x*y, [y=0:x, x=0:1])", "family": "integrate: integral of the function {f} {lim}", "intent": "integrate", "split": "test", "text": "integral of the function x y for y from 0 to x and x from 0 to 1"}
+{"explicit": "integrate_nd(x*y, [y=0:x, x=0:1])", "family": "integrate: integral of the function {f} {lim}", "intent": "integrate", "split": "test", "text": "integral of the function x*y for y from 0 to x and x from 0 to 1"}
+{"explicit": "line_integral((-y, x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "line: what is the work done by {F} {C} {L}", "intent": "line", "split": "test", "text": "what is the work done by (-y, x) along the curve (cos t, sin t) for t from 0 to 2 pi"}
+{"explicit": "line_integral((-y, x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "line: what is the work done by {F} {C} {L}", "intent": "line", "split": "test", "text": "what is the work done by (-y, x) along (cos t, sin t) for t from 0 to 2 pi"}
+{"explicit": "line_integral((-y, x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "line: what is the work done by {F} {C} {L}", "intent": "line", "split": "test", "text": "what is the work done by (-y, x) around the circle (cos(t), sin(t)) for t from 0 to 2pi"}
+{"explicit": "line_integral((-y, x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "line: what is the work done by {F} {C} {L}", "intent": "line", "split": "test", "text": "what is the work done by (-y, x) along (cos t, sin t) for t from 0 to 2pi"}
+{"explicit": "line_integral(x*y, curve=(t, t**2), t=0:1)", "family": "line: what is the work done by {F} {C} {L}", "intent": "line", "split": "test", "text": "what is the work done by x*y along the path (t, t squared) for t from 0 to 1"}
+{"explicit": "line_integral(x*y, curve=(t, t**2), t=0:1)", "family": "line: what is the work done by {F} {C} {L}", "intent": "line", "split": "test", "text": "what is the work done by x y along the path (t, t squared) for t from 0 to 1"}
+{"explicit": "line_integral(x*y, curve=(t, t**2), t=0:1)", "family": "line: what is the work done by {F} {C} {L}", "intent": "line", "split": "test", "text": "what is the work done by x y along (t, t^2) for t from 0 to 1"}
+{"explicit": "line_integral(x*y, curve=(t, t**2), t=0:1)", "family": "line: what is the work done by {F} {C} {L}", "intent": "line", "split": "test", "text": "what is the work done by x*y along (t, t^2) for t from 0 to 1"}
+{"explicit": "line_integral((-y, x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "line: compute the circulation of {F} {C} {L}", "intent": "line", "split": "test", "text": "compute the circulation of (-y, x) along the curve (cos t, sin t) for t from 0 to 2pi"}
+{"explicit": "line_integral((-y, x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "line: compute the circulation of {F} {C} {L}", "intent": "line", "split": "test", "text": "compute the circulation of (-y, x) around the circle (cos(t), sin(t)) for t from 0 to 2 pi"}
+{"explicit": "line_integral((-y, x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "line: compute the circulation of {F} {C} {L}", "intent": "line", "split": "test", "text": "compute the circulation of (-y, x) around the circle (cos(t), sin(t)) for t from 0 to 2pi"}
+{"explicit": "line_integral((-y, x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "line: compute the circulation of {F} {C} {L}", "intent": "line", "split": "test", "text": "compute the circulation of (-y, x) along (cos t, sin t) for t from 0 to 2pi"}
+{"explicit": "line_integral(x*y, curve=(t, t**2), t=0:1)", "family": "line: compute the circulation of {F} {C} {L}", "intent": "line", "split": "test", "text": "compute the circulation of x y along (t, t^2) for t from 0 to 1"}
+{"explicit": "line_integral(x*y, curve=(t, t**2), t=0:1)", "family": "line: compute the circulation of {F} {C} {L}", "intent": "line", "split": "test", "text": "compute the circulation of x*y along the path (t, t squared) for t from 0 to 1"}
+{"explicit": "line_integral(x*y, curve=(t, t**2), t=0:1)", "family": "line: compute the circulation of {F} {C} {L}", "intent": "line", "split": "test", "text": "compute the circulation of x*y along (t, t^2) for t from 0 to 1"}
+{"explicit": "line_integral(x*y, curve=(t, t**2), t=0:1)", "family": "line: compute the circulation of {F} {C} {L}", "intent": "line", "split": "test", "text": "compute the circulation of x y along the path (t, t squared) for t from 0 to 1"}
+{"explicit": "line_integral((-y, x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "line: integrate the field {F} {C} {L}", "intent": "line", "split": "test", "text": "integrate the field (-y, x) along (cos t, sin t) for t from 0 to 2 pi"}
+{"explicit": "line_integral((-y, x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "line: integrate the field {F} {C} {L}", "intent": "line", "split": "test", "text": "integrate the field (-y, x) along the curve (cos t, sin t) for t from 0 to 2pi"}
+{"explicit": "line_integral((-y, x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "line: integrate the field {F} {C} {L}", "intent": "line", "split": "test", "text": "integrate the field (-y, x) along the curve (cos t, sin t) for t from 0 to 2 pi"}
+{"explicit": "line_integral((-y, x), curve=(cos(t), sin(t)), t=0:2*pi)", "family": "line: integrate the field {F} {C} {L}", "intent": "line", "split": "test", "text": "integrate the field (-y, x) around the circle (cos(t), sin(t)) for t from 0 to 2pi"}
+{"explicit": "line_integral(x*y, curve=(t, t**2), t=0:1)", "family": "line: integrate the field {F} {C} {L}", "intent": "line", "split": "test", "text": "integrate the field x y along the path (t, t squared) for t from 0 to 1"}
+{"explicit": "line_integral(x*y, curve=(t, t**2), t=0:1)", "family": "line: integrate the field {F} {C} {L}", "intent": "line", "split": "test", "text": "integrate the field x*y along (t, t^2) for t from 0 to 1"}
+{"explicit": "line_integral(x*y, curve=(t, t**2), t=0:1)", "family": "line: integrate the field {F} {C} {L}", "intent": "line", "split": "test", "text": "integrate the field x*y along the path (t, t squared) for t from 0 to 1"}
+{"explicit": "line_integral(x*y, curve=(t, t**2), t=0:1)", "family": "line: integrate the field {F} {C} {L}", "intent": "line", "split": "test", "text": "integrate the field x y along (t, t^2) for t from 0 to 1"}
+{"explicit": "surface_flux((x, y, z), surface=(sin(u)*cos(v), sin(u)*sin(v), cos(u)), u=0:pi, v=0:2*pi)", "family": "flux: compute the surface integral of {F} {S} {L}", "intent": "flux", "split": "test", "text": "compute the surface integral of (x, y, z) through the surface r(u, v) = (sin(u) cos(v), sin(u) sin(v), cos(u)) for u from 0 to pi and v from 0 to 2 pi"}
+{"explicit": "surface_flux((x, y, z), surface=(sin(u)*cos(v), sin(u)*sin(v), cos(u)), u=0:pi, v=0:2*pi)", "family": "flux: compute the surface integral of {F} {S} {L}", "intent": "flux", "split": "test", "text": "compute the surface integral of (x, y, z) through the surface (sin u cos v, sin u sin v, cos u) for u from 0 to pi and v from 0 to 2 pi"}
+{"explicit": "surface_flux((0, 0, z), surface=(u, v, 1), u=0:1, v=0:1)", "family": "flux: compute the surface integral of {F} {S} {L}", "intent": "flux", "split": "test", "text": "compute the surface integral of (0, 0, z) across the surface (u, v, 1) for u from 0 to 1 and v from 0 to 1"}
+{"explicit": "surface_flux((0, 0, z), surface=(u, v, 1), u=0:1, v=0:1)", "family": "flux: compute the surface integral of {F} {S} {L}", "intent": "flux", "split": "test", "text": "compute the surface integral of (0, 0, z) through the surface (u, v, 1) for u from 0 to 1 and v from 0 to 1"}
+{"explicit": "surface_flux((x, y, z), surface=(sin(u)*cos(v), sin(u)*sin(v), cos(u)), u=0:pi, v=0:2*pi)", "family": "flux: the flux integral of {F} {S} {L}", "intent": "flux", "split": "test", "text": "the flux integral of (x, y, z) through the surface r(u, v) = (sin(u) cos(v), sin(u) sin(v), cos(u)) for u from 0 to pi and v from 0 to 2 pi"}
+{"explicit": "surface_flux((x, y, z), surface=(sin(u)*cos(v), sin(u)*sin(v), cos(u)), u=0:pi, v=0:2*pi)", "family": "flux: the flux integral of {F} {S} {L}", "intent": "flux", "split": "test", "text": "the flux integral of (x, y, z) through the surface (sin u cos v, sin u sin v, cos u) for u from 0 to pi and v from 0 to 2 pi"}
+{"explicit": "surface_flux((0, 0, z), surface=(u, v, 1), u=0:1, v=0:1)", "family": "flux: the flux integral of {F} {S} {L}", "intent": "flux", "split": "test", "text": "the flux integral of (0, 0, z) through the surface (u, v, 1) for u from 0 to 1 and v from 0 to 1"}
+{"explicit": "surface_flux((0, 0, z), surface=(u, v, 1), u=0:1, v=0:1)", "family": "flux: the flux integral of {F} {S} {L}", "intent": "flux", "split": "test", "text": "the flux integral of (0, 0, z) across the surface (u, v, 1) for u from 0 to 1 and v from 0 to 1"}
+{"explicit": "grad(x**2*y, [x, y], at=(1, 2))", "family": "grad: grad of {f} {at}", "intent": "grad", "split": "test", "text": "grad of x squared y at x = 1, y = 2"}
+{"explicit": "grad(x**2*y, [x, y], at=(1, 2))", "family": "grad: grad of {f} {at}", "intent": "grad", "split": "test", "text": "grad of x**2 y at (1, 2)"}
+{"explicit": "grad(x**2*y, [x, y], at=(1, 2))", "family": "grad: grad of {f} {at}", "intent": "grad", "split": "test", "text": "grad of x^2*y at the point (1, 2)"}
+{"explicit": "grad(x**2*y, [x, y], at=(1, 2))", "family": "grad: grad of {f} {at}", "intent": "grad", "split": "test", "text": "grad of x**2 y at the point (1, 2)"}
+{"explicit": "grad(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "grad: grad of {f} {at}", "intent": "grad", "split": "test", "text": "grad of x*y*z at (1, 2, 3)"}
+{"explicit": "grad(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "grad: grad of {f} {at}", "intent": "grad", "split": "test", "text": "grad of x y z at (1, 2, 3)"}
+{"explicit": "grad(x**3, [x], at=(2))", "family": "grad: grad of {f} {at}", "intent": "grad", "split": "test", "text": "grad of x cubed at x = 2"}
+{"explicit": "grad(x**3, [x], at=(2))", "family": "grad: grad of {f} {at}", "intent": "grad", "split": "test", "text": "grad of x cubed at 2"}
+{"explicit": "grad(x**3, [x], at=(2))", "family": "grad: grad of {f} {at}", "intent": "grad", "split": "test", "text": "grad of x^3 at x = 2"}
+{"explicit": "grad(x**3, [x], at=(2))", "family": "grad: grad of {f} {at}", "intent": "grad", "split": "test", "text": "grad of x^3 at 2"}
+{"explicit": "grad(x**2*y, [x, y], at=(1, 2))", "family": "grad: compute grad {f} {at}", "intent": "grad", "split": "test", "text": "compute grad x squared y at (1, 2)"}
+{"explicit": "grad(x**2*y, [x, y], at=(1, 2))", "family": "grad: compute grad {f} {at}", "intent": "grad", "split": "test", "text": "compute grad x squared y at x = 1, y = 2"}
+{"explicit": "grad(x**2*y, [x, y], at=(1, 2))", "family": "grad: compute grad {f} {at}", "intent": "grad", "split": "test", "text": "compute grad x**2 y at x = 1, y = 2"}
+{"explicit": "grad(x**2*y, [x, y], at=(1, 2))", "family": "grad: compute grad {f} {at}", "intent": "grad", "split": "test", "text": "compute grad x^2*y at (1, 2)"}
+{"explicit": "grad(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "grad: compute grad {f} {at}", "intent": "grad", "split": "test", "text": "compute grad x y z at (1, 2, 3)"}
+{"explicit": "grad(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "grad: compute grad {f} {at}", "intent": "grad", "split": "test", "text": "compute grad x*y*z at (1, 2, 3)"}
+{"explicit": "grad(x**3, [x], at=(2))", "family": "grad: compute grad {f} {at}", "intent": "grad", "split": "test", "text": "compute grad x cubed at x = 2"}
+{"explicit": "grad(x**3, [x], at=(2))", "family": "grad: compute grad {f} {at}", "intent": "grad", "split": "test", "text": "compute grad x^3 at x = 2"}
+{"explicit": "grad(x**3, [x], at=(2))", "family": "grad: compute grad {f} {at}", "intent": "grad", "split": "test", "text": "compute grad x cubed at 2"}
+{"explicit": "grad(x**3, [x], at=(2))", "family": "grad: compute grad {f} {at}", "intent": "grad", "split": "test", "text": "compute grad x^3 at 2"}
+{"explicit": "grad(x**2*y, [x, y], at=(1, 2))", "family": "grad: what's the gradient vector of {f} {at}", "intent": "grad", "split": "test", "text": "what's the gradient vector of x**2 y at the point (1, 2)"}
+{"explicit": "grad(x**2*y, [x, y], at=(1, 2))", "family": "grad: what's the gradient vector of {f} {at}", "intent": "grad", "split": "test", "text": "what's the gradient vector of x^2*y at x = 1, y = 2"}
+{"explicit": "grad(x**2*y, [x, y], at=(1, 2))", "family": "grad: what's the gradient vector of {f} {at}", "intent": "grad", "split": "test", "text": "what's the gradient vector of x^2*y at the point (1, 2)"}
+{"explicit": "grad(x**2*y, [x, y], at=(1, 2))", "family": "grad: what's the gradient vector of {f} {at}", "intent": "grad", "split": "test", "text": "what's the gradient vector of x squared y at x = 1, y = 2"}
+{"explicit": "grad(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "grad: what's the gradient vector of {f} {at}", "intent": "grad", "split": "test", "text": "what's the gradient vector of x*y*z at (1, 2, 3)"}
+{"explicit": "grad(x*y*z, [x, y, z], at=(1, 2, 3))", "family": "grad: what's the gradient vector of {f} {at}", "intent": "grad", "split": "test", "text": "what's the gradient vector of x y z at (1, 2, 3)"}
+{"explicit": "grad(x**3, [x], at=(2))", "family": "grad: what's the gradient vector of {f} {at}", "intent": "grad", "split": "test", "text": "what's the gradient vector of x cubed at 2"}
+{"explicit": "grad(x**3, [x], at=(2))", "family": "grad: what's the gradient vector of {f} {at}", "intent": "grad", "split": "test", "text": "what's the gradient vector of x cubed at x = 2"}
+{"explicit": "grad(x**3, [x], at=(2))", "family": "grad: what's the gradient vector of {f} {at}", "intent": "grad", "split": "test", "text": "what's the gradient vector of x^3 at x = 2"}
+{"explicit": "grad(x**3, [x], at=(2))", "family": "grad: what's the gradient vector of {f} {at}", "intent": "grad", "split": "test", "text": "what's the gradient vector of x^3 at 2"}
+{"explicit": "div((x, y, z), [x, y, z], at=(1, 2, 3))", "family": "div: compute div {F} {at}", "intent": "div", "split": "test", "text": "compute div (x, y, z) at (1, 2, 3)"}
+{"explicit": "div((x, y, z), [x, y, z], at=(1, 2, 3))", "family": "div: compute div {F} {at}", "intent": "div", "split": "test", "text": "compute div (x, y, z) at x = 1, y = 2, z = 3"}
+{"explicit": "div((x*y, y*z, x*z), [x, y, z], at=(1, 1, 1))", "family": "div: compute div {F} {at}", "intent": "div", "split": "test", "text": "compute div (x*y, y*z, z*x) at x = 1, y = 1, z = 1"}
+{"explicit": "div((x*y, y*z, x*z), [x, y, z], at=(1, 1, 1))", "family": "div: compute div {F} {at}", "intent": "div", "split": "test", "text": "compute div (x*y, y*z, z*x) at (1, 1, 1)"}
+{"explicit": "div((x*y, y*z, x*z), [x, y, z], at=(1, 1, 1))", "family": "div: compute div {F} {at}", "intent": "div", "split": "test", "text": "compute div (x y, y z, z x) at x = 1, y = 1, z = 1"}
+{"explicit": "div((x*y, y*z, x*z), [x, y, z], at=(1, 1, 1))", "family": "div: compute div {F} {at}", "intent": "div", "split": "test", "text": "compute div (x y, y z, z x) at (1, 1, 1)"}
+{"explicit": "div((x**2, y), [x, y], at=(2, 3))", "family": "div: compute div {F} {at}", "intent": "div", "split": "test", "text": "compute div (x^2, y) at (2, 3)"}
+{"explicit": "div((x**2, y), [x, y], at=(2, 3))", "family": "div: compute div {F} {at}", "intent": "div", "split": "test", "text": "compute div (x squared, y) at (2, 3)"}
+{"explicit": "div((x, y, z), [x, y, z], at=(1, 2, 3))", "family": "div: the div of {F} {at}", "intent": "div", "split": "test", "text": "the div of (x, y, z) at x = 1, y = 2, z = 3"}
+{"explicit": "div((x, y, z), [x, y, z], at=(1, 2, 3))", "family": "div: the div of {F} {at}", "intent": "div", "split": "test", "text": "the div of (x, y, z) at (1, 2, 3)"}
+{"explicit": "div((x*y, y*z, x*z), [x, y, z], at=(1, 1, 1))", "family": "div: the div of {F} {at}", "intent": "div", "split": "test", "text": "the div of (x y, y z, z x) at (1, 1, 1)"}
+{"explicit": "div((x*y, y*z, x*z), [x, y, z], at=(1, 1, 1))", "family": "div: the div of {F} {at}", "intent": "div", "split": "test", "text": "the div of (x y, y z, z x) at x = 1, y = 1, z = 1"}
+{"explicit": "div((x*y, y*z, x*z), [x, y, z], at=(1, 1, 1))", "family": "div: the div of {F} {at}", "intent": "div", "split": "test", "text": "the div of (x*y, y*z, z*x) at (1, 1, 1)"}
+{"explicit": "div((x*y, y*z, x*z), [x, y, z], at=(1, 1, 1))", "family": "div: the div of {F} {at}", "intent": "div", "split": "test", "text": "the div of (x*y, y*z, z*x) at x = 1, y = 1, z = 1"}
+{"explicit": "div((x**2, y), [x, y], at=(2, 3))", "family": "div: the div of {F} {at}", "intent": "div", "split": "test", "text": "the div of (x squared, y) at (2, 3)"}
+{"explicit": "div((x**2, y), [x, y], at=(2, 3))", "family": "div: the div of {F} {at}", "intent": "div", "split": "test", "text": "the div of (x^2, y) at (2, 3)"}
+{"explicit": "curl_at((-y, x, 0), [x, y, z], at=(1, 2, 0))", "family": "curl: compute curl {F} {at}", "intent": "curl", "split": "test", "text": "compute curl (-y, x, 0) at (1, 2, 0)"}
+{"explicit": "curl_at((-y, x, 0), [x, y, z], at=(1, 2, 0))", "family": "curl: compute curl {F} {at}", "intent": "curl", "split": "test", "text": "compute curl (-y, x, 0) at x = 1, y = 2, z = 0"}
+{"explicit": "curl_at((y*z, x*z, x*y), [x, y, z], at=(1, 1, 1))", "family": "curl: compute curl {F} {at}", "intent": "curl", "split": "test", "text": "compute curl (y z, x z, x y) at (1, 1, 1)"}
+{"explicit": "curl_at((y*z, x*z, x*y), [x, y, z], at=(1, 1, 1))", "family": "curl: compute curl {F} {at}", "intent": "curl", "split": "test", "text": "compute curl (y*z, x*z, x*y) at (1, 1, 1)"}
+{"explicit": "curl_at((-y, x, 0), [x, y, z], at=(1, 2, 0))", "family": "curl: what is curl {F} {at}", "intent": "curl", "split": "test", "text": "what is curl (-y, x, 0) at (1, 2, 0)"}
+{"explicit": "curl_at((-y, x, 0), [x, y, z], at=(1, 2, 0))", "family": "curl: what is curl {F} {at}", "intent": "curl", "split": "test", "text": "what is curl (-y, x, 0) at x = 1, y = 2, z = 0"}
+{"explicit": "curl_at((y*z, x*z, x*y), [x, y, z], at=(1, 1, 1))", "family": "curl: what is curl {F} {at}", "intent": "curl", "split": "test", "text": "what is curl (y z, x z, x y) at (1, 1, 1)"}
+{"explicit": "curl_at((y*z, x*z, x*y), [x, y, z], at=(1, 1, 1))", "family": "curl: what is curl {F} {at}", "intent": "curl", "split": "test", "text": "what is curl (y*z, x*z, x*y) at (1, 1, 1)"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "root: find the zero of {f} {br}", "intent": "root", "split": "test", "text": "find the zero of cos x - x for x between 0 and 1"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "root: find the zero of {f} {br}", "intent": "root", "split": "test", "text": "find the zero of cosine of x minus x for x between 0 and 1"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "root: find the zero of {f} {br}", "intent": "root", "split": "test", "text": "find the zero of cos(x) - x for x from 0 to 1"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "root: find the zero of {f} {br}", "intent": "root", "split": "test", "text": "find the zero of cos(x) - x for x between 0 and 1"}
+{"explicit": "root_find(x**2 - 2, x, bracket=x=1:2, method=bisect)", "family": "root: find the zero of {f} {br}", "intent": "root", "split": "test", "text": "find the zero of x squared minus 2 for x between 1 and 2"}
+{"explicit": "root_find(x**2 - 2, x, bracket=x=1:2, method=bisect)", "family": "root: find the zero of {f} {br}", "intent": "root", "split": "test", "text": "find the zero of x^2 - 2 for x between 1 and 2"}
+{"explicit": "root_find(x**2 - 2, x, bracket=x=1:2, method=bisect)", "family": "root: find the zero of {f} {br}", "intent": "root", "split": "test", "text": "find the zero of x squared minus 2 between 1 and 2"}
+{"explicit": "root_find(x**2 - 2, x, bracket=x=1:2, method=bisect)", "family": "root: find the zero of {f} {br}", "intent": "root", "split": "test", "text": "find the zero of x^2 - 2 between 1 and 2"}
+{"explicit": "root_find(x**3 - 2*x - 5, x, start=x=2, method=newton)", "family": "root: find the zero of {f} {br}", "intent": "root", "split": "test", "text": "find the zero of x cubed minus 2 x minus 5 starting from x = 2"}
+{"explicit": "root_find(x**3 - 2*x - 5, x, start=x=2, method=newton)", "family": "root: find the zero of {f} {br}", "intent": "root", "split": "test", "text": "find the zero of x^3 - 2x - 5 near 2"}
+{"explicit": "root_find(x**3 - 2*x - 5, x, start=x=2, method=newton)", "family": "root: find the zero of {f} {br}", "intent": "root", "split": "test", "text": "find the zero of x^3 - 2x - 5 starting at 2"}
+{"explicit": "root_find(x**3 - 2*x - 5, x, start=x=2, method=newton)", "family": "root: find the zero of {f} {br}", "intent": "root", "split": "test", "text": "find the zero of x^3 - 2x - 5 starting from x = 2"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "root: where is {f} equal to zero {br}", "intent": "root", "split": "test", "text": "where is cos x - x equal to zero for x between 0 and 1"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "root: where is {f} equal to zero {br}", "intent": "root", "split": "test", "text": "where is cos(x) - x equal to zero between 0 and 1"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "root: where is {f} equal to zero {br}", "intent": "root", "split": "test", "text": "where is cosine of x minus x equal to zero between 0 and 1"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "root: where is {f} equal to zero {br}", "intent": "root", "split": "test", "text": "where is cos x - x equal to zero for x from 0 to 1"}
+{"explicit": "root_find(x**2 - 2, x, bracket=x=1:2, method=bisect)", "family": "root: where is {f} equal to zero {br}", "intent": "root", "split": "test", "text": "where is x squared minus 2 equal to zero between 1 and 2"}
+{"explicit": "root_find(x**2 - 2, x, bracket=x=1:2, method=bisect)", "family": "root: where is {f} equal to zero {br}", "intent": "root", "split": "test", "text": "where is x squared minus 2 equal to zero for x between 1 and 2"}
+{"explicit": "root_find(x**2 - 2, x, bracket=x=1:2, method=bisect)", "family": "root: where is {f} equal to zero {br}", "intent": "root", "split": "test", "text": "where is x^2 - 2 equal to zero between 1 and 2"}
+{"explicit": "root_find(x**2 - 2, x, bracket=x=1:2, method=bisect)", "family": "root: where is {f} equal to zero {br}", "intent": "root", "split": "test", "text": "where is x^2 - 2 equal to zero for x between 1 and 2"}
+{"explicit": "root_find(x**3 - 2*x - 5, x, start=x=2, method=newton)", "family": "root: where is {f} equal to zero {br}", "intent": "root", "split": "test", "text": "where is x^3 - 2x - 5 equal to zero starting from x = 2"}
+{"explicit": "root_find(x**3 - 2*x - 5, x, start=x=2, method=newton)", "family": "root: where is {f} equal to zero {br}", "intent": "root", "split": "test", "text": "where is x^3 - 2x - 5 equal to zero near 2"}
+{"explicit": "root_find(x**3 - 2*x - 5, x, start=x=2, method=newton)", "family": "root: where is {f} equal to zero {br}", "intent": "root", "split": "test", "text": "where is x^3 - 2x - 5 equal to zero starting at 2"}
+{"explicit": "root_find(x**3 - 2*x - 5, x, start=x=2, method=newton)", "family": "root: where is {f} equal to zero {br}", "intent": "root", "split": "test", "text": "where is x cubed minus 2 x minus 5 equal to zero starting from x = 2"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "root: for which x is {f} zero {br}", "intent": "root", "split": "test", "text": "for which x is cos(x) - x zero for x from 0 to 1"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "root: for which x is {f} zero {br}", "intent": "root", "split": "test", "text": "for which x is cos x - x zero for x from 0 to 1"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "root: for which x is {f} zero {br}", "intent": "root", "split": "test", "text": "for which x is cos x - x zero for x between 0 and 1"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "root: for which x is {f} zero {br}", "intent": "root", "split": "test", "text": "for which x is cos x - x zero between 0 and 1"}
+{"explicit": "root_find(x**2 - 2, x, bracket=x=1:2, method=bisect)", "family": "root: for which x is {f} zero {br}", "intent": "root", "split": "test", "text": "for which x is x^2 - 2 zero for x between 1 and 2"}
+{"explicit": "root_find(x**2 - 2, x, bracket=x=1:2, method=bisect)", "family": "root: for which x is {f} zero {br}", "intent": "root", "split": "test", "text": "for which x is x^2 - 2 zero between 1 and 2"}
+{"explicit": "root_find(x**2 - 2, x, bracket=x=1:2, method=bisect)", "family": "root: for which x is {f} zero {br}", "intent": "root", "split": "test", "text": "for which x is x squared minus 2 zero between 1 and 2"}
+{"explicit": "root_find(x**2 - 2, x, bracket=x=1:2, method=bisect)", "family": "root: for which x is {f} zero {br}", "intent": "root", "split": "test", "text": "for which x is x squared minus 2 zero for x between 1 and 2"}
+{"explicit": "root_find(x**3 - 2*x - 5, x, start=x=2, method=newton)", "family": "root: for which x is {f} zero {br}", "intent": "root", "split": "test", "text": "for which x is x cubed minus 2 x minus 5 zero near 2"}
+{"explicit": "root_find(x**3 - 2*x - 5, x, start=x=2, method=newton)", "family": "root: for which x is {f} zero {br}", "intent": "root", "split": "test", "text": "for which x is x^3 - 2x - 5 zero near 2"}
+{"explicit": "root_find(x**3 - 2*x - 5, x, start=x=2, method=newton)", "family": "root: for which x is {f} zero {br}", "intent": "root", "split": "test", "text": "for which x is x^3 - 2x - 5 zero starting at 2"}
+{"explicit": "root_find(x**3 - 2*x - 5, x, start=x=2, method=newton)", "family": "root: for which x is {f} zero {br}", "intent": "root", "split": "test", "text": "for which x is x cubed minus 2 x minus 5 zero starting from x = 2"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "root: run root finding on {f} {br}", "intent": "root", "split": "test", "text": "run root finding on cosine of x minus x between 0 and 1"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "root: run root finding on {f} {br}", "intent": "root", "split": "test", "text": "run root finding on cos x - x between 0 and 1"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "root: run root finding on {f} {br}", "intent": "root", "split": "test", "text": "run root finding on cos(x) - x for x from 0 to 1"}
+{"explicit": "root_find(-x + cos(x), x, bracket=x=0:1, method=bisect)", "family": "root: run root finding on {f} {br}", "intent": "root", "split": "test", "text": "run root finding on cos x - x for x from 0 to 1"}
+{"explicit": "root_find(x**2 - 2, x, bracket=x=1:2, method=bisect)", "family": "root: run root finding on {f} {br}", "intent": "root", "split": "test", "text": "run root finding on x squared minus 2 for x between 1 and 2"}
+{"explicit": "root_find(x**2 - 2, x, bracket=x=1:2, method=bisect)", "family": "root: run root finding on {f} {br}", "intent": "root", "split": "test", "text": "run root finding on x^2 - 2 for x between 1 and 2"}
+{"explicit": "root_find(x**2 - 2, x, bracket=x=1:2, method=bisect)", "family": "root: run root finding on {f} {br}", "intent": "root", "split": "test", "text": "run root finding on x^2 - 2 between 1 and 2"}
+{"explicit": "root_find(x**2 - 2, x, bracket=x=1:2, method=bisect)", "family": "root: run root finding on {f} {br}", "intent": "root", "split": "test", "text": "run root finding on x squared minus 2 between 1 and 2"}
+{"explicit": "root_find(x**3 - 2*x - 5, x, start=x=2, method=newton)", "family": "root: run root finding on {f} {br}", "intent": "root", "split": "test", "text": "run root finding on x cubed minus 2 x minus 5 starting at 2"}
+{"explicit": "root_find(x**3 - 2*x - 5, x, start=x=2, method=newton)", "family": "root: run root finding on {f} {br}", "intent": "root", "split": "test", "text": "run root finding on x^3 - 2x - 5 starting at 2"}
+{"explicit": "root_find(x**3 - 2*x - 5, x, start=x=2, method=newton)", "family": "root: run root finding on {f} {br}", "intent": "root", "split": "test", "text": "run root finding on x cubed minus 2 x minus 5 starting from x = 2"}
+{"explicit": "root_find(x**3 - 2*x - 5, x, start=x=2, method=newton)", "family": "root: run root finding on {f} {br}", "intent": "root", "split": "test", "text": "run root finding on x cubed minus 2 x minus 5 near 2"}
+{"explicit": null, "family": "oos: do it for me: {t}", "intent": "out_of_scope", "split": "test", "text": "do it for me: the flux through the sphere"}
+{"explicit": null, "family": "oos: do it for me: {t}", "intent": "out_of_scope", "split": "test", "text": "do it for me: the integral of x squared"}
+{"explicit": null, "family": "oos: do it for me: {t}", "intent": "out_of_scope", "split": "test", "text": "do it for me: stokes theorem"}
+{"explicit": null, "family": "oos: do it for me: {t}", "intent": "out_of_scope", "split": "test", "text": "do it for me: the gradient of x y"}
+{"explicit": null, "family": "oos: what's the trick for {t}", "intent": "out_of_scope", "split": "test", "text": "what's the trick for the integral of x squared"}
+{"explicit": null, "family": "oos: what's the trick for {t}", "intent": "out_of_scope", "split": "test", "text": "what's the trick for the divergence theorem"}
+{"explicit": null, "family": "oos: what's the trick for {t}", "intent": "out_of_scope", "split": "test", "text": "what's the trick for the gradient of x y"}
+{"explicit": null, "family": "oos: what's the trick for {t}", "intent": "out_of_scope", "split": "test", "text": "what's the trick for problem 3"}
+{"explicit": null, "family": "oos: how should i set up {t}", "intent": "out_of_scope", "split": "test", "text": "how should i set up the flux through the sphere"}
+{"explicit": null, "family": "oos: how should i set up {t}", "intent": "out_of_scope", "split": "test", "text": "how should i set up the curl of (-y, x, 0)"}
+{"explicit": null, "family": "oos: how should i set up {t}", "intent": "out_of_scope", "split": "test", "text": "how should i set up problem 3"}
+{"explicit": null, "family": "oos: how should i set up {t}", "intent": "out_of_scope", "split": "test", "text": "how should i set up the integral of x squared"}
+{"explicit": null, "family": "oos: explain how to get {t}", "intent": "out_of_scope", "split": "test", "text": "explain how to get problem 3"}
+{"explicit": null, "family": "oos: explain how to get {t}", "intent": "out_of_scope", "split": "test", "text": "explain how to get the flux through the sphere"}
+{"explicit": null, "family": "oos: explain how to get {t}", "intent": "out_of_scope", "split": "test", "text": "explain how to get this integral"}
+{"explicit": null, "family": "oos: explain how to get {t}", "intent": "out_of_scope", "split": "test", "text": "explain how to get stokes theorem"}
+{"explicit": null, "family": "oos: could you finish {t}", "intent": "out_of_scope", "split": "test", "text": "could you finish the gradient of x y"}
+{"explicit": null, "family": "oos: could you finish {t}", "intent": "out_of_scope", "split": "test", "text": "could you finish problem 3"}
+{"explicit": null, "family": "oos: could you finish {t}", "intent": "out_of_scope", "split": "test", "text": "could you finish the flux through the sphere"}
+{"explicit": null, "family": "oos: could you finish {t}", "intent": "out_of_scope", "split": "test", "text": "could you finish stokes theorem"}
+{"explicit": null, "family": "oos: what steps lead to {t}", "intent": "out_of_scope", "split": "test", "text": "what steps lead to the integral of x squared"}
+{"explicit": null, "family": "oos: what steps lead to {t}", "intent": "out_of_scope", "split": "test", "text": "what steps lead to stokes theorem"}
+{"explicit": null, "family": "oos: what steps lead to {t}", "intent": "out_of_scope", "split": "test", "text": "what steps lead to the flux through the sphere"}
+{"explicit": null, "family": "oos: what steps lead to {t}", "intent": "out_of_scope", "split": "test", "text": "what steps lead to problem 3"}

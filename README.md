@@ -12,7 +12,7 @@ The [architecture document](docs/architecture/architecture.pdf) covers the indiv
 
 ## What works now
 
-Phases 1 and 2 implement the communication and memory system and a hand-written IEEE-754 single-precision (`fp32`) floating-point unit. Phase 3 adds six CORDIC functions to that FPU and protocol version 0.3. Phase 4 adds an expression unit that runs a compiled program over thousands of points on the FPGA, with an exact accumulator, so the board can do double, triple, line and flux integrals and sample gradient, divergence and curl (protocol version 0.4). All four phases have been tested on the board. The host can send commands to the FPGA design, read and write its scratchpad, and run four kernels:
+Phases 1 and 2 implement the communication and memory system and a hand-written IEEE-754 single-precision (`fp32`) floating-point unit. Phase 3 adds six CORDIC functions to that FPU and protocol version 0.3. Phase 4 adds an expression unit that runs a compiled program over thousands of points on the FPGA, with an exact accumulator, so the board can do double, triple, line and flux integrals and sample gradient, divergence and curl (protocol version 0.4). All four phases have been tested on the board. Phase 5 adds `mathaccel chat`, which turns a request typed in words into one of these operations and shows it before running it (see [Phase 5](#phase-5-typing-requests-in-words)). The host can send commands to the FPGA design, read and write its scratchpad, and run four kernels:
 
 - `NOP` performs no memory operation and reports one kernel clock cycle.
 - `FILL` writes a chosen 32-bit value to a range of scratchpad words and reports the number of kernel clock cycles used.
@@ -73,9 +73,10 @@ hw/tb/          Reference vectors, SV and pyuvm UVM environments, RMII PHY
                 model, board-level Ethernet test, cocotb tests
 sw/mathaccel/   Python driver, UART/UDP/simulator transports, fp32,
                 CORDIC, EVU and Ethernet reference models, SymPy
-                compiler (compiler/), calculus tools (calc.py), CLI
+                compiler (compiler/), calculus tools (calc.py), CLI,
+                and the `chat` text-to-operation translator (agent/)
 sw/tests/       Driver, framing, Ethernet, reference-model, compiler,
-                calc and CPU-benchmark tests
+                calc, CPU-benchmark and translator tests
 native/rust/    Optional CRC/COBS backend, PyO3 bindings and native tests
 spec/accel.toml Protocol constants shared by hardware and software
 tools/          Spec and CORDIC table generators, ULP measurement, board
@@ -213,6 +214,39 @@ I put the lowest clock count in each row in bold.
 
 I measured the CPU's package energy too. The board's needs an external power meter, since the Nexys A7 has no sensor the design can read. [The CPU comparison](docs/phase4-cpu-comparison.md) has every table, the method, the energy, and a clock-by-clock profile of where the EVU spends its time. I kept the [measurement inputs](docs/evidence/phase4/README.md) with the source so I can rebuild those tables later. I kept the faults, fixes and still-open Ethernet issue in my [errors log](docs/errors_log.md).
 
+## Phase 5: typing requests in words
+
+Typing `mathaccel calc integrate "x*y" x=0:1 y=0:2` every time was slower than I wanted, so phase 5 adds `mathaccel chat`. I type a request the way I'd say it, such as "5 divided by 9" or "integrate x times y for x from 0 to 1 and y from 0 to 2". It prints the exact operation it's about to run, runs it on the board, and gives the answer with its flags and where the time went:
+
+```text
+math> integrate x times y for x from 0 to 1 and y from 0 to 2
+  integrate_nd(x*y, [x=0:1, y=0:2])
+  1
+  translate 12.25 ms | link + host 11.39 ms | kernel 73.62 us
+```
+
+My classes don't allow generative AI to solve problems for me, so I built the translator so that it can't. It only turns the words I typed into an operation; choosing the equations and setting up the problem stay my job.
+
+- **A classifier only picks the kind of request.** A frozen sentence encoder (all-MiniLM-L6-v2, pinned to one revision) with a small logistic-regression head sorts each sentence into one of eight operations or "out of scope". It never produces a number or a formula, and it isn't a language model.
+- **Fixed rules read the math.** `sw/mathaccel/agent/spoken_math.py` reads the sentence's structure first: the formula, the variables, the limits and the points, each as its own field. Only the formula field goes into the math parser. Words like "squared", "sine of" and "degrees" are converted by rules, and every conversion is shown.
+- **Nothing I didn't type.** Every number in the operation has to trace back to my text or to a unit conversion I asked for. Requests to solve, derive or explain are refused, and that refusal rule runs before the classifier and can't be overruled.
+- **When it isn't sure, it asks.** If the classifier isn't confident, or a word went unused, chat shows the operation and waits for Enter instead of running it.
+- **Typos and short forms, but no guessing.** A fixed table writes out short forms like `int`, `frm` and `d/dx`. A one-letter typo of a known word ("minux") is fixed only when there's exactly one candidate, and chat always says so and asks first. Function names, Greek letters and number words are never changed, and anything with two readings, like `x2` or `e^2x`, is refused with both readings named.
+
+I trained and tested it only on sentences from templates, and I kept whole template families out of training so the test sentences really were new phrasings. My first three test sets missed the 95% exact-operation target, at 94.6%, 91.8% and 89.5%. Fixing individual phrasings didn't close the gap, so I rebuilt the reader around the structure of the request. On a fourth, untouched test set of 454 sentences, every gate passed:
+
+| Gate | Result |
+|---|---|
+| Intent correct | 100% (454/454) |
+| Exact operation | 97.2% (418/454) |
+| Out-of-scope requests that ran | 0 of 24 |
+| Wrong operations run or even proposed | 0 |
+| Numbers I didn't type | 0 |
+
+I tested 336 sentences I typed myself for set 5a. On the first scored run, 66 of 156 operation targets matched exactly (42.3%), with two wrong operations run and three proposed. A separate, AI-generated set 6 exposed more parsing errors. The classifier's first run matched 215 of 441 targets (48.8%). After fixes it matched 224 of 441 (50.8%), with zero wrong proposals and one remaining exact-operation mismatch. That case computed sine of 30 degrees with a different sequence of operations than the reference. The [verification results](docs/verification.md#phase-5-results) and [errors log](docs/errors_log.md) record both runs.
+
+On 2026-11-16 I ran all 418 exact translations from test set 4 on the board over Ethernet and UART. Every result and flag matched the bit-accurate model, and every clock count was in bounds. Median translation took 10.5 to 14.3 ms. Ethernet link and host time ranged from 1.4 ms for evaluation to 11.5 ms for root finding. A later Ethernet run checked 658 exact translations across sets 4 and 5a, and a UART run checked 224 from set 6. Both recorded zero result, flag, or cycle-count mismatches. The [board results](docs/verification.md#phase-5-board-results) have the timing table and raw reports.
+
 ## Run the current version
 
 Use Python 3.11 or newer. On macOS or Linux:
@@ -226,6 +260,18 @@ mathaccel --port sim bench
 ```
 
 On Windows PowerShell, create the environment with `python -m venv .venv` and activate it with `.venv\Scripts\Activate.ps1`, then run the same install, test, and CLI commands.
+
+### Chat
+
+`mathaccel --port sim chat` works straight away with keyword rules. For the trained classifier, install the `chat` extra (PyTorch, sentence-transformers, scikit-learn) and download the encoder once (about 90 MB). After that it loads from the local cache and never goes online:
+
+```bash
+python -m pip install -e ".[dev,chat]"
+python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('sentence-transformers/all-MiniLM-L6-v2', revision='1110a243fdf4706b3f48f1d95db1a4f5529b4d41')"
+mathaccel --port udp:192.168.10.2 chat
+```
+
+Inside chat, `:why` shows how the last sentence was read, `:port` switches device, and `:quit` leaves. `MATHACCEL_INTENT=keywords` or `=classifier` forces one scorer.
 
 ### Optional Rust framing
 

@@ -1,0 +1,27 @@
+{
+ "C": 4.0,
+ "cv_margin_min": 0.8,
+ "cv_probability_min": 0.9,
+ "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+ "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+ "extra_sha256": {
+  "phrases_extra.jsonl": "f4d462484ff341dbc95bb06fc7c9c534f7d81f38716561d2cc9f050f2709a569",
+  "phrases_test.jsonl": "96b2373a3df69e03423b45019c662bc8d87e294d28e84435cc9683bf495a08ff",
+  "set5/phrases_set5a_dev.jsonl": "a46eaad9766d9018fab419bb0919b5bfff65649a3cc6ae65bb7b0b2128f1cfc3",
+  "set5/phrases_set5a_scored.jsonl": "ec257012b2d1eca6b2575fb1abde10a8c80c655462608f2f1069667bb61a6d93"
+ },
+ "folds": 5,
+ "head_sha256": "6e8c751440cea6ee433b3ff54d0491eba8a58a63fde55644260a6c2759bb8e66",
+ "held_out_family_accuracy": 0.9965343415248897,
+ "held_out_run_straight_away": 2823,
+ "margin_min": 0.8,
+ "phrases": 3174,
+ "phrases_train_sha256": "24e8e891e1ac013a33354c2615061b27ab1d89b334d570df64851cc3cd1b2a84",
+ "probability_min": 0.9,
+ "versions": {
+  "numpy": "2.4.6",
+  "python": "3.11.9",
+  "sklearn": "1.9.1",
+  "torch": "2.15.0+cpu"
+ }
+}

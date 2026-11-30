@@ -120,6 +120,97 @@ The pytest count includes `test_evu.py` (compiler, model and quadrature), `test_
 
 xsim found one bug the other simulators missed: a function call in a port expression gave every run an X descriptor address. Verilator re-evaluates it anyway, and the hardware would have been fine. The details are in [errors_log.md](errors_log.md) under E-33.
 
+## Phase 5 checks
+
+Phase 5 is software only: `mathaccel chat` and the translator in `sw/mathaccel/agent/`. The RTL didn't change. Its checks have to show two things. The translator turns my words into the operation I meant, and never into one I didn't ask for. And whatever it builds runs on the board exactly as on the model. The [scoring and board reports](evidence/phase5/) contain the recorded results.
+
+### How the phase 5 tests work
+
+* **Phrases.** `tools/gen_phrases.py` builds every sentence from templates, and I wrote the expected operation for each template by hand. Templates come in families, and whole families go to either training or testing, so the test sentences are phrasings the classifier and I never tuned on. `test_agent_phrases.py` checks that the committed files match the generator, that no family or sentence is in both splits, and that every intent is in both. I recorded the SHA-256 of each new test set before changing the rules, and I only fixed rule gaps that showed up in the training split.
+* **Rules.** `test_agent_rules.py` (107 tests) covers number and unit words, the structured reader (formula, variables, limits, points and root variable as separate fields), the loose-number and two-formula errors, the no-new-numbers check, refusals, and the chat loop driven by a list of lines. It runs them on `sim`.
+* **Classifier.** `test_agent_intent.py` checks that the trained head matches its manifest and the training phrases' hash. It also checks that the keyword refusal can't be overruled, that the ask-first thresholds never go below the 0.80 / 0.30 floor, and that nothing runs wrong on either split. It's skipped where PyTorch or the cached encoder are missing.
+* **Gates.** `tools/eval_intent.py` is the only tool that reads the test split for the classifier. It counts intent accuracy, exact operation, out-of-scope phrases that ran, new numbers, wrong operations run unasked, and wrong operations proposed. A wrong operation shown for confirmation still counts as a failure.
+* **My own typing (milestone 6).** `tools/set5.py` holds 42 targets written as math notation. I typed 8 sentences for each; `set5.py build` splits them by target into a development half (19 targets) and a scored half (23). Rules were changed only for patterns in the development half. The scored half was scored blind once, with `eval_intent.py --set 5a-scored --final`. Sentences that need math they don't state (Ohm's law, "the unit sphere") are tagged `[held]` and must not run. A02 sentences ("sin x + 1") must ask first.
+* **Board.** `tools/chat_board.py` runs every test phrase that translated exactly on both the model and a second device. It compares results and flags bit for bit, checks FPU clocks against the model's exact count and EVU clocks against `cycle_bounds`, and records the translate, link and kernel time.
+
+### Phase 5 results
+
+| Check | Command from the repository root | Result |
+|---|---|---|
+| Translator tests | `python -m pytest -q sw/tests/test_agent_rules.py sw/tests/test_agent_phrases.py sw/tests/test_agent_intent.py` | 207 passed |
+| Python tests | `python -m pytest -q` | 688 passed |
+| Lint | `python -m ruff check sw tools` | Passed |
+| Gates on test set 4 (454 sentences, 36 held-out families) | `python tools/eval_intent.py` | Classifier: intent 100%, exact operation 97.2% (418/454), 24/24 out-of-scope refused, 0 new numbers, 0 wrong operations run or proposed. Keywords alone: intent 94.5%, 11/24 refused |
+| Ask first | same | 237 of the 418 ran straight away, 181 asked first, all with the right operation. It was 230 and 188 until E-81 (four flux sentences stopped on "integral"), and 234 and 184 until milestone 6 (short forms let more run; "cos x - x" asks first since 6c) |
+| My typing, development half (152 sentences) | `python tools/eval_intent.py --set 5a-dev` | exact operation 44.5% (57/128), baseline 23.4%; 0 wrong operations run or proposed; 8/8 held back; 0 of 8 ask-first sentences ran unasked |
+| Milestone 7: test set 4 (training data since 7d) | `python tools/eval_intent.py` | exact 430/430 (E-74 fixed), 253 straight away, 177 asked, 0 wrong run or proposed |
+| Milestone 7: set 5a, all 336 (development and training) | `python tools/eval_intent.py --set 5a-all` | exact 79.9% (227/284), was 43.3% at the start of milestone 7; 0 wrong run or proposed; 28/28 held back |
+| Milestone 7: set 6, 504 AI-generated sentences, blind once | `python tools/eval_intent.py --set 6 --final` | exact 48.8% (215/441); 8 ran wrong and 8 proposed wrong, 12 of them real faults (E-97) and 4 equivalent operations. After the fixes: 50.8%, 0 proposed wrong, 1 "wrong" that is the same angle by another route |
+| My typing, scored half (184 sentences), blind | `python tools/eval_intent.py --set 5a-scored --final` | exact operation 42.3% (66/156), baseline 25.0%; 2 ran wrong and 3 proposed wrong (E-91). After fixing them: 0 ran wrong, 2 proposed wrong ("cosine of pi over 3" read as cos(π)/3, asking first), 20/20 held back |
+| Classifier speed | same | median 7.3 ms and 9.2 ms per sentence in two runs on the CPU (it varies with what else the laptop is doing) |
+| Driver path without a board | `python tools/chat_board.py --port udpsim --out <file>` | 418 phrases, 38 operations, 0 mismatches, 0 clock problems |
+
+The 12 sentences that failed in the original set 4 run came from one family ("for which x is f zero", E-74). The family was fixed after set 4 joined training. The earlier test sets 1 to 3 missed the exact-operation gate at 94.6%, 91.8%, and 89.5%. [Set 1 report](evidence/phase5/intent-eval-m3.json), [set 2 report](evidence/phase5/intent-eval-m3b.json), and [set 3 report](evidence/phase5/intent-eval-m3c.json).
+
+| Frozen test fixture | SHA-256 |
+|---|---|
+| Set 2 (462 phrases) | `053cfc677c219b032b60f64cedd6b95e6ce5a324ed4d3307eba887a0d889f650` |
+| Set 3 (454 phrases) | `a848f3908339129407bd8732a6425b71239411be1b78bb8fa3057783dc9c41f0` |
+| Set 4 (454 phrases) | `96b2373a3df69e03423b45019c662bc8d87e294d28e84435cc9683bf495a08ff` |
+
+Set 4 and all 336 sentences from set 5a later joined training. On that development rerun, set 4 matched 430 of 430 operation targets and set 5a matched 228 of 284 (80.3%). [Set 5a development report](evidence/phase5/intent-eval-set5a-all.json).
+
+Set 6 contains 504 AI-generated sentences, with 441 operation targets. The first classifier run reached 48.8% exact (215/441), with eight wrong operations scored as automatic and eight scored as proposals. A rerun after parser changes reached 50.8% (224/441), with one automatic exact-operation mismatch and zero wrong proposals. Both runs held all 27 ambiguous phrases and ran zero out-of-scope requests. These counts come from translator scoring. [First-run counts](evidence/phase5/intent-eval-set6.json), [post-fix rerun](evidence/phase5/intent-eval-set6-after-fixes.json), and [errors E-97 and E-98](errors_log.md#phase-5-set-6-scoring).
+
+### Phase 5 board results
+
+I ran these on 2026-11-16, on a bitstream rebuilt from main that day. It routed at WNS +0.237 ns and WHS +0.033 ns, the link ran at 100 Mbps, and the board reported protocol v0.4. The RTL is the same as in the square-root update; only the host software is new.
+
+| Check | Command | Result |
+|---|---|---|
+| Test set 4 over Ethernet | `python tools/chat_board.py --port udp:192.168.10.2` | 418 phrases, 38 distinct operations: 0 mismatches in any result or flag, 0 FPU clock counts off the model, 0 EVU runs outside `cycle_bounds` |
+| Test set 4 over the UART | `python tools/chat_board.py --port COM3 --out docs/evidence/phase5/board-run-uart.json` | the same, and every phrase's kernel clocks identical to the Ethernet run |
+| Refused and unreadable phrases | same | the 24 out-of-scope and 12 E-74 phrases never reached the board |
+| By hand | `mathaccel --port udp:192.168.10.2 chat` | "5 divided by 9" ran `DIV(5, 9)` = 0x3F0E38E4, NX; "solve problem 4 for me" was refused; the double integral of x·y gave 1 |
+| Link errors | `mathaccel --port udp:192.168.10.2 status` | 0 CRC and 0 frame errors afterwards |
+
+After milestone 6 (2026-11-25, same bitstream, reprogrammed after a power cycle):
+
+| Check | Command | Result |
+|---|---|---|
+| Set 5a, both halves, over the UART | `python tools/chat_board.py --port COM3 --phrases sw/mathaccel/agent/data/set5/phrases_set5a_dev.jsonl sw/mathaccel/agent/data/set5/phrases_set5a_scored.jsonl --out docs/evidence/phase5/board-run-set5a-uart.json` | 123 sentences that translated exactly, 35 distinct operations: 0 mismatches, 0 clock problems |
+| Test set 4 again, over the UART | `python tools/chat_board.py --port COM3 --out docs/evidence/phase5/board-run-uart.json` | 418 phrases, 38 operations: 0 mismatches, 0 clock problems |
+| Set 5a on the driver path without a board | `python tools/chat_board.py --port udpsim --phrases ...` | 123 sentences, 0 mismatches |
+| Set 5a over Ethernet | `python tools/chat_board.py --port udp:192.168.10.2 --phrases <both halves> --out docs/evidence/phase5/board-run-set5a.json` | 123 sentences, 35 operations: 0 mismatches, 0 clock problems |
+| Test set 4 again, over Ethernet | `python tools/chat_board.py --port udp:192.168.10.2` | 418 phrases, 38 operations: 0 mismatches, 0 clock problems |
+| Link errors | `mathaccel --port udp:192.168.10.2 status` | 0 CRC and 0 frame errors afterwards; `eth_bringup.py` passed every check first |
+| Milestone 7: sets 4 and 5a over Ethernet | `python tools/chat_board.py --port udp:192.168.10.2 --phrases <set 4> <set 5a halves> --out docs/evidence/phase5/board-run-m7.json` | 658 sentences, 46 operations: 0 mismatches, 0 clock problems |
+| Milestone 7: set 6 over the UART | `python tools/chat_board.py --port COM3 --phrases sw/mathaccel/agent/data/set6/phrases_set6.jsonl --out docs/evidence/phase5/board-run-set6-uart.json` | 224 sentences, 40 operations: 0 mismatches, 0 clock problems |
+
+The later [Ethernet run](evidence/phase5/board-run-m7.json) checked 658 exact translations representing 46 distinct operations across sets 4 and 5a. It recorded zero mismatches and zero clock problems.
+
+On set 6, the [UART run](evidence/phase5/board-run-set6-uart.json) checked all 224 exact translations, representing 40 distinct operations. It recorded zero result or flag mismatches and zero clock problems.
+
+Median time per request in the [original set 4 Ethernet run](evidence/phase5/board-run.json):
+
+| Intent | Phrases | Translate (ms) | Link + host (ms) | Kernel (µs) |
+|---|---|---|---|---|
+| evaluate | 224 | 11.3 | 1.4 | 0.6 |
+| integrate | 72 | 12.1 | 4.5 | 4.1 |
+| root | 36 | 12.1 | 11.5 | 32.5 |
+| grad | 30 | 10.5 | 2.4 | 2.6 |
+| line | 24 | 13.0 | 6.2 | 5.5 |
+| div | 16 | 12.3 | 1.8 | 1.4 |
+| curl | 8 | 12.1 | 3.7 | 3.0 |
+| flux | 8 | 14.3 | 8.9 | 147.9 |
+
+Over UART, link and host time was 2.6 to 8.8 times longer. [UART report](evidence/phase5/board-run-uart.json).
+
+What this doesn't show:
+
+* **Everyday typing.** Set 5a measured 42.3% exact on its first scored run. Set 6 measures AI-generated phrasing and provides a separate parser stress test.
+* **Big requests.** The test requests are small, so translation dominates. A large integral would spend most of its time in the kernel, as in phase 4.
+
 ## FPU block environment (`hw/tb/uvm/fpu`)
 
 ```

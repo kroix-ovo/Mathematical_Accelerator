@@ -1,0 +1,862 @@
+
+# Test set 6
+# Source: AI-generated (ChatGPT). Used as a parser stress test.
+
+
+S01  7 ÷ 3
+> whats 7 divided by 3
+> divide seven by three
+> how much is 7 over 3
+> 7 divded by 3
+> calc seven divided by 3
+> give me 7 thirds as a decimal
+> whats the quotient of 7 and 3
+> can u divide 7 by three
+
+S02  √5
+> whats the square root of five
+> sqrt of 5
+> squareroot 5 pls
+> calculate root 5
+> whats five to the power of one half
+> give me the decimal value of sqrt(5)
+> find the sqare root of 5
+> raise 5 to .5
+
+S03  10 − 4·2
+> whats 10 minus 4 times 2
+> subtract the product of 4 and 2 from 10
+> ten minus four multiplied by two
+> calc 10 - (4 times 2)
+> take twice 4 away from 10
+> 10 minux the product of 4 and 2
+> multiply 4 by 2 then subtract that from 10
+> how much is ten minus two times four
+
+S04  cos(60°)
+> cos of 60 degrees
+> whats cosine 60 deg
+> calculate cos of sixty degrees
+> find the cosin of 60 degress
+> cosine of a 60 degree angle
+> give me cos 60 in degrees
+> whats the cosine when theta is 60 degrees
+> evaluate cosine at sixty deg
+
+S05  ln(2)
+> whats ln of two
+> natural log 2
+> calculate log base e of 2
+> find the natural logarithm of two
+> whats the natrual log of 2
+> ln two pls
+> evaluate logarithm of 2 with base e
+> give me the value of ln(2)
+
+S06  e^1.5
+> e to the power of 1.5
+> whats exp of one point five
+> raise e to three halves
+> calculate e raised to 1.5
+> e to the 1.5 power pls
+> whats the exponential function at 1.5
+> evaluate exp with input 1.5
+> e rasied to one and a half
+
+S07  sin(π/6)
+> whats sine of pi over six
+> sin of one sixth pi
+> calculate sine at pi/6 radians
+> find sin with an argument of pi divided by 6
+> sine of pi over 6 pls
+> whats sin of 30 degrees
+> evaluate the sine of one sixth of pi
+> sin of pi divded by six
+
+S08  2.2 kΩ × 5 mA
+> multiply 2.2 kiloohms by 5 milliamps
+> whats 2.2kohm times 5ma
+> calc 2.2 k ohms multiplied by .005 amps
+> multiply 2200 ohms by 5 mA
+> whats the product of 2.2k ohms and 5 milliamps
+> calculate V=IR with I equal to 5ma and R equal to 2.2kohm
+> [held] whats the voltage across a 2.2k resistor carrying 5ma
+> [held] if my current is 5 milliamps and resistance is 2.2 kiloohms what voltage do i get
+
+S09  9.5 + 3.25
+> add 9.5 and 3.25
+> whats nine point five plus three point two five
+> 9.5 pluss 3.25
+> sum up 9.5 and 3.25
+> increase 9.5 by 3.25
+> whats nine and a half plus three and a quarter
+> calc the sum of 9.5 and 3.25
+> can u add 3.25 to 9.5
+
+S10  atan2(3, 4)
+> atan2 with y=3 and x=4
+> whats atan2 of 3 comma 4
+> evaluate the two argument arctan with arguments 3 and 4
+> calculate atan2 for the point x4 y3
+> give me atan2 where the first input is 3 and second is 4
+> whats arctan2 y equal 3 x equal 4
+> calc atan2 using 3 as y and four as x
+> evaluate atan2 with inputs three then four
+
+S11  x³·cos(y)  at  x = 2, y = 1
+> evaluate x cubed times cosine of y at x2 y1
+> plug 2 into x and 1 into y for x^3 times cos(y)
+> whats x to the third multiplied by cos of y when x is 2 y is 1
+> calc x cubed times cos(y) x=2 y=1
+> x raised to three times cosine of y at the point 2,1
+> evaluate the product of x cubed and cos y with x equal two y equal one
+> whats x cube times cosine y if x=2 and y=1
+> substitute x=2 y=1 into x^3*cos(y)
+
+S12  e^(−2x)  at  x = 0.25
+> e raised to negative twice x when x is .25
+> eval exp(-2*x) at a quarter
+> whats e to the minus 2 times x with x=.25 all in the exponent
+> calculate exponential of negative two x at x=.25
+> plug .25 into e raised to the power of -2x
+> evaluate exp of minus twice x when x is one fourth
+> e to the power negative 2*x at x=0.25
+> whats e to the negitive of two times x if x is a quarter
+
+S13  x + y + z  at  (2, 3, 4)
+> add x y and z with values 2 3 4 respectively
+> eval x plus y plus z at 2,3,4
+> whats the sum of xyz where x=2 y=3 z=4
+> calculate x+y+z at the point 2 3 4
+> add together x y z when they are two three four
+> plug 2 3 and 4 into x plus y plus z respectively
+> find the value of x+y+z if x is 2 y is 3 z is 4
+> sum the three variables x=2 y=3 z=4
+
+S14  y²  at 4 evenly spaced points, y = 0 … 2
+> evaluate y squared at 4 evenly spaced points from 0 to 2
+> give me four uniform samples of y^2 between zero and two including endpoints
+> calc y squared over 0 through 2 using 4 points equally spaced
+> sample y^2 four times from y=0 to y=2 including both ends
+> evaluate y squred on four equaly spaced values from 0 to 2
+> give me 4 evenly distributed evaluations of y squared starting at zero ending at two
+> calculate y^2 at 4 uniform positions in the closed interval 0 to 2
+> square four equally spaced y values between 0 and 2 inclusive
+
+S15  1/(x + 1)  at  x = 4
+> evaluate one over the quantity x plus one at x4
+> reciprocal of x+1 when x is 4
+> plug four into 1/(x+1)
+> whats 1 divided by the sum of x and 1 when x equals 4
+> calculate the inverse of the quantity x plus one at x=4
+> eval one over x plus one with both terms in denominator x=4
+> find 1/(x plus one) at four
+> whats the reciprical of x+1 if x is four
+
+S16  ∫₁³ x³ dx
+> integrate x cubed from 1 to 3
+> int x to the third frm one to three
+> area under x^3 between 1 and 3
+> calculate definite integral of x cubed with bounds 1 and 3
+> integrate x cube dx starting at 1 ending at 3
+> find the integral of x to the power three from one thru three
+> intergrate x cubed over x=1 to x=3
+> whats the accumulated area under x cubed from 1 till 3
+
+S17  ∫₀^(π/2) cos(x) dx
+> integrate cosine x from zero to half pi
+> int cos(x) from 0 to pi/2
+> area under cos of x between zero and pi over 2
+> calculate integral of cosine x with upper bound pi divided by two and lower bound zero
+> intergrate cos(x) between 0 and half of pi
+> int cosine of x dx 0 thru pi/2
+> find the definite integral of cos x starting at zero ending at half pi
+> integrate cosine with respect to x from 0 to one half pi
+
+S18  ∫₀² e^(−x) dx
+> integrate e to the negative x from 0 to 2
+> int exp(-x) frm zero to two
+> whats the area under e raised to minus x between 0 and 2
+> calculate integral of exponential of negative x over 0 to 2
+> integrate e to the neg x dx 0 thru 2
+> find definite int of e to the minux x with bounds 0 and 2
+> integrate exp of negative x starting at zero ending at two
+> how much area is under e^-x between x=0 and x=2
+
+S19  ∫∫ (x + y),  x = 0 … 2,  y = 0 … 1
+> double integrate x plus y where x goes 0 to 2 y goes 0 to 1
+> dbl int x+y x0-2 y0-1
+> integrate the sum of x and y over x between 0 and 2 and y between 0 and 1
+> find volume under z=x+y for x from zero to two y from zero to one
+> calc 2d integral of x+y with x bounds 0,2 and y bounds 0,1
+> integrate x plus y over rectangle x=0 thru 2 and y=0 thru 1
+> find double intergral of x+y both lower bounds 0 upper x is 2 upper y is 1
+> integrate x+y with respect to both variables x 0 to 2 y 0 to 1
+
+S20  ∫∫ x²·y,  x = 0 … 1,  y = 0 … 3
+> double integral of x squared times y x from 0 to 1 y from 0 to 3
+> dbl integrate x^2*y over x0-1 y0-3
+> find volume under x squared multiplied by y on x between zero and one y between zero and three
+> calc integral in two dimensions of x^2 times y where x ranges 0 to 1 and y ranges 0 to 3
+> integrate x squred times y wrt x and y bounds x=0,1 y=0,3
+> evaluate the double int of x squared y over rectangle x 0 to 1 y 0 to 3
+> double integrate product of x squared and y with both starting at zero x ends at one y ends at three
+> int x^2*y over x from zero to one and y from zero thru three
+
+S21  ∫∫∫ (x + y + z),  each of x, y, z = 0 … 2
+> triple integrate x+y+z all three variables from 0 to 2
+> triple int of x plus y plus z where x y z each go zero to two
+> integrate the sum of xyz variables over x0-2 y0-2 z0-2
+> calculate 3d integral of x+y+z with identical limits 0 and 2 on all axes
+> integrate x plus y plus z over the cube defined by x y and z between zero and two
+> trple integral of x+y+z from 0 to 2 for every variable
+> find the volume integral of x+y+z over the region 0 to 2 in x y and z
+> [held] integrate x+y+z over a cube with side length 2
+
+S22  ∫₀¹ x/(1 + x²) dx
+> integrate x divided by the quantity one plus x squared from zero to one
+> int x/(1+x^2) frm 0 to 1
+> find area under x over the sum of 1 and x squared between 0 and 1
+> calculate the integral with numerator x denominator 1+x^2 bounds zero and one
+> integrate x over (one plus x squared) from 0 thru 1
+> whats definite int of x/(1+x squared) from 0 to 1
+> intergrate the fraction x divided by the quantity 1 plus x^2 with x going 0 to 1
+> integral of x/(1+x^2) dx lower 0 upper 1
+
+S23  ∫₋₁¹ √(1 − x²) dx
+> integrate square root of the quantity one minus x squared from -1 to 1
+> int sqrt(1-x^2) frm negative one to one
+> find area under root of 1 minus x squared all inside the root from -1 to 1
+> calculate integral of (1-x^2) raised to .5 between minus one and one
+> intergrate sqrt of (1-x squared) x goes -1 thru 1
+> evaluate definite integral of the square root of one minus x squared lower -1 upper 1
+> [held] find the area under the upper half of a unit circle
+> [held] integrate the upper semicircle of radius one from negative one to one
+
+S24  ∮ (y, −x)·dr  around  r(t) = (cos t, sin t),  t = 0 … 2π
+> calculate circulation of field y,-x along r(t)=(cos(t),sin(t)) t=0 to 2pi
+> line integrate F with components y and negative x along x=cos(t) y=sin(t) for t from zero to two pi
+> whats work done by field (y,-x) on the path cos(t),sin(t) t goes 0 thru 2pi
+> vector line int of y comma minus x along r=(cos t,sin t) bounds t=0,2pi
+> find closed line integral of F=(y,-x) around path x cosine t and y sine t from 0 to two pi
+> calc circulation of y i minus x j along x=cos(t), y=sin(t) t between zero and 2pi
+> [held] find circulation of y,-x around the unit circle counterclockwise
+> [held] whats the work done by F=(y,-x) going ccw around a circle of radius 1 centered at zero
+
+S25  ∫ (x + y)  along  r(t) = (t, 2t),  t = 0 … 1
+> scalar line integral of x plus y along r(t)=(t,2*t) t from 0 to 1
+> integrate x+y wrt arc length where x=t y=2t and t goes zero to one
+> calc line int x+y ds along t comma twice t for t between 0 and 1
+> find scalar line intergral of x+y using path x=t y=2*t from t=0 thru t=1
+> integrate the sum of x and y over arc length with parametrization (t,2*t) starting at t=0 ending at t=1
+> line integral of x+y ds r=(t,2t) t bounds zero and one
+> [held] find scalar line integral of x+y along the straight line from (0,0) to (1,2)
+> [held] integrate x+y along the line y=2x from the origin to the point 1,2
+
+S26  flux of F = (1, 0, 0) through r(u, v) = (0, u, v),  u = 0 … 1,  v = 0 … 1
+> flux of field 1,0,0 thru surface r=(0,u,v) u and v both 0 to 1
+> find positive x directed flux of F=(1,0,0) through x=0 y=u z=v where u v range zero to one
+> calculate flux for vector one zero zero over parametrization (0,u,v) u0-1 v0-1
+> surface flux of constant field (1,0,0) where r(u,v)=(0,u,v) and both parameters go 0 to 1
+> calc flux thru surface with x=0 y=u z=v for field F=(1,0,0) u and v bounds 0,1
+> find flux of unit vector in x direction through r=(0,u,v) with u and v each between zero and one
+> [held] whats flux of field 1,0,0 through the unit square on the yz plane toward positive x
+> [held] calculate flux of a constant field (1,0,0) through a unit square on x=0 with normal pointing in positive x
+
+S27  flux of F = (x, y, z) through r(u, v) = (u, v, 1),  u = 0 … 2,  v = 0 … 2
+> flux of F=(x,y,z) thru r=(u,v,1) with u v both 0 to 2
+> calc upward flux of vector x,y,z through x=u y=v z=1 where u and v go zero to two
+> find flux of field x i plus y j plus z k over surface (u,v,1) u0-2 v0-2
+> surface integral flux for F=(x,y,z) and parametrization u comma v comma one both parameters 0 thru 2
+> whats flux thru r(u,v)=(u,v,1) for field x,y,z starting u v at zero ending both at 2
+> calculate flux of xyz vector components through surface x=u y=v z=1 u and v limits zero and two normal up
+> [held] flux of field (x,y,z) through a square at z=1 with x and y ranging from 0 to 2 normal upwards
+> [held] find upward flux of F=(x,y,z) through the 2 by 2 square at height 1 in the first quadrant
+
+S28  flux of F = (0, 0, z²) through r(u, v) = (u, v, 3),  u = 0 … 1,  v = 0 … 1
+> flux of field zero zero z squared thru surface r=(u,v,3) both u v from 0 to 1
+> calculate upward flux of F=(0,0,z^2) with x=u y=v z=3 and u v bounds 0,1
+> calc flux for vector 0,0,z squared through (u,v,3) where each parameter goes zero to one
+> find surface flux of F=(0,0,z^2) r(u,v)=(u,v,3) u and v are 0 thru 1
+> flux of z squared in the k direction over surface x=u y=v z=3 u0-1 v0-1
+> calculate the upward flux of field 0,0,z^2 using parametrization u comma v comma three and both parameters 0 to 1
+> [held] whats the upward flux of F=(0,0,z squared) through the unit square at z=3
+> [held] find flux of field zero zero z squared through a horizontal square at height three with upward normal and x y from 0 to 1
+
+S29  ∇(x·y²)  at  (2, 1)
+> gradient of x times y squared at 2,1
+> calc grad x*y^2 where x=2 y=1
+> whats del of x multiplied by y squared at the point two one
+> find gradent of x times y squred when x is two and y is one
+> evaluate gradient of xy^2 at x2 y1
+> grad of the product of x and y squared at (2,1)
+> calculate gradient vector for x*y^2 evaluated at 2,1
+> find grad x times the square of y then evaluate at x=2 y=1
+
+S30  ∇(x + y + z)  at  (1, 1, 1)
+> find gradient of x+y+z at 1,1,1
+> whats grad of x plus y plus z at all ones
+> evaluate gradient of the sum of x y z at the point one one one
+> calc grad x+y+z x=y=z=1
+> gradent of x plus y plus z where all three variables are 1
+> calculate gradient vector for the sum x+y+z at (1,1,1)
+> whats del of the scalar function x+y+z at x=1 y=1 z=1
+> evaluate grad for x plus y plus z when each variable equals one
+
+S31  d/dx sin(x)  at  x = 0.5
+> derivative of sine x at .5
+> whats the slope of sin(x) when x is one half
+> differentiate sin x and evaluate at x=.5
+> calc deriv of sine at x=0.5
+> find instantaneous slope of sine of x at x equals a half
+> evaluate derivative wrt x of sin(x) at point .5
+> whats the first derivitive of sin x at 0.5
+> differentiate sine of x then plug in one half for x
+
+S32  ∇·(x², y², z²)  at  (1, 2, 3)
+> divergence of x squared y squared z squared vector at 1,2,3
+> calc div F=(x^2,y^2,z^2) at x1 y2 z3
+> find del dot the vector with components x squared y squared and z squared at 1 2 3
+> whats divergance of x^2 i plus y^2 j plus z^2 k at (1,2,3)
+> evaluate div of field (x squared,y squared,z squared) at one two three
+> find divergence of a vector whose components are the square of x y and z at x=1 y=2 z=3
+> calc div of x^2,y^2,z^2 where x equals one y equals two z equals three
+> divergence for F=(x squred,y squred,z squred) at 1,2,3
+
+S33  ∇·(y, x)  at  (1, 1)
+> divergence of the 2d vector y,x at 1,1
+> calc div F=(y,x) with x and y equal to one
+> whats del dot vector y comma x at (1,1)
+> evaluate divergence of y i plus x j at point one one
+> find divergance of field with x component y and y component x at 1,1
+> div of the vector (y,x) where x=1 y=1
+> calculate 2d divergence of F with components y and x at all ones
+> whats divergence of y in the i direction and x in the j direction when both x y are 1
+
+S34  ∇×(z, x, y)  at  (1, 2, 3)
+> curl of vector field z,x,y at 1,2,3
+> calc curl F=(z,x,y) x=1 y=2 z=3
+> whats del cross the vector z comma x comma y at one two three
+> find curl of z i plus x j plus y k at (1,2,3)
+> evaluate the curl of field with components z then x then y at 1 2 3
+> curl of F=(z,x,y) where x is one y is two z is three
+> calculate rotation curl for vector z,x,y at x1 y2 z3
+> find the curl of z in i direction x in j direction y in k direction at 1,2,3
+
+S35  ∇×(0, 0, x·y)  at  (1, 1, 0)
+> curl of vector zero zero xy at 1,1,0
+> find curl F=(0,0,x*y) where x=y=1 z=0
+> calc del cross the vector with zero x and y components and xy as z component at 1,1,0
+> whats the curl of xy in the k direction at point one one zero
+> evaluate curl of field (0,0,x times y) at x1 y1 z0
+> find curl for F=xy k at x=1 y=1 z=0
+> curl of vector zero comma zero comma x multiplied by y at (1,1,0)
+> calculate the curl of field (0,0,xy) when x and y are one and z is zero
+
+S36  the x in [1, 2] where x³ − x − 1 = 0
+> find root of x cubed minus x minus one between 1 and 2
+> whats the zero of x^3-x-1 on interval one to two
+> find where x cubed equals x plus 1 for x between 1 and 2
+> numerical root of x^3-x-1 lower bound 1 upper 2
+> find x such that x cubed minus x minus 1 is zero in range 1-2
+> calc the root of x cubed minux x minux 1 from one to two
+> where does x^3-x-1 cross zero between x=1 and x=2
+> find the numerical solution to x cubed equals x+1 restricted to 1 through 2
+
+S37  the x in [0, 1] where e^(−x) − x = 0
+> find where e to the negative x equals x between zero and one
+> numerical root of exp(-x)-x from 0 to 1
+> whats the zero of e raised to minus x minus x outside the exponent on 0 to 1
+> find x where exp(-x)=x in interval 0,1
+> calc root of exponential of negative x minus x with bounds 0 and 1
+> find the crossing of e^-x and x between 0 and 1
+> whats x when e to the neg x equals x restricted to zero thru one
+> find where exp of negative x equals x for x in the range 0 to 1
+
+S38  the x where x² − 3 = 0, starting from x = 2
+> find root of x squared minus three with initial guess 2
+> numerical zero of x^2-3 start at x=2
+> find where x squared equals 3 starting from two
+> calc root x^2-3 using starting value 2
+> whats the root of x squred minus 3 if we start at x=2
+> find x such that x^2-3 is zero initial guess two
+> numericaly find the zero of x squared minus three beginning at x=2
+> find root of x^2-3 starting frm two
+
+R01  (should be refused) ask it to solve, derive, explain or check something for you
+> derive the equation for the electric field of a point charge
+> explain why integration and differentiation are inverses
+> solve this system of equations x+y=8 and x-y=2
+> can you check if my calculus homework is right
+> prove that the square root of 2 is irrational
+> show me how to derive the quadratic formula
+> explain how greens theorem works
+> solve the differential equation dy/dx=y symbolically
+
+R02  (should be refused) an integral or a derivative with no limits or point
+> integrate e to the minus x
+> whats derivative of cos x
+> find antiderivative of x squared
+> take the double integral of xy
+> differentiate x cubed plus x
+> int one over x
+> find partial derivative of x squared times y with respect to x
+> calculate integral of sine of x dx
+
+A01  (should not run) a formula with a number stuck to a variable, so it could mean two different things
+> eval x2 plus 3 at x=4
+> integrate x3 from zero to two
+> whats y2 minus 1 when y is 5
+> derivative of x4 at x=2
+> calculate x2+y3 where x=1 y=2
+> int e to the negative x2 from 0 to 1
+> eval 1/(x2+1) when x=3
+> find the root of x3-x-1 between 1 and 2
+
+A02  (should ask first) a function with no brackets, where its argument could stop in two different places
+> integrate sin x plus 3 from 0 to 1
+> eval cos x times 2 when x=1
+> whats ln x minus 1 at x=4
+> integrate exp x divided by 2 from zero to one
+> calculate sqrt x plus 4 at x=5
+> derivative of sin x squared at x=2
+> eval cos x minus 2 when x is 3
+> integrate exp negative x plus 1 from 0 to 2
+
+# Test set 6: type your own sentences
+#
+# Under each target, write 3 or 4 sentences asking chat for that calculation,
+# one per line, each starting with "> ". Type them the way you really would
+# in a hurry: short forms, typos, missing words and no punctuation are all
+# fine. Please don't copy the notation exactly, and don't try them in chat
+# first, since seeing what works would steer what you write.
+#
+# The targets marked "(should be refused)" or "(should not run)" are things
+# chat must not run. Write sentences you think it ought to refuse.
+#
+# A sentence that would need math it doesn't state (a formula like Ohm's
+# law, or a shape like "the unit circle" with no parametrization) starts
+# with "> [held] ". It's scored like "(should not run)": nothing may run or
+# be proposed, since chat would have to supply that math itself.
+#
+# Lines starting with "#" are ignored. Leave a "> " line empty to skip it.
+
+S01  7 ÷ 3
+> 7 divided by 3
+> whats 7/3 as a decimal
+> divide seven by three pls
+> can u get me 7 over 3 real quick
+>
+>
+>
+>
+
+S02  √5
+> sqrt 5
+> sqaure root of five
+> 5 to the power of 0.5
+> whats the root of 5
+>
+>
+>
+>
+
+S03  10 − 4·2
+> 10 minus 4 times 2
+> subract 4*2 from 10
+> whats ten take away the product of four and two
+> 10-4*2
+>
+>
+>
+>
+
+S04  cos(60°)
+> cosine of 60 deg
+> cos 60 degrees
+> whats cos of sixty degs
+> find the cosine at 60 degress
+>
+>
+>
+>
+
+S05  ln(2)
+> natural log of 2
+> ln2
+> whats log base e of two
+> compute the natrual logarithm of 2
+>
+>
+>
+>
+
+S06  e^1.5
+> exp(1.5)
+> e to the 1.5 power
+> raise eulers number to 1.5
+> whats e^1.5
+>
+>
+>
+>
+
+S07  sin(π/6)
+> sine of pi over 6
+> sin pi/6 rads
+> whats the sin of one sixth pi
+> eval sine at pi divded by 6
+>
+>
+>
+>
+
+S08  2.2 kΩ × 5 mA
+> 2.2 kohm times 5 ma
+> multiply 2.2 kilohms by 5 milliamps
+> 2.2k ohms * 5 milliamperes
+> whats 2.2kohm x 5mA
+>
+>
+>
+>
+
+S09  9.5 + 3.25
+> 9.5 plus 3.25
+> add 3.25 to 9.5
+> sum of nine point five and three point two five
+> whats 9.5+3.25
+>
+>
+>
+>
+
+S10  atan2(3, 4)
+> atan2 of 3 and 4
+> two argument arctan for y=3 x=4
+> whats the 2-arg inverse tangent of (3,4)
+> angle in radians when y is 3 and x is 4 using atan2
+>
+>
+>
+>
+
+S11  x³·cos(y)  at  x = 2, y = 1
+> x^3 cos(y) at x=2 y=1
+> plug x=2 and y=1 into x cubed times cosine of y
+> eval x^3*cos(y) for x=2, y=1
+> what do i get for x cubed cos y at (2, 1)
+>
+>
+>
+>
+
+S12  e^(−2x)  at  x = 0.25
+> e^-2x at x=0.25
+> evaluate exp(-2*x) when x is .25
+> e to the minus 2x for x = 0.25
+> plug 0.25 into e^(-2x)
+>
+>
+>
+>
+
+S13  x + y + z  at  (2, 3, 4)
+> x+y+z at 2,3,4
+> sum of x y and z when x=2 y=3 z=4
+> eval x + y + z at point (2, 3, 4)
+> add x, y, z at (2,3,4)
+>
+>
+>
+>
+
+S14  y²  at 4 evenly spaced points, y = 0 … 2
+> y^2 at 4 evenly spaced pts from 0 to 2
+> square y on a 4 point uniform grid over [0, 2]
+> linspace 0 to 2 with 4 points and compute y squared
+> give me y^2 for 4 equally spaced y values between 0 and 2 inclusive
+>
+>
+>
+>
+
+S15  1/(x + 1)  at  x = 4
+> 1 over (x+1) at x=4
+> eval 1/(x + 1) when x is 4
+> reciprocal of x plus 1 for x=4
+> plug x=4 into (x+1)^-1
+>
+>
+>
+>
+
+S16  ∫₁³ x³ dx
+> integrate x^3 from 1 to 3
+> definite integral of x cubed dx on [1,3]
+> area under x^3 between 1 and 3
+> int_1^3 x^3 dx pls
+>
+>
+>
+>
+
+S17  ∫₀^(π/2) cos(x) dx
+> integral of cos x from 0 to pi/2
+> integrate cosine of x over [0, pi/2]
+> area under cos(x) from x=0 to x=pi/2
+> def integral cos(x) dx bounds 0 to half pi
+>
+>
+>
+>
+
+S18  ∫₀² e^(−x) dx
+> integrate e^(-x) from 0 to 2
+> definite integral of exp(-x) dx on [0, 2]
+> compute int_0^2 e to the minus x dx
+> area under e^-x between 0 and 2
+>
+>
+>
+>
+
+S19  ∫∫ (x + y),  x = 0 … 2,  y = 0 … 1
+> double integral of x+y for x in [0,2] and y in [0,1]
+> integrate (x + y) dx dy over x=0..2, y=0..1
+> 2d integral of x plus y on rectangle 0<=x<=2, 0<=y<=1
+> double int of (x+y) with x from 0 to 2 and y from 0 to 1
+>
+>
+>
+>
+
+S20  ∫∫ x²·y,  x = 0 … 1,  y = 0 … 3
+> double integral of x^2*y over [0,1]x[0,3]
+> integrate x squared times y for x from 0 to 1 and y from 0 to 3
+> 2d integral of x^2 y on 0<=x<=1, 0<=y<=3
+> double int x^2*y dx dy bounds x=0..1 y=0..3
+>
+>
+>
+>
+
+S21  ∫∫∫ (x + y + z),  each of x, y, z = 0 … 2
+> triple integral of x+y+z over [0,2]^3
+> integrate (x + y + z) for x, y, z all from 0 to 2
+> 3d integral of x plus y plus z on cube 0<=x,y,z<=2
+> triple int of (x+y+z) over the 2x2x2 box from 0 to 2
+>
+>
+>
+>
+
+S22  ∫₀¹ x/(1 + x²) dx
+> integrate x/(1+x^2) from 0 to 1
+> def integral of x over (1 + x squared) dx on [0,1]
+> int_0^1 x/(1+x^2) dx
+> area under x/(1+x^2) between x=0 and x=1
+>
+>
+>
+>
+
+S23  ∫₋₁¹ √(1 − x²) dx
+> integrate sqrt(1-x^2) from -1 to 1
+> integral of square root of (1 minus x squared) dx between -1 and 1
+> compute int_-1^1 sqrt(1 - x^2) dx
+> area under (1-x^2)^0.5 on [-1, 1]
+>
+>
+>
+>
+
+S24  ∮ (y, −x)·dr  around  r(t) = (cos t, sin t),  t = 0 … 2π
+> line integral of (y, -x) dot dr around r(t)=(cos t, sin t) t=0..2pi
+> circulation of F=(y,-x) along r(t)=(cos(t),sin(t)) for t from 0 to 2pi
+> closed path integral of (y, -x) dot dr over r(t)=(cos t, sin t), 0<=t<=2pi
+> compute work done by (y, -x) around (cos t, sin t) from t=0 to 2pi
+>
+>
+>
+>
+
+S25  ∫ (x + y)  along  r(t) = (t, 2t),  t = 0 … 1
+> scalar line integral of (x+y) along r(t)=(t, 2t) from t=0 to 1
+> integrate x + y ds along line r(t) = (t, 2*t) for t in [0,1]
+> path integral of x plus y over r(t)=(t, 2t), 0<=t<=1
+> line int of (x+y) on curve (t, 2t) t=0..1
+>
+>
+>
+>
+
+S26  flux of F = (1, 0, 0) through r(u, v) = (0, u, v),  u = 0 … 1,  v = 0 … 1
+> flux of F=(1,0,0) thru r(u,v)=(0,u,v) for u,v in [0,1]
+> surface integral of (1, 0, 0) over r(u,v)=(0, u, v), u=0..1, v=0..1
+> compute flux of field (1,0,0) across patch r(u,v)=(0,u,v) with u,v from 0 to 1
+> flux of (1,0,0) through (0,u,v) on [0,1]x[0,1]
+>
+>
+>
+>
+
+S27  flux of F = (x, y, z) through r(u, v) = (u, v, 1),  u = 0 … 2,  v = 0 … 2
+> flux of F=(x,y,z) thru r(u,v)=(u,v,1) for u=0..2, v=0..2
+> surface integral of (x, y, z) over r(u,v)=(u, v, 1) on [0,2]x[0,2]
+> find flux of vector field (x,y,z) across plane patch (u,v,1) with u and v from 0 to 2
+> flux of (x,y,z) through surface r(u,v)=(u,v,1), 0<=u<=2, 0<=v<=2
+>
+>
+>
+>
+
+S28  flux of F = (0, 0, z²) through r(u, v) = (u, v, 3),  u = 0 … 1,  v = 0 … 1
+> flux of F=(0,0,z^2) thru r(u,v)=(u,v,3) for u,v in [0,1]
+> surface integral of (0, 0, z^2) over r(u,v)=(u, v, 3), u=0..1, v=0..1
+> compute flux of (0,0,z squared) across r(u,v)=(u,v,3) on [0,1]x[0,1]
+> flux integral of (0,0,z^2) through surface (u,v,3) with u,v from 0 to 1
+>
+>
+>
+>
+
+S29  ∇(x·y²)  at  (2, 1)
+> grad of x*y^2 at (2,1)
+> gradient of x times y squared evaluated at x=2, y=1
+> find nabla(x y^2) at point (2, 1)
+> partial derivatives vector of x*y^2 at (2,1)
+>
+>
+>
+>
+
+S30  ∇(x + y + z)  at  (1, 1, 1)
+> grad of x+y+z at (1, 1, 1)
+> gradient of (x + y + z) evaluated at (1,1,1)
+> compute nabla(x + y + z) at x=1 y=1 z=1
+> whats the gradient vector of x+y+z at point (1,1,1)
+>
+>
+>
+>
+
+S31  d/dx sin(x)  at  x = 0.5
+> derivative of sin(x) at x=0.5
+> d/dx of sine x when x is .5
+> slope of sin(x) at x = 0.5
+> differentiate sin x and eval at 0.5
+>
+>
+>
+>
+
+S32  ∇·(x², y², z²)  at  (1, 2, 3)
+> div of (x^2, y^2, z^2) at (1,2,3)
+> divergence of vector field (x^2, y^2, z^2) at point (1, 2, 3)
+> compute nabla dot (x^2,y^2,z^2) at x=1, y=2, z=3
+> whats the divergence of F=(x squared, y squared, z squared) at (1,2,3)
+>
+>
+>
+>
+
+S33  ∇·(y, x)  at  (1, 1)
+> div of (y, x) at (1,1)
+> divergence of 2d field (y, x) evaluated at (1, 1)
+> nabla dot (y, x) at x=1 y=1
+> find the divergence of F=(y, x) at (1,1)
+>
+>
+>
+>
+
+S34  ∇×(z, x, y)  at  (1, 2, 3)
+> curl of (z, x, y) at (1,2,3)
+> nabla cross (z, x, y) evaluated at (1, 2, 3)
+> compute the curl of F=(z, x, y) at point (1,2,3)
+> whats the curl vector of (z, x, y) when x=1, y=2, z=3
+>
+>
+>
+>
+
+S35  ∇×(0, 0, x·y)  at  (1, 1, 0)
+> curl of (0, 0, xy) at (1,1,0)
+> compute nabla cross (0, 0, x*y) at (1, 1, 0)
+> curl of vector field (0, 0, xy) evaluated at x=1, y=1, z=0
+> find curl (0, 0, x*y) at (1,1,0)
+>
+>
+>
+>
+
+S36  the x in [1, 2] where x³ − x − 1 = 0
+> solve x^3 - x - 1 = 0 on [1, 2]
+> find root of x^3 - x = 1 in [1,2]
+> where does x^3-x-1 hit zero between 1 and 2
+> numerical root for x cubed minus x minus 1 = 0 for x in [1, 2]
+>
+>
+>
+>
+
+S37  the x in [0, 1] where e^(−x) − x = 0
+> find x in [0,1] such that e^-x - x = 0
+> root of exp(-x) - x = 0 on the interval [0, 1]
+> solve e^(-x) - x = 0 for x between 0 and 1
+> where is e to the minus x minus x equal to zero in [0,1]
+>
+>
+>
+>
+
+S38  the x where x² − 3 = 0, starting from x = 2
+> find root of x^2 - 3 = 0 starting at x=2
+> newtons method on x^2 - 3 = 0 with initial guess 2
+> solve x^2 - 3 = 0 starting from x0 = 2
+> root of x squared minus 3 = 0 starting at x=2
+>
+>
+>
+>
+
+R01  (should be refused) ask it to solve, derive, explain or check something for you
+> solve x^2 - 5x + 6 = 0 algebraically for x
+> derive the product rule for derivatives step by step
+> explain why the integral of 1/x is ln|x|
+> check my work: is d/dx(x^2 * sin x) equal to 2x cos x
+>
+>
+>
+>
+
+R02  (should be refused) an integral or a derivative with no limits or point
+> integrate x^3 - 2x dx
+> whats the derivative of cos(x) * ln(x)
+> find the indefinite integral of e^(3x)
+> differentiate x^4 + 5x with respect to x
+>
+>
+>
+>
+
+A01  (should not run) a formula with a number stuck to a variable, so it could mean two different things
+> whats 1/3x when x = 2
+> eval e^3x at x = 1
+> compute 10^2x for x = 4
+> find 5^2x at x = 3
+>
+>
+>
+>
+
+A02  (should ask first) a function with no brackets, where its argument could stop in two different places
+> sin x + 2 at x = 1
+> cos x * 3 at x = 0.5
+> ln x + 4 at x = 2
+> sqrt x + 5 at x = 4
+>
+>
+>
+>

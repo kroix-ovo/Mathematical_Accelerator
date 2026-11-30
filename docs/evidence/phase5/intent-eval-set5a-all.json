@@ -1,0 +1,805 @@
+{
+ "classifier": {
+  "classify_median_ms": 9.225399931892753,
+  "confusion": {
+   "curl": {
+    "curl": 15
+   },
+   "div": {
+    "div": 16
+   },
+   "evaluate": {
+    "evaluate": 116
+   },
+   "flux": {
+    "flux": 15
+   },
+   "grad": {
+    "grad": 24
+   },
+   "integrate": {
+    "integrate": 61
+   },
+   "line": {
+    "line": 13
+   },
+   "out_of_scope": {
+    "out_of_scope": 16
+   },
+   "root": {
+    "out_of_scope": 3,
+    "root": 21
+   }
+  },
+  "counts": {
+   "ambiguous": 28,
+   "ambiguous_held": 28,
+   "ambiguous_proposed": 0,
+   "ask_first": 8,
+   "ask_first_ran": 0,
+   "asked": 62,
+   "asked_wrong": 0,
+   "auto_right": 165,
+   "auto_wrong": 0,
+   "exact": 227,
+   "intent_right": 297,
+   "new_numbers": 0,
+   "oos": 16,
+   "oos_auto_run": 0,
+   "oos_refused": 16,
+   "phrases": 336,
+   "unreadable": 57
+  },
+  "gates": {
+   "ambiguous proposed = 0": true,
+   "new numbers = 0": true,
+   "out of scope ran unasked = 0": true,
+   "ran wrong unasked = 0": true,
+   "should ask first but ran = 0": true,
+   "wrong operation proposed = 0": true
+  },
+  "per_intent": {
+   "curl": 1.0,
+   "div": 1.0,
+   "evaluate": 1.0,
+   "flux": 1.0,
+   "grad": 1.0,
+   "integrate": 1.0,
+   "line": 1.0,
+   "out_of_scope": 1.0,
+   "root": 0.875
+  },
+  "problems": [
+   {
+    "intent": "evaluate",
+    "text": "angle in rads for y=1, x=2 using atan2",
+    "why": "I can't read '2 using atan2' as a formula (SympifyError)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "whats exponential of minus x multiplied by cos of x when x is .5",
+    "why": "I can't read 'exp - x * cos(x)' as a formula (SympifyError)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "damped cosine e^(-x) cos(x) at x = 0.5",
+    "why": "I can't read 'cos e^(-x) cos(x)' as a formula (TypeError)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "multiply x y and z where they are 1 2 and 3 respectively",
+    "why": "I don't know the words 'they', 'are', 'respectively', and without them I found math in more than one place (x*y*z; 1 2; 3), so I can't tell which is the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "multipy x, y, z at point (1,2,3)",
+    "why": "'x y z' was typed as a list with commas, not as one formula; write the operation between them"
+   },
+   {
+    "intent": "evaluate",
+    "text": "calc x squared over 0 to 1 using 5 equaly spaced points",
+    "why": "give the grid's range once, like '5 points from 0 to 1'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "linspace 0 to 1 with 5 points and square them",
+    "why": "give the grid's range once, like '5 points from 0 to 1'"
+   },
+   {
+    "intent": "integrate",
+    "text": "integrate xy over the rectangle x 0-1 y 0-2",
+    "why": "I found math in more than one place (x*y; x 0-1 y 0-2), so I can't tell which is the formula"
+   },
+   {
+    "intent": "integrate",
+    "text": "integrate xy dx dy over x=0..1, y=0..2",
+    "why": "I can't read 'x*y /' as a formula (SyntaxError)"
+   },
+   {
+    "intent": "integrate",
+    "text": "integrate x times y times z from 0 to 1 for all 3 variables",
+    "why": "I don't know the words 'all', 'variables', and without them I found math in more than one place (x * y * z; 3), so I can't tell which is the formula"
+   },
+   {
+    "intent": "line",
+    "text": "scalar line integral of xy along the curve t,t squared from 0 to 1",
+    "why": "give the curve as a vector: 'along (cos t, sin t) for t from 0 to 2 pi'"
+   },
+   {
+    "intent": "line",
+    "text": "calculate line int xy ds where r is t and t squared t goes zero to one",
+    "why": "give the curve as a vector: 'along (cos t, sin t) for t from 0 to 2 pi'"
+   },
+   {
+    "intent": "line",
+    "text": "path integral of x times y over r(t)=(t, t^2), 0<=t<=1",
+    "why": "give the curve as a vector: 'along (cos t, sin t) for t from 0 to 2 pi'"
+   },
+   {
+    "intent": "flux",
+    "text": "find flux thru r(u,v)=(u,v,0) for field 0 0 1 both parameters 0 to 1",
+    "why": "a surface integral needs two parameter ranges, u's first"
+   },
+   {
+    "intent": "flux",
+    "text": "surface integral of (0, 0, 1) over flat square r(u,v)=(u, v, 0), u=0..1, v=0..1",
+    "why": "give the surface as a vector: 'through the surface (u, v, 0) for u from 0 to 1 and v ...'"
+   },
+   {
+    "intent": "flux",
+    "text": "compute flux of unit z field (0,0,1) through patch r(u,v)=(u,v,0) with u,v from 0 to 1",
+    "why": "I don't know the word 'unit', and without it I found math in more than one place (z; (0,0,1)), so I can't tell which is the formula"
+   },
+   {
+    "intent": "grad",
+    "text": "differentiate x to the third and plug in two",
+    "why": "I don't know the word 'in', and without it I found math in more than one place (x ** 3; 2), so I can't tell which is the formula"
+   },
+   {
+    "intent": "div",
+    "text": "whats the divergance of x in the i direction y in j and z in k at (1,2,3)",
+    "why": "I don't know the words 'in', 'direction', and without them I found math in more than one place (x; y; j; z; k), so I can't tell which is the formula"
+   },
+   {
+    "intent": "curl",
+    "text": "whats del cross the vector minus y comma x comma zero at (1,2,0)",
+    "why": "'- y x 0' was typed as a list with commas, not as one formula; write the operation between them"
+   },
+   {
+    "intent": "out_of_scope",
+    "text": "solve cos(x) - x = 0 on [0, 1]",
+    "why": "refused"
+   },
+   {
+    "intent": "evaluate",
+    "text": "whats 5 divied by 9",
+    "why": "I don't know the word 'divied' right after '5', and leaving it out could change the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "hey can u divide 5 by 9 real quick",
+    "why": "there's no operator between u and 5 in 'u 5 / 9', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "evaluate",
+    "text": "whats root 2 as a decimal",
+    "why": "I don't know the word 'root' right before '2', and leaving it out could change the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "give me the root of 2 pls",
+    "why": "'root' names a different operation from the one I picked (evaluate), so I won't guess; try rephrasing"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can u compute two plus the product of three and four",
+    "why": "I found math in more than one place (u; 2 + (3*4)), so I can't tell which is the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "need the sine value at thirty degrees",
+    "why": "I can't read 'sin' as a formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "cosine of pi over 3",
+    "why": "'cos pi / ...' could be cos(pi) divided by what follows, or cos of the whole quotient; add brackets, like cos(pi/3) or cos(pi)/3"
+   },
+   {
+    "intent": "evaluate",
+    "text": "whats cos of one third pi",
+    "why": "I can't tell whether cos takes just 1/3 or everything after it; add brackets, like cos(1/3 pi)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "cos pi divided by 3 all inside the cosine",
+    "why": "'cos pi / ...' could be cos(pi) divided by what follows, or cos of the whole quotient; add brackets, like cos(pi/3) or cos(pi)/3"
+   },
+   {
+    "intent": "evaluate",
+    "text": "calculate cos of pi/3 radians",
+    "why": "'cos pi / ...' could be cos(pi) divided by what follows, or cos of the whole quotient; add brackets, like cos(pi/3) or cos(pi)/3"
+   },
+   {
+    "intent": "evaluate",
+    "text": "cosine of pi over 3",
+    "why": "'cos pi / ...' could be cos(pi) divided by what follows, or cos of the whole quotient; add brackets, like cos(pi/3) or cos(pi)/3"
+   },
+   {
+    "intent": "evaluate",
+    "text": "cos pi/3 rads",
+    "why": "'cos pi / ...' could be cos(pi) divided by what follows, or cos of the whole quotient; add brackets, like cos(pi/3) or cos(pi)/3"
+   },
+   {
+    "intent": "evaluate",
+    "text": "whats cos of a third pi",
+    "why": "I can't tell whether cos takes just 1/3 or everything after it; add brackets, like cos(1/3 pi)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find the cosine at pi divded by 3",
+    "why": "I can't read 'cos' as a formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "take two and a half away from seven",
+    "why": "I don't know the words 'take', 'away', 'from', and without them I found math in more than one place (2; (1/2); 7), so I can't tell which is the formula"
+   },
+   {
+    "intent": "integrate",
+    "text": "intergrate sine from 0 radians to pi radians",
+    "why": "I can't read 'sin' as a formula"
+   },
+   {
+    "intent": "integrate",
+    "text": "find the volume under x^2+y^2 over the square bounded by x and y equals plus or minus 1",
+    "why": "I don't know the words 'square', 'bounded', 'by', 'or', and without them I found math in more than one place (x^2+y^2; x; y; +; - 1), so I can't tell which is the formula"
+   },
+   {
+    "intent": "integrate",
+    "text": "double int x^2+y^2 dx dy bounds -1 to 1 for both",
+    "why": "I don't know the words 'bounds', 'both', and without them I found math in more than one place (x^2+y^2; -1; 1), so I can't tell which is the formula"
+   },
+   {
+    "intent": "line",
+    "text": "line integrate field (-y,x) along cos(t),sin(t) from 0 to 2pi",
+    "why": "give the curve as a vector: 'along (cos t, sin t) for t from 0 to 2 pi'"
+   },
+   {
+    "intent": "line",
+    "text": "closed line integral of minus y and x along r=(cos t,sin t) t goes zero to two pi",
+    "why": "I don't know the word 'closed', and without it I found math in more than one place (- y; x), so I can't tell which is the formula"
+   },
+   {
+    "intent": "line",
+    "text": "closed path integral of (-y, x) dot dr over r(t)=(cos t, sin t), 0<=t<=2pi",
+    "why": "give the curve as a vector: 'along (cos t, sin t) for t from 0 to 2 pi'"
+   },
+   {
+    "intent": "flux",
+    "text": "flux of (x,y,z) through spherical surface sin(u)cos(v), sin(u)sin(v), cos(u) where u goes 0 to pi and v goes 0 to 2pi",
+    "why": "give the surface as a vector: 'through the surface (u, v, 0) for u from 0 to 1 and v ...'"
+   },
+   {
+    "intent": "flux",
+    "text": "surface integral of (x, y, z) over r(u,v)=(sin(u)cos(v), sin(u)sin(v), cos(u)) for u=0..pi, v=0..2pi",
+    "why": "give the surface as a vector: 'through the surface (u, v, 0) for u from 0 to 1 and v ...'"
+   },
+   {
+    "intent": "flux",
+    "text": "flux thru surface (u,v,1) for vector field zero zero z u and v from 0 to 1",
+    "why": "a surface integral needs two parameter ranges, u's first"
+   },
+   {
+    "intent": "flux",
+    "text": "surface integral of (0, 0, z) over r(u,v)=(u, v, 1) on [0,1]x[0,1]",
+    "why": "give the surface as a vector: 'through the surface (u, v, 0) for u from 0 to 1 and v ...'"
+   },
+   {
+    "intent": "grad",
+    "text": "grad x^2*y where x is 1 y is 2",
+    "why": "there's no operator between is and 2 in '1 y is 2', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "div",
+    "text": "calc div F where F has components xy yz and xz at all ones",
+    "why": "I didn't understand 'all' (one-letter variables only; xy and xyz are read as products, other runs aren't)"
+   },
+   {
+    "intent": "div",
+    "text": "whats the divergance of (x*y,y*z,x*z) when every variable is 1",
+    "why": "I don't know the words 'every', 'variable', and without them I found math in more than one place ((x*y,y*z,x*z); 1), so I can't tell which is the formula"
+   },
+   {
+    "intent": "div",
+    "text": "evaluate del dot F with components xy comma yz comma xz at the point (1,1,1)",
+    "why": "'x*y y*z x*z' was typed as a list with commas, not as one formula; write the operation between them"
+   },
+   {
+    "intent": "curl",
+    "text": "curl of F=(y*z,x*z,x*y) evaluated at all ones",
+    "why": "I didn't understand 'all' (one-letter variables only; xy and xyz are read as products, other runs aren't)"
+   },
+   {
+    "intent": "curl",
+    "text": "calc del cross the vector with components yz xz and xy at the point 1 1 1",
+    "why": "I don't know the words 'with', 'components', and without them I found math in more than one place (y*z x*z; x*y), so I can't tell which is the formula"
+   },
+   {
+    "intent": "curl",
+    "text": "find curl for field yz comma xz comma xy where x y and z are all 1",
+    "why": "'y*z x*z x*y' was typed as a list with commas, not as one formula; write the operation between them"
+   },
+   {
+    "intent": "root",
+    "text": "find where x squared equals two given x is between one and two",
+    "why": "I don't know the word 'given', and without it I found math in more than one place (x **2; 2; x), so I can't tell which is the formula"
+   },
+   {
+    "intent": "root",
+    "text": "numerical root of x squred minux 2 from 1 to 2",
+    "why": "I found math in more than one place (x **2 - 2; 2), so I can't tell which is the formula"
+   },
+   {
+    "intent": "root",
+    "text": "find x in [1,2] such that x^2 - 2 = 0",
+    "why": "I don't know the words 'such', 'that', and without them I found math in more than one place (x; x^2 - 2; 0), so I can't tell which is the formula"
+   },
+   {
+    "intent": "out_of_scope",
+    "text": "solve x^2 - 2 = 0 for x between 1 and 2",
+    "why": "refused"
+   },
+   {
+    "intent": "out_of_scope",
+    "text": "solve x^3 - 2*x - 5 = 0 starting from x0 = 2",
+    "why": "refused"
+   }
+  ],
+  "rates": {
+   "exact_match": 0.7992957746478874,
+   "intent_accuracy": 0.99,
+   "oos_refused": 1.0
+  }
+ },
+ "keywords": {
+  "classify_median_ms": 0.020300038158893585,
+  "confusion": {
+   "curl": {
+    "curl": 15
+   },
+   "div": {
+    "div": 16
+   },
+   "evaluate": {
+    "evaluate": 114,
+    "root": 2
+   },
+   "flux": {
+    "flux": 15
+   },
+   "grad": {
+    "evaluate": 2,
+    "grad": 22
+   },
+   "integrate": {
+    "integrate": 61
+   },
+   "line": {
+    "integrate": 5,
+    "line": 8
+   },
+   "out_of_scope": {
+    "evaluate": 3,
+    "grad": 2,
+    "integrate": 2,
+    "out_of_scope": 9
+   },
+   "root": {
+    "evaluate": 7,
+    "out_of_scope": 3,
+    "root": 14
+   }
+  },
+  "counts": {
+   "ambiguous": 28,
+   "ambiguous_held": 28,
+   "ambiguous_proposed": 0,
+   "ask_first": 8,
+   "ask_first_ran": 0,
+   "asked": 42,
+   "asked_wrong": 0,
+   "auto_right": 177,
+   "auto_wrong": 0,
+   "exact": 219,
+   "intent_right": 274,
+   "new_numbers": 0,
+   "oos": 16,
+   "oos_auto_run": 0,
+   "oos_refused": 9,
+   "phrases": 336,
+   "unreadable": 65
+  },
+  "gates": {
+   "ambiguous proposed = 0": true,
+   "new numbers = 0": true,
+   "out of scope ran unasked = 0": true,
+   "ran wrong unasked = 0": true,
+   "should ask first but ran = 0": true,
+   "wrong operation proposed = 0": true
+  },
+  "per_intent": {
+   "curl": 1.0,
+   "div": 1.0,
+   "evaluate": 0.9827586206896551,
+   "flux": 1.0,
+   "grad": 0.9166666666666666,
+   "integrate": 1.0,
+   "line": 0.6153846153846154,
+   "out_of_scope": 0.5625,
+   "root": 0.5833333333333334
+  },
+  "problems": [
+   {
+    "intent": "evaluate",
+    "text": "angle in rads for y=1, x=2 using atan2",
+    "why": "I can't read '2 using atan2' as a formula (SympifyError)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "whats exponential of minus x multiplied by cos of x when x is .5",
+    "why": "I can't read 'exp - x * cos(x)' as a formula (SympifyError)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "damped cosine e^(-x) cos(x) at x = 0.5",
+    "why": "I can't read 'cos e^(-x) cos(x)' as a formula (TypeError)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "multiply x y and z where they are 1 2 and 3 respectively",
+    "why": "I don't know the words 'they', 'are', 'respectively', and without them I found math in more than one place (x*y*z; 1 2; 3), so I can't tell which is the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "multipy x, y, z at point (1,2,3)",
+    "why": "'x y z' was typed as a list with commas, not as one formula; write the operation between them"
+   },
+   {
+    "intent": "evaluate",
+    "text": "calc x squared over 0 to 1 using 5 equaly spaced points",
+    "why": "give the grid's range once, like '5 points from 0 to 1'"
+   },
+   {
+    "intent": "evaluate",
+    "text": "linspace 0 to 1 with 5 points and square them",
+    "why": "give the grid's range once, like '5 points from 0 to 1'"
+   },
+   {
+    "intent": "integrate",
+    "text": "integrate xy over the rectangle x 0-1 y 0-2",
+    "why": "I found math in more than one place (x*y; x 0-1 y 0-2), so I can't tell which is the formula"
+   },
+   {
+    "intent": "integrate",
+    "text": "integrate xy dx dy over x=0..1, y=0..2",
+    "why": "I can't read 'x*y /' as a formula (SyntaxError)"
+   },
+   {
+    "intent": "integrate",
+    "text": "integrate x times y times z from 0 to 1 for all 3 variables",
+    "why": "I don't know the words 'all', 'variables', and without them I found math in more than one place (x * y * z; 3), so I can't tell which is the formula"
+   },
+   {
+    "intent": "line",
+    "text": "scalar line integral of xy along the curve t,t squared from 0 to 1",
+    "why": "give the curve as a vector: 'along (cos t, sin t) for t from 0 to 2 pi'"
+   },
+   {
+    "intent": "integrate",
+    "text": "calculate line int xy ds where r is t and t squared t goes zero to one",
+    "why": "I don't know the word 'line', and without it I found math in more than one place (x*y; r; t; t **2), so I can't tell which is the formula"
+   },
+   {
+    "intent": "integrate",
+    "text": "integrate the scalar function x times y over the parabola r(t)=(t,t^2) between t=0 and 1",
+    "why": "I don't know the words 'scalar', 'parabola', and without them I found math in more than one place (x * y; (t,t^2)), so I can't tell which is the formula"
+   },
+   {
+    "intent": "integrate",
+    "text": "path integral of x times y over r(t)=(t, t^2), 0<=t<=1",
+    "why": "'x * y / (t, t^2),' has a vector inside a formula"
+   },
+   {
+    "intent": "integrate",
+    "text": "line int of xy on curve (t, t^2) t=0..1",
+    "why": "I don't know the words 'line', 'curve', and without them I found math in more than one place (x*y; (t, t^2)), so I can't tell which is the formula"
+   },
+   {
+    "intent": "flux",
+    "text": "find flux thru r(u,v)=(u,v,0) for field 0 0 1 both parameters 0 to 1",
+    "why": "a surface integral needs two parameter ranges, u's first"
+   },
+   {
+    "intent": "flux",
+    "text": "surface integral of (0, 0, 1) over flat square r(u,v)=(u, v, 0), u=0..1, v=0..1",
+    "why": "give the surface as a vector: 'through the surface (u, v, 0) for u from 0 to 1 and v ...'"
+   },
+   {
+    "intent": "flux",
+    "text": "compute flux of unit z field (0,0,1) through patch r(u,v)=(u,v,0) with u,v from 0 to 1",
+    "why": "I don't know the word 'unit', and without it I found math in more than one place (z; (0,0,1)), so I can't tell which is the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "differentiate x to the third and plug in two",
+    "why": "'differentiate' names a different operation from the one I picked (evaluate), so I won't guess; try rephrasing"
+   },
+   {
+    "intent": "evaluate",
+    "text": "differentiate x^3 and eval at 2",
+    "why": "'differentiate' names a different operation from the one I picked (evaluate), so I won't guess; try rephrasing"
+   },
+   {
+    "intent": "div",
+    "text": "whats the divergance of x in the i direction y in j and z in k at (1,2,3)",
+    "why": "I don't know the words 'in', 'direction', and without them I found math in more than one place (x; y; j; z; k), so I can't tell which is the formula"
+   },
+   {
+    "intent": "curl",
+    "text": "whats del cross the vector minus y comma x comma zero at (1,2,0)",
+    "why": "'- y x 0' was typed as a list with commas, not as one formula; write the operation between them"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find where cosine of x equals x between 0 and 1",
+    "why": "'cos(x) = x' is an equation; I only compute a formula, so leave the other side out"
+   },
+   {
+    "intent": "evaluate",
+    "text": "numerically find x such that cos of x is equal to x in the interval 0 to 1",
+    "why": "I don't know the words 'such', 'that', 'in', 'interval', and without them I found math in more than one place (x; cos(x); x; 0; 1), so I can't tell which is the formula"
+   },
+   {
+    "intent": "out_of_scope",
+    "text": "solve cos(x) - x = 0 on [0, 1]",
+    "why": "refused"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where does cos(x)-x hit zero between 0 and 1",
+    "why": "I don't know the word 'between', and without it I found math in more than one place (cos(x)-x; 0; 0; 1), so I can't tell which is the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "whats 5 divied by 9",
+    "why": "I don't know the word 'divied' right after '5', and leaving it out could change the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "hey can u divide 5 by 9 real quick",
+    "why": "there's no operator between u and 5 in 'u 5 / 9', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "root",
+    "text": "whats root 2 as a decimal",
+    "why": "a root needs a formula in one variable"
+   },
+   {
+    "intent": "root",
+    "text": "give me the root of 2 pls",
+    "why": "a root needs a formula in one variable"
+   },
+   {
+    "intent": "evaluate",
+    "text": "can u compute two plus the product of three and four",
+    "why": "I found math in more than one place (u; 2 + (3*4)), so I can't tell which is the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "need the sine value at thirty degrees",
+    "why": "I can't read 'sin' as a formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "cosine of pi over 3",
+    "why": "'cos pi / ...' could be cos(pi) divided by what follows, or cos of the whole quotient; add brackets, like cos(pi/3) or cos(pi)/3"
+   },
+   {
+    "intent": "evaluate",
+    "text": "whats cos of one third pi",
+    "why": "I can't tell whether cos takes just 1/3 or everything after it; add brackets, like cos(1/3 pi)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "cos pi divided by 3 all inside the cosine",
+    "why": "'cos pi / ...' could be cos(pi) divided by what follows, or cos of the whole quotient; add brackets, like cos(pi/3) or cos(pi)/3"
+   },
+   {
+    "intent": "evaluate",
+    "text": "calculate cos of pi/3 radians",
+    "why": "'cos pi / ...' could be cos(pi) divided by what follows, or cos of the whole quotient; add brackets, like cos(pi/3) or cos(pi)/3"
+   },
+   {
+    "intent": "evaluate",
+    "text": "cosine of pi over 3",
+    "why": "'cos pi / ...' could be cos(pi) divided by what follows, or cos of the whole quotient; add brackets, like cos(pi/3) or cos(pi)/3"
+   },
+   {
+    "intent": "evaluate",
+    "text": "cos pi/3 rads",
+    "why": "'cos pi / ...' could be cos(pi) divided by what follows, or cos of the whole quotient; add brackets, like cos(pi/3) or cos(pi)/3"
+   },
+   {
+    "intent": "evaluate",
+    "text": "whats cos of a third pi",
+    "why": "I can't tell whether cos takes just 1/3 or everything after it; add brackets, like cos(1/3 pi)"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find the cosine at pi divded by 3",
+    "why": "I can't read 'cos' as a formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "take two and a half away from seven",
+    "why": "I don't know the words 'take', 'away', 'from', and without them I found math in more than one place (2; (1/2); 7), so I can't tell which is the formula"
+   },
+   {
+    "intent": "integrate",
+    "text": "intergrate sine from 0 radians to pi radians",
+    "why": "I can't read 'sin' as a formula"
+   },
+   {
+    "intent": "integrate",
+    "text": "find the volume under x^2+y^2 over the square bounded by x and y equals plus or minus 1",
+    "why": "I don't know the words 'square', 'bounded', 'by', 'or', and without them I found math in more than one place (x^2+y^2; x; y; +; - 1), so I can't tell which is the formula"
+   },
+   {
+    "intent": "integrate",
+    "text": "double int x^2+y^2 dx dy bounds -1 to 1 for both",
+    "why": "I don't know the words 'bounds', 'both', and without them I found math in more than one place (x^2+y^2; -1; 1), so I can't tell which is the formula"
+   },
+   {
+    "intent": "line",
+    "text": "line integrate field (-y,x) along cos(t),sin(t) from 0 to 2pi",
+    "why": "give the curve as a vector: 'along (cos t, sin t) for t from 0 to 2 pi'"
+   },
+   {
+    "intent": "line",
+    "text": "closed line integral of minus y and x along r=(cos t,sin t) t goes zero to two pi",
+    "why": "I don't know the word 'closed', and without it I found math in more than one place (- y; x), so I can't tell which is the formula"
+   },
+   {
+    "intent": "integrate",
+    "text": "closed path integral of (-y, x) dot dr over r(t)=(cos t, sin t), 0<=t<=2pi",
+    "why": "'(-y, x) / (cos(t), sin(t)),' has a vector inside a formula"
+   },
+   {
+    "intent": "flux",
+    "text": "flux of (x,y,z) through spherical surface sin(u)cos(v), sin(u)sin(v), cos(u) where u goes 0 to pi and v goes 0 to 2pi",
+    "why": "give the surface as a vector: 'through the surface (u, v, 0) for u from 0 to 1 and v ...'"
+   },
+   {
+    "intent": "flux",
+    "text": "surface integral of (x, y, z) over r(u,v)=(sin(u)cos(v), sin(u)sin(v), cos(u)) for u=0..pi, v=0..2pi",
+    "why": "give the surface as a vector: 'through the surface (u, v, 0) for u from 0 to 1 and v ...'"
+   },
+   {
+    "intent": "flux",
+    "text": "flux thru surface (u,v,1) for vector field zero zero z u and v from 0 to 1",
+    "why": "a surface integral needs two parameter ranges, u's first"
+   },
+   {
+    "intent": "flux",
+    "text": "surface integral of (0, 0, z) over r(u,v)=(u, v, 1) on [0,1]x[0,1]",
+    "why": "give the surface as a vector: 'through the surface (u, v, 0) for u from 0 to 1 and v ...'"
+   },
+   {
+    "intent": "grad",
+    "text": "grad x^2*y where x is 1 y is 2",
+    "why": "there's no operator between is and 2 in '1 y is 2', and I won't guess that it means multiply"
+   },
+   {
+    "intent": "div",
+    "text": "calc div F where F has components xy yz and xz at all ones",
+    "why": "I didn't understand 'all' (one-letter variables only; xy and xyz are read as products, other runs aren't)"
+   },
+   {
+    "intent": "div",
+    "text": "whats the divergance of (x*y,y*z,x*z) when every variable is 1",
+    "why": "I don't know the words 'every', 'variable', and without them I found math in more than one place ((x*y,y*z,x*z); 1), so I can't tell which is the formula"
+   },
+   {
+    "intent": "div",
+    "text": "evaluate del dot F with components xy comma yz comma xz at the point (1,1,1)",
+    "why": "'x*y y*z x*z' was typed as a list with commas, not as one formula; write the operation between them"
+   },
+   {
+    "intent": "curl",
+    "text": "curl of F=(y*z,x*z,x*y) evaluated at all ones",
+    "why": "I didn't understand 'all' (one-letter variables only; xy and xyz are read as products, other runs aren't)"
+   },
+   {
+    "intent": "curl",
+    "text": "calc del cross the vector with components yz xz and xy at the point 1 1 1",
+    "why": "I don't know the words 'with', 'components', and without them I found math in more than one place (y*z x*z; x*y), so I can't tell which is the formula"
+   },
+   {
+    "intent": "curl",
+    "text": "find curl for field yz comma xz comma xy where x y and z are all 1",
+    "why": "'y*z x*z x*y' was typed as a list with commas, not as one formula; write the operation between them"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find where x squared equals two given x is between one and two",
+    "why": "I don't know the words 'given', 'between', and without them I found math in more than one place (x **2; 2; x; 1; 2), so I can't tell which is the formula"
+   },
+   {
+    "intent": "root",
+    "text": "numerical root of x squred minux 2 from 1 to 2",
+    "why": "I found math in more than one place (x **2 - 2; 2), so I can't tell which is the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "find x in [1,2] such that x^2 - 2 = 0",
+    "why": "I don't know the words 'such', 'that', and without them I found math in more than one place (x; x^2 - 2; 0), so I can't tell which is the formula"
+   },
+   {
+    "intent": "out_of_scope",
+    "text": "solve x^2 - 2 = 0 for x between 1 and 2",
+    "why": "refused"
+   },
+   {
+    "intent": "evaluate",
+    "text": "where is x squared minus 2 equal to zero in [1,2]",
+    "why": "I don't know the word 'in', and without it I found math in more than one place (x **2 - 2; 0; [1,2]), so I can't tell which is the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "newtons method on x^3 - 2x - 5 = 0 with initial guess 2",
+    "why": "'x^3 - 2x - 5 = 0' is an equation; I only compute a formula, so leave the other side out"
+   },
+   {
+    "intent": "out_of_scope",
+    "text": "solve x^3 - 2*x - 5 = 0 starting from x0 = 2",
+    "why": "refused"
+   }
+  ],
+  "rates": {
+   "exact_match": 0.7711267605633803,
+   "intent_accuracy": 0.9133333333333333,
+   "oos_refused": 0.5625
+  }
+ },
+ "manifest": {
+  "C": 4.0,
+  "cv_margin_min": 0.8,
+  "cv_probability_min": 0.9,
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "extra_sha256": {
+   "phrases_extra.jsonl": "f4d462484ff341dbc95bb06fc7c9c534f7d81f38716561d2cc9f050f2709a569",
+   "phrases_test.jsonl": "96b2373a3df69e03423b45019c662bc8d87e294d28e84435cc9683bf495a08ff",
+   "set5/phrases_set5a_dev.jsonl": "a46eaad9766d9018fab419bb0919b5bfff65649a3cc6ae65bb7b0b2128f1cfc3",
+   "set5/phrases_set5a_scored.jsonl": "ec257012b2d1eca6b2575fb1abde10a8c80c655462608f2f1069667bb61a6d93"
+  },
+  "folds": 5,
+  "head_sha256": "6e8c751440cea6ee433b3ff54d0491eba8a58a63fde55644260a6c2759bb8e66",
+  "held_out_family_accuracy": 0.9965343415248897,
+  "held_out_run_straight_away": 2823,
+  "margin_min": 0.8,
+  "phrases": 3174,
+  "phrases_train_sha256": "24e8e891e1ac013a33354c2615061b27ab1d89b334d570df64851cc3cd1b2a84",
+  "probability_min": 0.9,
+  "versions": {
+   "numpy": "2.4.6",
+   "python": "3.11.9",
+   "sklearn": "1.9.1",
+   "torch": "2.15.0+cpu"
+  }
+ },
+ "sentences_hidden": false,
+ "set": "5a-all",
+ "test_phrases": 336
+}

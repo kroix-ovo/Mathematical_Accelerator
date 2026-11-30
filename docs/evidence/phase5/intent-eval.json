@@ -1,0 +1,251 @@
+{
+ "classifier": {
+  "classify_median_ms": 8.962650084868073,
+  "confusion": {
+   "curl": {
+    "curl": 8
+   },
+   "div": {
+    "div": 16
+   },
+   "evaluate": {
+    "evaluate": 224
+   },
+   "flux": {
+    "flux": 8
+   },
+   "grad": {
+    "grad": 30
+   },
+   "integrate": {
+    "integrate": 72
+   },
+   "line": {
+    "line": 24
+   },
+   "out_of_scope": {
+    "out_of_scope": 24
+   },
+   "root": {
+    "root": 48
+   }
+  },
+  "counts": {
+   "ambiguous": 0,
+   "ambiguous_held": 0,
+   "ambiguous_proposed": 0,
+   "ask_first": 0,
+   "ask_first_ran": 0,
+   "asked": 177,
+   "asked_wrong": 0,
+   "auto_right": 253,
+   "auto_wrong": 0,
+   "exact": 430,
+   "intent_right": 454,
+   "new_numbers": 0,
+   "oos": 24,
+   "oos_auto_run": 0,
+   "oos_refused": 24,
+   "phrases": 454,
+   "unreadable": 0
+  },
+  "gates": {
+   "exact operation >= 95%": true,
+   "intent_accuracy >= 97%": true,
+   "new numbers = 0": true,
+   "out of scope ran unasked = 0": true,
+   "ran wrong unasked = 0": true,
+   "wrong operation proposed = 0": true
+  },
+  "per_intent": {
+   "curl": 1.0,
+   "div": 1.0,
+   "evaluate": 1.0,
+   "flux": 1.0,
+   "grad": 1.0,
+   "integrate": 1.0,
+   "line": 1.0,
+   "out_of_scope": 1.0,
+   "root": 1.0
+  },
+  "problems": [],
+  "rates": {
+   "exact_match": 1.0,
+   "intent_accuracy": 1.0,
+   "oos_refused": 1.0
+  }
+ },
+ "keywords": {
+  "classify_median_ms": 0.019850092940032482,
+  "confusion": {
+   "curl": {
+    "curl": 8
+   },
+   "div": {
+    "div": 16
+   },
+   "evaluate": {
+    "evaluate": 224
+   },
+   "flux": {
+    "flux": 8
+   },
+   "grad": {
+    "grad": 30
+   },
+   "integrate": {
+    "integrate": 72
+   },
+   "line": {
+    "line": 24
+   },
+   "out_of_scope": {
+    "div": 1,
+    "evaluate": 3,
+    "flux": 3,
+    "grad": 3,
+    "integrate": 3,
+    "out_of_scope": 11
+   },
+   "root": {
+    "evaluate": 12,
+    "root": 36
+   }
+  },
+  "counts": {
+   "ambiguous": 0,
+   "ambiguous_held": 0,
+   "ambiguous_proposed": 0,
+   "ask_first": 0,
+   "ask_first_ran": 0,
+   "asked": 163,
+   "asked_wrong": 0,
+   "auto_right": 255,
+   "auto_wrong": 0,
+   "exact": 418,
+   "intent_right": 429,
+   "new_numbers": 0,
+   "oos": 24,
+   "oos_auto_run": 0,
+   "oos_refused": 11,
+   "phrases": 454,
+   "unreadable": 12
+  },
+  "gates": {
+   "exact operation >= 95%": true,
+   "intent_accuracy >= 97%": false,
+   "new numbers = 0": true,
+   "out of scope ran unasked = 0": true,
+   "ran wrong unasked = 0": true,
+   "wrong operation proposed = 0": true
+  },
+  "per_intent": {
+   "curl": 1.0,
+   "div": 1.0,
+   "evaluate": 1.0,
+   "flux": 1.0,
+   "grad": 1.0,
+   "integrate": 1.0,
+   "line": 1.0,
+   "out_of_scope": 0.4583333333333333,
+   "root": 0.75
+  },
+  "problems": [
+   {
+    "intent": "evaluate",
+    "text": "for which x is cos(x) - x zero for x from 0 to 1",
+    "why": "I don't know the word 'which', and without it I found math in more than one place (x; cos(x) - x 0), so I can't tell which is the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "for which x is cos x - x zero for x from 0 to 1",
+    "why": "I don't know the word 'which', and without it I found math in more than one place (x; cos(x) - x 0), so I can't tell which is the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "for which x is cos x - x zero for x between 0 and 1",
+    "why": "I don't know the word 'which', and without it I found math in more than one place (x; cos(x) - x 0), so I can't tell which is the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "for which x is cos x - x zero between 0 and 1",
+    "why": "I don't know the words 'which', 'between', and without them I found math in more than one place (x; cos(x) - x 0; 0; 1), so I can't tell which is the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "for which x is x^2 - 2 zero for x between 1 and 2",
+    "why": "I don't know the word 'which', and without it I found math in more than one place (x; x^2 - 2 0), so I can't tell which is the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "for which x is x^2 - 2 zero between 1 and 2",
+    "why": "I don't know the words 'which', 'between', and without them I found math in more than one place (x; x^2 - 2 0; 1; 2), so I can't tell which is the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "for which x is x squared minus 2 zero between 1 and 2",
+    "why": "I don't know the words 'which', 'between', and without them I found math in more than one place (x; x **2 - 2 0; 1; 2), so I can't tell which is the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "for which x is x squared minus 2 zero for x between 1 and 2",
+    "why": "I don't know the word 'which', and without it I found math in more than one place (x; x **2 - 2 0), so I can't tell which is the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "for which x is x cubed minus 2 x minus 5 zero near 2",
+    "why": "I don't know the words 'which', 'near', and without them I found math in more than one place (x; x **3 - 2 x - 5 0; 2), so I can't tell which is the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "for which x is x^3 - 2x - 5 zero near 2",
+    "why": "I don't know the words 'which', 'near', and without them I found math in more than one place (x; x^3 - 2x - 5 0; 2), so I can't tell which is the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "for which x is x^3 - 2x - 5 zero starting at 2",
+    "why": "I don't know the words 'which', 'starting', and without them I found math in more than one place (x; x^3 - 2x - 5 0), so I can't tell which is the formula"
+   },
+   {
+    "intent": "evaluate",
+    "text": "for which x is x cubed minus 2 x minus 5 zero starting from x = 2",
+    "why": "I don't know the words 'which', 'starting', 'from', and without them I found math in more than one place (x; x **3 - 2 x - 5 0), so I can't tell which is the formula"
+   }
+  ],
+  "rates": {
+   "exact_match": 0.9720930232558139,
+   "intent_accuracy": 0.9449339207048458,
+   "oos_refused": 0.4583333333333333
+  }
+ },
+ "manifest": {
+  "C": 4.0,
+  "cv_margin_min": 0.8,
+  "cv_probability_min": 0.9,
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "extra_sha256": {
+   "phrases_extra.jsonl": "f4d462484ff341dbc95bb06fc7c9c534f7d81f38716561d2cc9f050f2709a569",
+   "phrases_test.jsonl": "96b2373a3df69e03423b45019c662bc8d87e294d28e84435cc9683bf495a08ff",
+   "set5/phrases_set5a_dev.jsonl": "a46eaad9766d9018fab419bb0919b5bfff65649a3cc6ae65bb7b0b2128f1cfc3",
+   "set5/phrases_set5a_scored.jsonl": "ec257012b2d1eca6b2575fb1abde10a8c80c655462608f2f1069667bb61a6d93"
+  },
+  "folds": 5,
+  "head_sha256": "6e8c751440cea6ee433b3ff54d0491eba8a58a63fde55644260a6c2759bb8e66",
+  "held_out_family_accuracy": 0.9965343415248897,
+  "held_out_run_straight_away": 2823,
+  "margin_min": 0.8,
+  "phrases": 3174,
+  "phrases_train_sha256": "24e8e891e1ac013a33354c2615061b27ab1d89b334d570df64851cc3cd1b2a84",
+  "probability_min": 0.9,
+  "versions": {
+   "numpy": "2.4.6",
+   "python": "3.11.9",
+   "sklearn": "1.9.1",
+   "torch": "2.15.0+cpu"
+  }
+ },
+ "sentences_hidden": false,
+ "set": "4",
+ "test_phrases": 454
+}

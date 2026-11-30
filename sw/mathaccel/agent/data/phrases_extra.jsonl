@@ -1,0 +1,46 @@
+{"family": "extra: grad 0", "intent": "grad", "text": "derivative of cos(x) at x = 1"}
+{"family": "extra: grad 2", "intent": "grad", "text": "slope of cos(x) at x = 1"}
+{"family": "extra: grad 4", "intent": "grad", "text": "d/dx of cos(x) when x is 1"}
+{"family": "extra: grad 1", "intent": "grad", "text": "the derivative of tan(x) at 2"}
+{"family": "extra: grad 3", "intent": "grad", "text": "gradient of tan(x) at x = 2"}
+{"family": "extra: grad 5", "intent": "grad", "text": "find the derivative of tan(x) at x=2"}
+{"family": "extra: grad 0", "intent": "grad", "text": "derivative of e^x at x = 0.25"}
+{"family": "extra: grad 2", "intent": "grad", "text": "slope of e^x at x = 0.25"}
+{"family": "extra: grad 4", "intent": "grad", "text": "d/dx of e^x when x is 0.25"}
+{"family": "extra: grad 1", "intent": "grad", "text": "the derivative of ln(x) at 3"}
+{"family": "extra: grad 3", "intent": "grad", "text": "gradient of ln(x) at x = 3"}
+{"family": "extra: grad 5", "intent": "grad", "text": "find the derivative of ln(x) at x=3"}
+{"family": "extra: grad 0", "intent": "grad", "text": "derivative of sqrt(x) at x = 1.5"}
+{"family": "extra: grad 2", "intent": "grad", "text": "slope of sqrt(x) at x = 1.5"}
+{"family": "extra: grad 4", "intent": "grad", "text": "d/dx of sqrt(x) when x is 1.5"}
+{"family": "extra: grad 1", "intent": "grad", "text": "the derivative of x*sin(x) at 0.75"}
+{"family": "extra: grad 3", "intent": "grad", "text": "gradient of x*sin(x) at x = 0.75"}
+{"family": "extra: grad 5", "intent": "grad", "text": "find the derivative of x*sin(x) at x=0.75"}
+{"family": "extra: grad 0", "intent": "grad", "text": "derivative of sin(x) at x = 2"}
+{"family": "extra: grad 2", "intent": "grad", "text": "slope of sin(x) at x = 2"}
+{"family": "extra: grad 4", "intent": "grad", "text": "d/dx of sin(x) when x is 2"}
+{"family": "extra: grad 1", "intent": "grad", "text": "the derivative of cos(2*x) at 1"}
+{"family": "extra: grad 3", "intent": "grad", "text": "gradient of cos(2*x) at x = 1"}
+{"family": "extra: grad 5", "intent": "grad", "text": "find the derivative of cos(2*x) at x=1"}
+{"family": "extra: grad 0", "intent": "grad", "text": "derivative of exp(-x) at x = 0.5"}
+{"family": "extra: grad 2", "intent": "grad", "text": "slope of exp(-x) at x = 0.5"}
+{"family": "extra: grad 4", "intent": "grad", "text": "d/dx of exp(-x) when x is 0.5"}
+{"family": "extra: grad 1", "intent": "grad", "text": "the derivative of x*e^x at 1"}
+{"family": "extra: grad 3", "intent": "grad", "text": "gradient of x*e^x at x = 1"}
+{"family": "extra: grad 5", "intent": "grad", "text": "find the derivative of x*e^x at x=1"}
+{"family": "extra: grad 2d", "intent": "grad", "text": "gradient of cos(x)*sin(y) at (1, 2)"}
+{"family": "extra: grad 2d", "intent": "grad", "text": "grad of cos(x)*sin(y) at the point (1, 2)"}
+{"family": "extra: grad 2d", "intent": "grad", "text": "gradient of x*cos(y) at (2, 0.5)"}
+{"family": "extra: grad 2d", "intent": "grad", "text": "grad of x*cos(y) at the point (2, 0.5)"}
+{"family": "extra: grad 2d", "intent": "grad", "text": "gradient of e^(x*y) at (1, 1)"}
+{"family": "extra: grad 2d", "intent": "grad", "text": "grad of e^(x*y) at the point (1, 1)"}
+{"family": "extra: grad 2d", "intent": "grad", "text": "gradient of ln(x*y) at (2, 3)"}
+{"family": "extra: grad 2d", "intent": "grad", "text": "grad of ln(x*y) at the point (2, 3)"}
+{"family": "extra: triple", "intent": "integrate", "text": "triple integral of xyz over x, y, z all from 0 to 2"}
+{"family": "extra: triple", "intent": "integrate", "text": "triple integral of x*y*z for x, y, z in [0, 3]"}
+{"family": "extra: triple", "intent": "integrate", "text": "integrate xyz over [0,2]^3"}
+{"family": "extra: triple", "intent": "integrate", "text": "triple int of xyz with x, y, z from 0 to 1"}
+{"family": "extra: triple", "intent": "integrate", "text": "double integral of xy over [0,2]x[0,3]"}
+{"family": "extra: triple", "intent": "integrate", "text": "integrate xy for x from 0 to 3 and y from 0 to 1"}
+{"family": "extra: triple", "intent": "integrate", "text": "triple integral of xy*z over the box [0,1]x[0,2]x[0,3]"}
+{"family": "extra: triple", "intent": "integrate", "text": "volume integral of xyz over [0,1]^3"}
