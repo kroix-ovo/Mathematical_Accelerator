@@ -6,7 +6,7 @@
 // Expression evaluation unit: runs a small program once per grid point.
 //
 // A program is a straight line of FPU instructions (no branches), so a point
-// always finishes. docs/phase4-plan.md has the instruction set, and
+// always finishes. docs/protocol.md has the instruction set, and
 // sw/mathaccel/evu_model.py predicts every result this module writes.
 //
 // A context is one point partway through the program. It owns 64 registers and

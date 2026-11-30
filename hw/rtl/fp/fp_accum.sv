@@ -8,7 +8,7 @@
 // Why it exists: adding many values one at a time in fp32 rounds on every add,
 // and once the running total is large, small terms get rounded away. On my class
 // integrals that reached about 17,800 ULP at a million points, and the answer
-// changed with the order of the terms (docs/phase4-plan.md). Here the total is a
+// changed with the order of the terms. Here the total is a
 // long fixed-point number, so every add is exact and order can't matter.
 //
 // How the number is held: every finite fp32 value is a whole multiple of 2^-149,

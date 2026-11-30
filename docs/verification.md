@@ -82,7 +82,7 @@ in [Phase 3 board results](#phase-3-board-results).
 
 ## Phase 4 checks
 
-Phase 4 added the exact accumulator (`fp_accum`) and the expression unit (`evu_core`), which runs a compiled program over a grid of points. These are the simulation and host-model checks. [Phase 4 board results](#phase-4-board-results) has what ran on the hardware, and each milestone's gate in [phase4-plan.md](phase4-plan.md) has the full numbers.
+Phase 4 added the exact accumulator (`fp_accum`) and the expression unit (`evu_core`), which runs a compiled program over a grid of points. These are the simulation and host-model checks. [Phase 4 board results](#phase-4-board-results) records what ran on the hardware.
 
 ### How the phase 4 tests work
 
@@ -404,8 +404,7 @@ the comments.
 
 I did not reprogram the board, rerun its measurements, or reroute the design for
 this pass. The following board results and the published Vivado reports are the
-existing 2026-11-05 records. I explain the full calculation path in my
-[Phase 4 reading guide](phase4-reading-guide.md).
+existing 2026-11-05 records.
 
 ## Phase 4 board results
 

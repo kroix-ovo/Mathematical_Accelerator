@@ -20,7 +20,7 @@ Numbers are computed exactly here, then rounded once to fp32. So 2*pi in an
 expression is one correctly rounded constant, not pi rounded and then doubled.
 
 Things I leave out on purpose: Piecewise (there is no SELECT instruction, see
-docs/phase4-plan.md) and any function with no FPU equivalent, such as erf. Those
+docs/protocol.md) and any function with no FPU equivalent, such as erf. Those
 raise CompileError instead of giving a wrong answer.
 """
 

@@ -80,12 +80,12 @@ native/rust/    Optional CRC/COBS backend, PyO3 bindings and native tests
 spec/accel.toml Protocol constants shared by hardware and software
 tools/          Spec and CORDIC table generators, ULP measurement, board
                 comparison, CPU benchmark and report generator
-docs/           Protocol, numerics, verification, phase plans, CPU
-                comparison, errors log, and HDL reading guide
+docs/           Architecture diagrams, protocol, numerics, verification,
+                benchmark reports, and errors log
 .github/        Software and RTL simulation workflow
 ```
 
-I have added comments throughout the HDL to explain the data flow, state machines, and clock timing for someone who knows basic digital logic. Start with the [HDL reading guide](docs/hdl-reading-guide.md), then follow a request through `accel_core` and `cmd_proc`. The [protocol document](docs/protocol.md) gives the exact packet and command formats.
+The [protocol document](docs/protocol.md) gives the exact packet and command formats.
 
 ## Phase 3 functions
 
@@ -95,7 +95,7 @@ These functions have a target error below 1 ULP, where one ULP is the spacing be
 
 On 2026-11-03 I tested the six functions on the Nexys A7-100T over Ethernet: one million vectors per function, half of them aimed at hard cases such as inputs near multiples of π/2. Every result and flag word matched the bit-accurate model and every kernel cycle count was correct. The largest error was 0.599 ULP (atan2), and across all sample runs the largest I have measured is 0.629 ULP. These are samples, not a bound over all inputs. The full design meets 100 MHz with +0.154 ns of slack. The [measured accuracy table](docs/numerics.md#measured-accuracy) and [board results](docs/verification.md#phase-3-board-results) have the details, including what the board run doesn't cover.
 
-The CLI's `fp` and `fptest` cover all eighteen operations; `fptest --op phase3` checks the six functions bit for bit against the CORDIC model and measures their ULP error against mpmath. The [phase 3 plan](docs/phase3-plan.md) records the original design goals. For a guided explanation of the implemented stages, start with [Follow one CORDIC operation](docs/hdl-reading-guide.md#follow-one-cordic-operation).
+The CLI's `fp` and `fptest` cover all eighteen operations; `fptest --op phase3` checks the six functions bit for bit against the CORDIC model and measures their ULP error against mpmath. The [CORDIC datapath diagram](docs/architecture/figures/fp_cordic.svg) shows the implemented stages.
 
 ## My divider update (2026-11-10)
 
@@ -169,8 +169,8 @@ The software arithmetic check covers both exponent parities and all 2^23
 normalized significands; the RTL tests separately check special values,
 rounding, flags and pipeline behavior. I kept the
 [study and its limits](docs/sqrt-comparison.md),
-[board evidence](docs/evidence/sqrt-board/README.md), and a
-[block-by-block S3 reading guide](docs/sqrt-shared-reading-guide.md).
+[board evidence](docs/evidence/sqrt-board/README.md), and the
+[shared divide and square-root datapath](docs/architecture/figures/fp_divsqrt.svg).
 
 There is a small cost: division now takes 26 rather than 24 clocks. I see about
 0.1 extra clock per point on dipole_power. The CORDIC bound stays at 128 with
@@ -179,13 +179,13 @@ explanation for S3's small speed advantage still needs a clock-by-clock trace.
 
 ## Phase 4: expression unit and integrals
 
-I got to the point where one FPU operation per array wasn't enough. For something like `x^2*sin(x)`, I had to start several kernels and keep the intermediate arrays in scratchpad. So in Phase 4 I added a small expression unit, or EVU. I compile the expression with SymPy on the laptop, upload its bytecode and tables once, and let the board work through every grid point. I can ask for one result per point, or one exact sum at the end. The arrays don't have to come back to the laptop between instructions. I wrote a [walk through one Phase 4 calculation](docs/phase4-reading-guide.md) to connect the host setup to the RTL stages.
+I got to the point where one FPU operation per array wasn't enough. For something like `x^2*sin(x)`, I had to start several kernels and keep the intermediate arrays in scratchpad. So in Phase 4 I added a small expression unit, or EVU. I compile the expression with SymPy on the laptop, upload its bytecode and tables once, and let the board work through every grid point. I can ask for one result per point, or one exact sum at the end. The arrays don't have to come back to the laptop between instructions. The [expression unit diagram](docs/architecture/figures/evu_core.svg) shows how points share the FPU and accumulator.
 
 - **31 points in flight.** I give each point a context with its own registers. A ready queue hands the FPU one instruction per clock from whichever point is ready, so while one point waits 52 clocks for a sine, the others keep the FPU busy.
 - **An exact accumulator.** I add every point's result into a 320-bit fixed-point register with no rounding until the end, one term per clock. The answer doesn't depend on the order the points finish in, which matters because they finish out of order.
 - **Host tools.** I put the calculation entry points in `sw/mathaccel/calc.py`: `integrate_nd`, `line_integral`, `surface_flux`, `grad`, `div`, `curl_at` and `root_find`, and `mathaccel calc` puts them on the command line. By default I run each integral again on a finer rule and report `NOT CONVERGED` if the answers disagree beyond tolerance. If that finer run cannot fit, I report that I could not check convergence. NaN, infinity and invalid operations are reported, never hidden in a number.
 
-The part I was most curious about was whether the whole thing would still agree bit for bit once I mixed instructions and let points finish out of order. On 2026-11-05 I ran it on the board over Ethernet and the UART. All 22 integration rules of my 13 class problems, up to 2,097,152 points, matched the bit-accurate model exactly, with 0 mismatches in any result, flag or `aux` word. On every converged rule the answer was within 1.38 ULP of a 40-digit reference. 100 random programs, 62,000 map-mode results and 6 root-finding cases matched too, and every cycle count came out the same over both links. The full design meets 100 MHz with +0.287 ns of slack in 30.8% of the FPGA's LUTs. [Verification](docs/verification.md#phase-4-board-results) has the details, and the [phase 4 plan](docs/phase4-plan.md) has each milestone's gate.
+The part I was most curious about was whether the whole thing would still agree bit for bit once I mixed instructions and let points finish out of order. On 2026-11-05 I ran it on the board over Ethernet and the UART. All 22 integration rules of my 13 class problems, up to 2,097,152 points, matched the bit-accurate model exactly, with 0 mismatches in any result, flag or `aux` word. On every converged rule the answer was within 1.38 ULP of a 40-digit reference. 100 random programs, 62,000 map-mode results and 6 root-finding cases matched too, and every cycle count came out the same over both links. The full design meets 100 MHz with +0.287 ns of slack in 30.8% of the FPGA's LUTs. [Verification](docs/verification.md#phase-4-board-results) has the board results and commands.
 
 ### Against my laptop's CPU
 
@@ -212,12 +212,6 @@ I put the lowest clock count in each row in bold.
 - **Real time:** repeat runs on the board were 14x to 495x slower than single-threaded Numba. The clock gap explains most of it: on `sin` a 41x clock gap shrinks to 9.3x in kernel time, because the FPU needs about a quarter of the clocks per point.
 
 I measured the CPU's package energy too. The board's needs an external power meter, since the Nexys A7 has no sensor the design can read. [The CPU comparison](docs/phase4-cpu-comparison.md) has every table, the method, the energy, and a clock-by-clock profile of where the EVU spends its time. I kept the [measurement inputs](docs/evidence/phase4/README.md) with the source so I can rebuild those tables later. I kept the faults, fixes and still-open Ethernet issue in my [errors log](docs/errors_log.md).
-
-## Where I want to take it
-
-With the arithmetic units, functions and integrals working, I want to make the calculation interface quicker to use day to day. Later hardware could add operations that come up in my classes: phasor calculations, field sums, Laplace and Poisson problems, and semiconductor carrier calculations.
-
-The interface should make the requested operation and its inputs clear. I would like to type requests in plain text, such as "5 divided by 9", and have a small text model translate them into the explicit operations the FPGA runs. That model would only pick the operation and operands; it would not solve problems. I still need to choose the equations, set up the problem, and understand the result. I also want to measure the time spent transferring data and computing it, so any claim about speed comes from an actual calculation benchmark.
 
 ## Run the current version
 

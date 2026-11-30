@@ -1,6 +1,6 @@
 # My divider experiments: results
 
-Written 2026-11-09. This is the result of [divider-optimization-task.md](divider-optimization-task.md). Everything below comes from RTL simulation and routed Vivado builds on this laptop. On 2026-11-10 I ran the board suite on the split baseline, B and E over both links; that's in "Board runs" at the end. I still have no power numbers, and A, C and D never went to the board.
+Written 2026-11-09. Everything below comes from RTL simulation and routed Vivado builds on this laptop. On 2026-11-10 I ran the board suite on the split baseline, B and E over both links; that's in "Board runs" at the end. I still have no power numbers, and A, C and D never went to the board.
 
 ## What I built
 

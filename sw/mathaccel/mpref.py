@@ -18,7 +18,7 @@ that case so the final rounding can apply the ties-to-even rule.
 
 Each function takes raw 32-bit patterns and returns (result_bits, flags), like
 fp32ref.evaluate(). The rules are shared with the hardware and the C reference
-(hw/tb/uvm/dpi/fp_ref.c) and come from docs/phase3-plan.md:
+(hw/tb/uvm/dpi/fp_ref.c) and are described in docs/numerics.md:
 
 * Round to nearest even, canonical NaN 0x7FC00000, the same five flags.
 * NV for an sNaN input, sin/cos of +-inf, ln of a negative number.

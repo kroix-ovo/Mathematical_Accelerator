@@ -13,7 +13,7 @@ where exact is mpref.exact_value() at 256 bits. Two numbers describe a result:
   have much less error. I also count equality with the rounded reference.
 * err < 1 means the result is one of the two fp32 values on either side of
   the true answer ("faithfully rounded"). This is the phase 3 target written
-  as "<= 1 ULP" in docs/phase3-plan.md.
+  as "<= 1 ULP" in docs/numerics.md.
 
 For results decided by a rule (NaN, infinities, the exact list in mpref) there
 is no error to measure; those must match mpref bit for bit, flags included.

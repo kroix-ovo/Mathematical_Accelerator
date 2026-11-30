@@ -1,6 +1,6 @@
 # My square-root experiments: results
 
-Written 2026-11-11. This is the result of [sqrt-optimization-task.md](sqrt-optimization-task.md). It comes from RTL simulation, routed Vivado builds on this laptop, and board runs of all four designs ("Board runs" at the end). I have no power numbers.
+Written 2026-11-11. This comparison uses RTL simulation, routed Vivado builds on this laptop, and board runs of all four designs ("Board runs" at the end). I have no power numbers.
 
 ## What I built
 
@@ -119,20 +119,12 @@ The same run in NumPy float64 on the laptop takes about 15 ms when repeated, so 
 
 The board doesn't change my recommendation: **S3**.
 
-## How I'm bringing S3 into the main source
+## S3 integration
 
-I keep the tested `experiment/divsqrt-shared` checkout intact and integrate its
-arithmetic into `sqrt-shared`, on top of main's current test and documentation
-commits. I rewrote the explanatory comments without changing the RTL tokens
-or the executable Python test logic. My new reading notes are in
-[sqrt-shared-reading-guide.md](sqrt-shared-reading-guide.md).
-
-I run `python hw/scripts/run_gate.py --vivado` in the integration checkout's
-own environment before publishing the PR. I keep that result separately in
-[evidence/sqrt-integration/](evidence/sqrt-integration/), so an old candidate
-pass isn't presented as a new integration pass. The experiment's measured
-route and board results above remain tied to their original manifests. A
-fresh integrated bitstream needs its own board run before I call it board-tested.
+The [shared divide and square-root diagram](architecture/figures/fp_divsqrt.svg)
+shows the datapath. The [integration evidence](evidence/sqrt-integration/README.md)
+records the checks on the integrated source. The routed and board measurements
+above are tied to the experiment manifests.
 
 I haven't measured power, and these board runs cover one board on one day.
 The shared-queue explanation for the small speed advantage is still a hypothesis.

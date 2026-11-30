@@ -6,7 +6,7 @@
     python hw/scripts/run_gate.py --list          print the steps without running them
     python hw/scripts/run_gate.py --only sw --keep   re-run some steps, keep the other results
 
-I wrote this for docs/divider-optimization-task.md. Every divider candidate lives
+I wrote this for the divider comparison in docs/divider-comparison.md. Every divider candidate lives
 in its own worktree, and I need to be sure each one passed exactly the same list,
 so the list lives here instead of in my notes. I run it from the checkout I want
 to test; every path below is relative to this script's own repository, so a

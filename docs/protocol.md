@@ -121,7 +121,7 @@ A program can't hang the board: it has no branches, so every point finishes. A l
 * Reading a register no earlier instruction of the same point wrote. The value is whatever an earlier point left there.
 * Letting `r` or `f` overlap the descriptor, program, constants or tables, or letting map mode's `r` and `f` overlap each other. Points finish out of order, so the order of those writes isn't fixed.
 
-`cycles` isn't a fixed formula here, because it depends on how the points line up in the FPU. A run takes about 70 clocks plus `prog_len + const_len`, plus 29 in reduce mode, plus the points. With no divide or square root and a few hundred points or more, a point takes close to one clock per instruction; `docs/phase4-plan.md` has measurements. Each divide or square root in a program adds about 33 clocks per point, because that unit takes one at a time.
+`cycles` isn't a fixed formula here, because it depends on how the points line up in the FPU. A run takes about 70 clocks plus `prog_len + const_len`, plus 29 in reduce mode, plus the points. With no divide or square root and a few hundred points or more, a point takes close to one clock per instruction. The [CPU comparison](phase4-cpu-comparison.md#clocks-per-point) records the original Phase 4 clock measurements. Each divide or square root in a program adds about 33 clocks per point, because that unit takes one at a time.
 
 The Python reference model (`sw/mathaccel/driver/model.py`) implements this document exactly. It serves as the simulator backend and as the golden model for the RTL testbenches. The one thing it doesn't predict exactly is `cycles` of an EVU run: it gives a low and a high bound, and the testbenches check the real count against them.
 

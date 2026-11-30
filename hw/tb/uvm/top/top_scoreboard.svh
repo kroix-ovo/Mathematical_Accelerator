@@ -12,7 +12,7 @@
 // scoreboard uses: fp_ref for ops 0-11 and the bit-accurate CORDIC model
 // (cordic_ref) for ops 12-17, so every reply can still be compared byte for
 // byte. The one exception is a successful EVU run: its clock count isn't predicted
-// (docs/phase4-plan.md explains why), so the model gives a low and a high bound and
+// (docs/protocol.md explains why), so the model gives a low and a high bound and
 // the scoreboard compares the rest of that reply exactly. EVU results come from
 // the C port of the interpreter, evu_ref.
 

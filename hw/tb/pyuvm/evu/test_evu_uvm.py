@@ -26,7 +26,7 @@ check_descriptor, and a refused run must make no FPU request and write nothing.
 RefuseSeq sends every reason there is, and random mixtures of them. EvuLimitTest
 tests the point count at its exact limits, on grids far too large to run.
 
-Cycle counts are not predicted (docs/phase4-plan.md explains why). EvuGateTest
+Cycle counts are not predicted (docs/protocol.md explains why). EvuGateTest
 reports them instead, which is what the milestone gate measures.
 
 Knobs: FPU_N (default 60) sets the number of random runs.

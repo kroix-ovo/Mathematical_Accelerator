@@ -5,7 +5,7 @@
     python tools/cpu_bench.py --board udp:192.168.10.2 --out build/cpu_bench_board.json
     python tools/cpu_bench.py --calibrate                                # is the frequency counter right?
 
-The first comparison in docs/phase4-plan.md timed NumPy on one precision without
+The initial Phase 4 comparison timed NumPy on one precision without
 saying how it summed, assumed a 4 GHz clock, and measured no energy. This measures
 those things. The FP64 numbers stay as the numerical reference, and everything
 here sits beside them.

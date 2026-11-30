@@ -74,7 +74,7 @@ DZ = 0x08       # divide by zero
 NV = 0x10       # invalid operation
 
 # I keep the Phase 4 expression-unit limits here so my compiler and RTL agree.
-# I pack each instruction into a 32-bit word (docs/phase4-plan.md):
+# I pack each instruction into a 32-bit word (docs/protocol.md):
 #   [31:27] op    an FPU op code (0-17), or op_load
 #   [26]    last  the final instruction; its result is the point's output
 #   [25:20] dst   destination register
