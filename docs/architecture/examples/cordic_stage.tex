@@ -1,0 +1,231 @@
+% One CORDIC iteration stage, g_stage[i] in hw/rtl/fp/fp_cordic.sv, drawn in TikZ.
+% Build: pdflatex cordic_stage.tex
+%
+% Every symbol is the usual hardware one: register bars with a clock
+% triangle, shifter blocks, mux trapezoids, add/sub blocks in the ALU shape
+% and IEEE gate shapes. All wires are straight horizontal or vertical pieces.
+% Control signals are blue; a control that runs far is drawn as a short named
+% stub at each end (the same name means the same wire).
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.92]{helvet}
+\renewcommand\familydefault{\sfdefault}
+\usepackage{amssymb}                  % \ggg, the arithmetic-shift sign
+\usepackage{sansmath}                 % maths in the same sans face as the text
+\usepackage{circuitikz}
+\usetikzlibrary{arrows.meta,calc}
+\ctikzset{logic ports=ieee, logic ports/scale=0.55}
+\definecolor{ctrl}{HTML}{2457A6}
+\definecolor{regfill}{HTML}{D9D9D9}
+
+% ---------------------------------------------------------------------------
+% Symbols. Each one also defines named points (coordinates) for its pins so
+% the wires below can say "from this pin to that pin".
+% ---------------------------------------------------------------------------
+% Add/sub block in the ALU shape: two inputs on the left (a on top, b below),
+% output on the right, a control pin on the top slope.  #1 name, (#2,#3) is
+% the left edge at the block's centre line.
+\newcommand\addsub[3]{%
+  \draw[line width=0.8pt, fill=white]
+    (#2,#3+0.8) -- (#2+1.2,#3+0.4) -- (#2+1.2,#3-0.4) -- (#2,#3-0.8) --
+    (#2,#3-0.2) -- (#2+0.25,#3) -- (#2,#3+0.2) -- cycle;
+  \node[font=\footnotesize, align=center] at (#2+0.72,#3) {add/\\sub};
+  \coordinate (#1-a)   at (#2,#3+0.48);
+  \coordinate (#1-b)   at (#2,#3-0.48);
+  \coordinate (#1-out) at (#2+1.2,#3);
+  \coordinate (#1-ctl) at (#2+0.6,#3+0.6);
+}
+% Mux trapezoid, inputs on the left, output on the right.  #1 name, (#2,#3)
+% lower-left corner, #4 height; the select pin is on the top slope.
+\newcommand\mux[4]{%
+  \draw[line width=0.8pt, fill=white]
+    (#2,#3) -- (#2+0.6,#3+0.15) -- (#2+0.6,#3+#4-0.15) -- (#2,#3+#4) -- cycle;
+  \coordinate (#1-out) at (#2+0.6,#3+#4/2);
+  \coordinate (#1-sel) at (#2+0.3,#3+#4-0.075);
+  \coordinate (#1-selb) at (#2+0.3,#3+0.075);
+}
+% Shifter block.  #1 name, (#2,#3) centre, #4 text.
+\newcommand\shifter[4]{%
+  \node[draw, line width=0.8pt, minimum width=2.0cm, minimum height=0.7cm,
+        font=\footnotesize, fill=white] (#1) at (#2,#3) {#4};
+}
+% Pipeline register: a grey bar with a clock triangle at the bottom.
+\newcommand\pipereg[4]{% name, x, y bottom, y top
+  \draw[line width=0.8pt, fill=regfill] (#2,#3) rectangle (#2+0.4,#4);
+  \draw[line width=0.6pt] (#2+0.08,#3) -- (#2+0.2,#3+0.22) -- (#2+0.32,#3);
+  \node[font=\scriptsize, below, inner sep=2pt] at (#2+0.2,#3) {clk};
+}
+% Bus-width mark: a short slash across a wire with the width beside it.
+\newcommand\buswidth[3]{% x, y, width
+  \draw[line width=0.5pt] (#1-0.09,#2-0.13) -- (#1+0.09,#2+0.13);
+  \node[font=\tiny, anchor=south west, inner sep=1pt] at (#1+0.16,#2+0.1) {#3};
+}
+% Named control stub: a short blue wire with its name at the far end.
+% #1 start point (the pin), #2 direction (up, down, left, right), #3 name.
+\newcommand\stub[3]{%
+  \ifx#2u\draw[ctrl, line width=0.6pt] (#1) -- ++(0,0.45) node[above, font=\scriptsize, inner sep=2pt] {#3};\fi
+  \ifx#2d\draw[ctrl, line width=0.6pt] (#1) -- ++(0,-0.45) node[below, font=\scriptsize, inner sep=2pt] {#3};\fi
+  \ifx#2l\draw[ctrl, line width=0.6pt] (#1) -- ++(-0.45,0) node[left, font=\scriptsize, inner sep=2pt] {#3};\fi
+  \ifx#2r\draw[ctrl, line width=0.6pt] (#1) -- ++(0.45,0) node[right, font=\scriptsize, inner sep=2pt] {#3};\fi
+}
+
+\begin{document}
+\sansmath
+\begin{tikzpicture}[x=1cm, y=1cm, font=\footnotesize,
+    w/.style={line width=0.7pt},                 % data wire
+    c/.style={ctrl, line width=0.6pt},           % control wire
+    dot/.style={circle, fill, inner sep=0pt, minimum size=3.2pt},
+  ]
+
+  % ======================================================== title
+  \node[anchor=south west, font=\small\bfseries, inner sep=0pt] at (-1.2, 11.35)
+    {One CORDIC iteration stage: g\_stage[$i$], $i = 0 \ldots 41$};
+  \node[anchor=south west, font=\scriptsize, inner sep=0pt] at (-1.2, 10.95)
+    {hw/rtl/fp/fp\_cordic.sv, one of 42 identical stages};
+
+  % ======================================================== pipeline registers
+  \pipereg{L}{0}{0.4}{10.6}
+  \pipereg{R}{15.0}{0.4}{10.6}
+
+  % ======================================================== x row (y = 10.0)
+  % x[i] runs straight into the top input of the x add/sub block; a tap
+  % takes it down to the x shifter, which feeds the y block (the CORDIC
+  % butterfly: each coordinate's step comes from the other one).
+  \node[left, inner sep=3pt] at (0, 10.0) {$x[i]$};
+  \addsub{AX}{11.8}{9.52}
+  \draw[w, -{Latex[length=1.6mm]}] (0.4, 10.0) -- (AX-a);
+  \buswidth{0.9}{10.0}{46}
+  \node[dot] at (1.4, 10.0) {};
+
+  % ======================================================== y row (y = 6.8)
+  \node[left, inner sep=3pt] at (0, 6.8) {$y[i]$};
+  \addsub{AY}{11.8}{7.28}
+  \draw[w, -{Latex[length=1.6mm]}] (0.4, 6.8) -- (AY-b);
+  \buswidth{0.9}{6.8}{46}
+  \node[dot] at (1.9, 6.8) {};
+
+  % ======================================================== shifters
+  % y >>> s sits up by the x row (it feeds the x block), x >>> s down by the
+  % y row (it feeds the y block). The two taps cross once, with a hop.
+  \shifter{SY}{3.6}{9.29}{$y \ggg s$}
+  \shifter{SX}{3.6}{7.76}{$x \ggg s$}
+  \draw[w] (1.9, 6.8) -- (1.9, 9.29) -- (SY.west);
+  \draw[w] (1.4, 10.0) -- (1.4, 7.76) -- (1.78, 7.76)
+           arc[start angle=180, end angle=0, radius=0.12] -- (SX.west);
+  % hyp picks the hyperbolic shift schedule in both shifters
+  \draw[c] (3.6, 8.525) -- (SY.south);
+  \draw[c] (3.6, 8.525) -- (SX.north);
+  \node[dot, ctrl] at (3.6, 8.525) {};
+  \draw[c] (3.6, 8.525) -- (2.75, 8.525) node[left, font=\scriptsize, inner sep=2pt] {hyp};
+
+  % ======================================================== LIN: no y step
+  % In linear mode the x block must add nothing, so a mux swaps the shifted y
+  % for zero. Its output goes straight into the x block's lower input.
+  \mux{ML}{6.0}{8.54}{1.0}
+  \node[font=\tiny] at (6.18, 9.29) {0};
+  \node[font=\tiny] at (6.18, 8.79) {1};
+  \draw[w] (SY.east) -- (6.0, 9.29);
+  \draw[w] (5.55, 8.79) node[left, font=\scriptsize, inner sep=2pt] {0} -- (6.0, 8.79);
+  \draw[w, -{Latex[length=1.6mm]}] (ML-out) -- (AX-b);
+  % its select comes in from below, clear of the x row
+  \draw[c] (ML-selb) -- ++(0, -0.3) node[below, font=\scriptsize, inner sep=2pt] {lin};
+
+  % x >>> s goes straight into the y block's upper input
+  \draw[w, -{Latex[length=1.6mm]}] (SX.east) -- (AY-a);
+
+  % ======================================================== z row (y = 3.2)
+  \node[left, inner sep=3pt] at (0, 3.2) {$z[i]$};
+  \addsub{AZ}{11.8}{3.68}
+  \draw[w, -{Latex[length=1.6mm]}] (0.4, 3.2) -- (AZ-b);
+  \buswidth{0.9}{3.2}{51}
+
+  % The step angle c is a constant per stage; the mode picks which table.
+  \mux{MC}{10.4}{3.7}{2.0}
+  \foreach \y/\m/\c in {5.42/ROT/{$\tan^{-1}2^{-i}\cdot 2/\pi$},
+                        5.06/VEC/{$\tan^{-1}2^{-i}$},
+                        4.70/HROT/{$\tanh^{-1}2^{-h(i)}/\ln 2$},
+                        4.34/HVEC/{$\tanh^{-1}2^{-h(i)}$},
+                        3.98/LIN/{$2^{-i}$}} {
+    \draw[w] (10.0, \y) node[left, font=\scriptsize, inner sep=2pt] {\c} -- (10.4, \y);
+  }
+  \draw[w] (MC-out) -- (11.5, 4.7) -- (11.5, 4.16);
+  \draw[w, -{Latex[length=1.6mm]}] (11.5, 4.16) -- (AZ-a);
+  \node[font=\scriptsize, above, inner sep=3pt] at (11.25, 4.7) {$c$};
+  \stub{MC-sel}{u}{mode}
+
+  % ======================================================== add/sub controls
+  \stub{AX-ctl}{u}{xsub}
+  \stub{AY-ctl}{u}{ccw (add)}
+  \stub{AZ-ctl}{u}{zsub}
+
+  % ======================================================== outputs
+  \draw[w, -{Latex[length=1.6mm]}] (AX-out) -- (15.0, 9.52);
+  \draw[w, -{Latex[length=1.6mm]}] (AY-out) -- (15.0, 7.28);
+  \draw[w, -{Latex[length=1.6mm]}] (AZ-out) -- (15.0, 3.68);
+  \node[right, inner sep=3pt] at (15.4, 9.52) {$x[i{+}1]$};
+  \node[right, inner sep=3pt] at (15.4, 7.28) {$y[i{+}1]$};
+  \node[right, inner sep=3pt] at (15.4, 3.68) {$z[i{+}1]$};
+
+  % ======================================================== side band
+  \node[left, inner sep=3pt] at (0, 1.3) {side$[i]$};
+  \node[right, inner sep=3pt] at (15.4, 1.3) {side$[i{+}1]$};
+  \draw[w, -{Latex[length=1.6mm]}] (0.4, 1.3) --
+    node[above, font=\scriptsize, inner sep=3pt, pos=0.5]
+      {mode, zneg, sel, neg, ebase, tag, \ldots\ pass through unchanged}
+    (15.0, 1.3);
+
+  % ======================================================== direction logic
+  \draw[densely dashed, line width=0.5pt, gray] (0.7, -3.75) rectangle (13.4, 0.45);
+  \node[anchor=north west, font=\scriptsize\bfseries, inner sep=0pt] at (0.85, 0.3)
+    {direction logic (combinational, inside the same stage)};
+
+  % The two XORs go in first so the wires below can use their pin names.
+  \draw (11.0, -0.25) node[xor port] (XZ) {};
+  \draw (11.0, -2.2)  node[xor port] (XX) {};
+
+  % mode decode: three flags from the mode field of the side band
+  \node[draw, line width=0.8pt, minimum width=2.4cm, minimum height=2.3cm,
+        anchor=north west] (DEC) at (1.0, -1.05) {};
+  \node[font=\scriptsize, anchor=north west, inner sep=0pt] at (1.15, -1.2) {mode decode};
+  \draw[c] (1.7, -1.05) -- ++(0, 0.4) node[right, font=\scriptsize, inner sep=2pt] {mode};
+  % each output's name is the list of modes that set it
+  \node[font=\scriptsize, anchor=east, inner sep=0pt] at (3.3, -1.7) {ROT, HROT};
+  \node[font=\scriptsize, anchor=east, inner sep=0pt] at ([xshift=-1mm] XX.in 2 -| DEC.east) {HROT, HVEC};
+  \node[font=\scriptsize, anchor=east, inner sep=0pt] at (3.3, -3.0) {LIN};
+
+  % ccw = rotating modes ? (z >= 0) : (y < 0). The NOT turns z's sign bit
+  % into "z >= 0"; rot picks between that and y's sign bit.
+  \draw (6.2, -0.75) node[not port] (N) {};
+  \draw[c] (N.in) -- (5.1, -0.75) node[left, font=\scriptsize, inner sep=2pt] {$z[i]$ sign};
+  \mux{MD}{7.0}{-1.5}{1.0}
+  \node[font=\tiny] at (7.18, -0.75) {1};
+  \node[font=\tiny] at (7.18, -1.25) {0};
+  \draw[c] (N.out) -- (7.0, -0.75);
+  \draw[c] (7.0, -1.25) -- (5.1, -1.25) node[left, font=\scriptsize, inner sep=2pt] {$y[i]$ sign};
+  \draw[c] (3.4, -1.7) -- (MD-selb |- 0, -1.7) -- (MD-selb);
+  \node[font=\scriptsize, above, inner sep=3pt] at (6.1, -1.7) {rot};
+
+  % ccw fans out to both XORs and leaves for the y block
+  \draw[c] (MD-out) -- (9.2, -1.0);
+  \node[dot, ctrl] at (9.2, -1.0) {};
+  \draw[c] (9.2, -1.0) |- (XZ.in 2);
+  \draw[c] (9.2, -1.0) |- (XX.in 1);
+  \draw[c] (9.2, -1.0) -- (12.2, -1.0) node[right, font=\scriptsize, inner sep=2pt] {ccw};
+  % zneg into the z XOR; hyp, straight from the decoder, into the x XOR
+  \draw[c] (XZ.in 1) -- ++(-0.35, 0) node[left, font=\scriptsize, inner sep=2pt] {zneg};
+  \draw[c] (XX.in 2 -| DEC.east) -- (XX.in 2);
+  \node[font=\scriptsize, above, inner sep=2pt] at (XX.in 2 -| 6.1, 0) {hyp};
+  \draw[c] (XZ.out) -- ++(0.5, 0) node[right, font=\scriptsize, inner sep=2pt] {zsub};
+  \draw[c] (XX.out) -- ++(0.5, 0) node[right, font=\scriptsize, inner sep=2pt] {xsub};
+  % lin leaves the decoder for the LIN mux
+  \draw[c] (3.4, -3.0) -- (4.1, -3.0) node[right, font=\scriptsize, inner sep=2pt] {lin};
+
+  % ======================================================== what the stage computes
+  \node[anchor=north west, font=\scriptsize, align=left, inner sep=0pt] at (0.7, -4.05)
+    {$x[i{+}1] = x[i] \mp (y[i] \ggg s)$, subtract when xsub;\quad
+     $y[i{+}1] = y[i] \pm (x[i] \ggg s)$, add when ccw;\quad
+     $z[i{+}1] = z[i] \mp c$, subtract when zsub.\\[2pt]
+     $s = i$; in the hyperbolic modes $s = h(i)$ = 1, 2, 3, 4, 4, 5, \ldots, 13, 13, 14, \ldots\
+     (stages 4 and 13 repeat so the hyperbolic iteration converges).};
+\end{tikzpicture}
+\end{document}

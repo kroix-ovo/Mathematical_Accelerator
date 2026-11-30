@@ -1,0 +1,168 @@
+% The whole system: host software, the Nexys A7 board, nexys_top and accel_core.
+% Build: pdflatex overview.tex      Check: python check_pdf.py overview.pdf
+%
+% Blocks are rectangles; chips on the board but outside the FPGA are dashed;
+% memory is grey; the source select is a mux trapezoid. Every wire is made of
+% horizontal and vertical pieces, and a wire that crosses another without
+% connecting jumps it with a small hop.
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.92]{helvet}
+\renewcommand\familydefault{\sfdefault}
+\usepackage{sansmath}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{ctrl}{HTML}{2457A6}
+\definecolor{memfill}{HTML}{E4E4E4}
+\definecolor{muted}{HTML}{666666}
+
+% A block: name, lower-left x, y, width, height, title, detail lines.
+\newcommand\blk[7]{%
+  \node[draw, line width=0.8pt, anchor=south west, minimum width=#4cm, minimum height=#5cm,
+        inner sep=0pt, fill=white] (#1) at (#2,#3) {};
+  \node[align=center, text width=#4cm-0.3cm, font=\scriptsize] at (#1.center)
+    {{\footnotesize\bfseries #6}\\[1pt] #7};
+}
+% A chip on the board outside the FPGA: same, dashed.
+\newcommand\chip[7]{%
+  \node[draw, densely dashed, line width=0.8pt, anchor=south west, minimum width=#4cm,
+        minimum height=#5cm, inner sep=0pt, fill=white] (#1) at (#2,#3) {};
+  \node[align=center, text width=#4cm-0.2cm, font=\scriptsize] at (#1.center)
+    {{\footnotesize\bfseries #6}\\[1pt] #7};
+}
+% A region (dashed frame) with its title in the top-left corner.
+\newcommand\region[6]{% x0, y0, x1, y1, title, subtitle
+  \draw[dashed, line width=0.6pt] (#1,#2) rectangle (#3,#4);
+  \node[anchor=north west, font=\small\bfseries, inner sep=0pt] at (#1+0.2,#4-0.15) {#5};
+  \node[anchor=north west, font=\scriptsize, text=muted, inner sep=0pt] at (#1+0.2,#4-0.6) {#6};
+}
+
+\begin{document}
+\sansmath
+\begin{tikzpicture}[x=1cm, y=1cm, font=\scriptsize,
+    w/.style={line width=0.7pt},
+    a/.style={w, -{Latex[length=1.6mm]}},
+    aa/.style={w, {Latex[length=1.6mm]}-{Latex[length=1.6mm]}},
+    c/.style={ctrl, line width=0.6pt, -{Latex[length=1.5mm]}},
+    lab/.style={font=\scriptsize, inner sep=3pt},
+  ]
+
+  % ================================================================ host
+  \region{0}{0}{6.3}{17.2}{Laptop: host software}{sw/mathaccel, native/rust}
+  \blk{chat}{0.4}{13.3}{5.2}{2.6}{mathaccel chat (agent/)}
+     {words $\rightarrow$ one explicit operation\\intent: MiniLM-L6 encoder + LR head\\
+      operands: fixed rules, nothing invented\\asks before running when unsure}
+  \blk{calc}{0.4}{10.4}{5.2}{2.2}{calc.py, compiler/}
+     {SymPy $\rightarrow$ EVU bytecode\\quadrature tables, descriptor image\\
+      integrals, grad, div, curl, roots}
+  \blk{dev}{0.4}{7.6}{5.2}{2.1}{driver/device.py}
+     {PING, WRITE\_MEM, READ\_MEM, RUN, STATUS\\retries; an EVU RUN is sent once,\\never resent}
+  \blk{frm}{0.4}{5.5}{5.2}{1.5}{framing}{CRC-16 + COBS\\optimized Python, or Rust via PyO3}
+  \blk{trn}{0.4}{3.3}{5.2}{1.6}{transport}{serial COM port, UDP socket,\\or the Python model (udpsim)}
+  \node[draw, densely dashed, draw=muted, line width=0.8pt, anchor=south west, minimum width=5.2cm,
+        minimum height=2.2cm] (ref) at (0.4, 0.4) {};
+  \node[align=center, font=\scriptsize, text=muted] at (ref.center)
+    {{\footnotesize\bfseries reference models (tests)}\\[1pt]fp32ref (exact rational), fp\_ref.c,\\
+     cordic\_model, evu\_model, evu\_ref.c,\\model.py cycle counts, mpmath ULP};
+
+  \draw[a] (chat.south) -- node[lab, right] {calculus request} (calc.north);
+  \draw[a] (calc.south) -- (dev.north);
+  \draw[a] (dev.south) -- (frm.north);
+  \draw[a] (frm.south) -- (trn.north);
+  % a single FPU operation skips the compiler
+  \draw[a] (chat.east |- 0,14.6) -- (5.85, 14.6) -- (5.85, 8.65) -- (dev.east |- 0,8.65);
+  \node[rotate=90, font=\scriptsize, inner sep=0pt] at (6.03, 11.5) {one FPU op};
+
+  % ================================================================ board
+  \region{7.0}{0}{27.6}{17.2}{Nexys A7-100T board}{}
+  \chip{btn}{7.5}{14.9}{2.6}{0.8}{CPU\_RESETN}{}
+  \chip{osc}{7.5}{13.5}{2.6}{0.8}{100 MHz osc.}{}
+  \chip{ftdi}{7.5}{9.0}{2.6}{2.0}{FTDI}{USB--UART bridge\\2 Mbaud}
+  \chip{phy}{7.5}{3.4}{2.6}{4.4}{LAN8720A}{Ethernet PHY\\100BASE-TX\\[3pt]RMII; its 50 MHz\\REFCLK comes\\from the FPGA}
+  \chip{led}{7.5}{0.5}{2.6}{1.0}{LED[15:0]}{driven by LED status}
+
+  % links from the laptop: USB to the FTDI, the Ethernet cable to the PHY
+  \draw[aa] (trn.east |- 0,4.5) -- (6.6, 4.5) -- (6.6, 10.0) -- (ftdi.west |- 0,10.0);
+  \node[rotate=90, font=\scriptsize, inner sep=0pt] at (6.78, 7.6) {USB};
+  \draw[aa] (trn.east |- 0,3.7) -- (7.25, 3.7) -- (7.25, 5.6) -- (phy.west |- 0,5.6);
+  \node[align=center, font=\scriptsize, text=muted, anchor=north] at (8.8, 3.3)
+    {Ethernet cable\\UDP port 50000\\192.168.10.1 $\rightarrow$ .2};
+
+  % ================================================================ FPGA
+  \draw[dashed, line width=0.6pt] (10.7, 0.3) rectangle (27.3, 16.6);
+  \node[anchor=north east, font=\small\bfseries, inner sep=0pt] at (27.1, 16.45) {XC7A100T FPGA: nexys\_top};
+
+  \blk{mmcm}{11.1}{13.2}{4.4}{2.3}{MMCM + BUFGs}
+     {clk 100 MHz, clk\_rmii 50 MHz,\\clk\_ref 50 MHz shifted 321.75\textdegree\\$\rightarrow$ ODDR $\rightarrow$ ETH\_REFCLK}
+  \blk{rsync}{16.3}{13.2}{3.3}{2.3}{reset sync}
+     {CPU\_RESETN and MMCM\\locked; 3 flops: assert\\at once, release on clk}
+  \blk{phyr}{20.0}{13.2}{3.3}{2.3}{PHY reset}
+     {ETH\_RSTN low for 2$^{17}$\\clocks (1.3 ms) after lock;\\reset button leaves it}
+  \blk{ledst}{23.7}{13.2}{3.2}{2.3}{LED status}
+     {heartbeat, busy, link\\errors, Ethernet frames,\\stuck-path debug latches}
+
+  \draw[a] (osc.east) -- (mmcm.west |- osc.east);
+  \draw[a] (btn.east) -- (10.45, 15.3) -- (10.45, 16.05) -| (rsync.north);
+  \draw[a] (mmcm.east |- 0,14.0) -- node[lab, below] {locked} (rsync.west |- 0,14.0);
+  \draw[a] (rsync.east |- 0,14.0) -- (phyr.west |- 0,14.0);
+  % the PHY's reset and the LEDs leave the FPGA as named pins
+  \draw[w, -{Latex[length=1.3mm]}] (phyr.south) -- ++(0,-0.22) node[right, font=\scriptsize, inner sep=2pt] {ETH\_RSTN pin};
+  \draw[w, -{Latex[length=1.3mm]}] (ledst.south) -- ++(0,-0.22) node[right, font=\scriptsize, inner sep=2pt] {LED[15:0] pins};
+
+  % ETH_REFCLK: from the MMCM, down the FPGA's left edge, into the PHY.
+  % It hops the FTDI link.
+  \draw[a] (11.5, 13.2) -- (11.5, 12.95) -- (10.4, 12.95) -- (10.4, 8.6) -- (8.1, 8.6) -- (phy.north -| 8.1, 0);
+  \node[anchor=north east, font=\scriptsize, inner sep=3pt] at (10.3, 8.6) {ETH\_REFCLK};
+
+  % ================================================================ accel_core
+  \region{11.1}{0.7}{26.9}{12.7}{accel\_core}{everything here runs on clk, 100 MHz, except the RMII shifters}
+
+  \blk{ser}{11.8}{8.4}{3.4}{2.5}{serial link}{uart\_rx, uart\_tx\\cobs\_decoder\\frame\_rx}
+  \blk{eth}{11.8}{3.4}{3.4}{4.4}{Ethernet / UDP}
+     {eth\_stack:\\rmii\_rx, rmii\_tx (50 MHz)\\eth\_rx, eth\_tx,\\replay engine\\ARP, ICMP echo, UDP\\[3pt]cobs\_decoder\\frame\_rx}
+  % FTDI <-> serial link, hopping ETH_REFCLK at x = 10.4
+  \draw[aa] (ftdi.east |- 0,10.0) -- (10.28, 10.0) arc[start angle=180, end angle=0, radius=0.12] -- (ser.west |- 0,10.0);
+  \draw[aa] (phy.east |- 0,5.6) -- (eth.west |- 0,5.6);
+
+  % source select: frames from either link go to cmd_proc
+  \draw[line width=0.8pt, fill=white] (15.8, 5.6) -- (16.4, 5.85) -- (16.4, 9.95) -- (15.8, 10.2) -- cycle;
+  \node[font=\scriptsize] at (16.0, 9.5) {U};
+  \node[font=\scriptsize] at (16.0, 6.3) {E};
+  \draw[a] (ser.east |- 0,9.5) -- (15.8, 9.5);
+  \draw[a] (eth.east |- 0,6.3) -- (15.8, 6.3);
+  \draw[c] (16.1, 4.9) node[below, font=\scriptsize, inner sep=2pt, align=center] {src:\\UDP wins\\a tie} -- (16.1, 5.72);
+
+  \blk{cmd}{17.0}{4.2}{2.9}{7.1}{cmd\_proc}
+     {11-state FSM\\PING, WRITE\_MEM,\\READ\_MEM, RUN,\\STATUS\\[4pt]checks lengths\\and addresses\\before it writes\\anything}
+  \draw[a] (16.4, 7.9) -- (cmd.west |- 0,7.9);
+
+  \blk{rep}{11.8}{1.1}{8.4}{1.7}{reply path}
+     {tx\_buf (1 KiB) $\rightarrow$ frame\_tx $\rightarrow$ stream\_reg $\rightarrow$ cobs\_encoder\\
+      $\rightarrow$ reply route, a 4-entry FIFO of sources $\rightarrow$ uart\_tx or eth\_tx}
+  \draw[a] (cmd.south |- 0,4.2) -- (cmd.south |- rep.north);
+  \draw[a] (13.5, 2.8) -- (13.5, 3.4);
+  % reply to the serial link: up the left side, hopping the PHY link at y = 5.6
+  \draw[a] (rep.west |- 0,2.0) -- (11.45, 2.0) -- (11.45, 5.48) arc[start angle=-90, end angle=90, radius=0.12]
+     -- (11.45, 8.9) -- (ser.west |- 0,8.9);
+
+  % scratchpad and kernel engine
+  \node[draw, line width=0.8pt, fill=memfill, anchor=south west, minimum width=5.0cm,
+        minimum height=1.9cm] (mem) at (21.4, 10.1) {};
+  \node[align=center, font=\scriptsize] at (mem.center)
+    {{\footnotesize\bfseries scratch\_mem}\\[1pt]64 Ki $\times$ 32 = 256 KiB block RAM\\port A read/write, port B write};
+  \draw[aa] (cmd.east |- 0,10.7) -- node[lab, above, pos=0.5] {A} (mem.west |- 0,10.7);
+
+  \draw[line width=0.8pt] (21.1, 1.0) rectangle (26.6, 9.3);
+  \node[anchor=north west, font=\footnotesize\bfseries, inner sep=0pt] at (21.2, 9.15) {kernel\_engine};
+  \blk{arr}{21.8}{6.7}{4.5}{1.6}{array kernels}{NOP, FILL, FPU over arrays\\four clocks per element}
+  \blk{evu}{21.8}{4.1}{4.5}{1.9}{evu\_core}
+     {31 contexts run one bytecode\\program per grid point\\fp\_accum: 320-bit exact sum}
+  \blk{fpu}{21.8}{1.3}{4.5}{2.2}{fpu}
+     {fp\_addsub, fp\_mul, fp\_misc: 6 clk\\fp\_divsqrt: 26 clk, 32 queue\\fp\_cordic: 52 clk, 64 FIFO\\one request port, one result port}
+  \draw[a] (cmd.east |- 0,8.1) -- node[lab, above] {start} (21.1, 8.1);
+  \draw[a] (21.1, 7.3) -- node[lab, below] {done} (cmd.east |- 0,7.3);
+  \draw[aa] (22.6, 9.3) -- node[lab, right] {A} (22.6, 10.1);
+  \draw[a] (25.6, 9.3) -- node[lab, right] {B} (25.6, 10.1);
+  \draw[aa] (arr.west |- 0,7.5) -- (21.45, 7.5) -- (21.45, 2.4) -- (fpu.west |- 0,2.4);
+  \draw[aa] (evu.south) -- (fpu.north -| evu.south);
+\end{tikzpicture}
+\end{document}

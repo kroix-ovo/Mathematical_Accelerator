@@ -1,0 +1,87 @@
+% cmd_proc controller state machine (hw/rtl/core/cmd_proc.sv), drawn in TikZ.
+% Build: pdflatex cmd_proc_fsm.tex
+%
+% States sit on a grid I chose; every transition is drawn with straight
+% horizontal and vertical pieces (TikZ's -| and |- path operators), and each
+% label is attached to one piece of its own arrow so it cannot wander.
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.92]{helvet}      % Helvetica for all text, like the other figures
+\renewcommand\familydefault{\sfdefault}
+\usetikzlibrary{arrows.meta,calc}
+
+\begin{document}
+\begin{tikzpicture}[
+    x=1cm, y=1cm, font=\footnotesize,
+    % a state is the standard bubble: a circle with the enum name inside
+    state/.style={circle, draw, line width=0.8pt, minimum size=1.4cm, inner sep=0pt,
+                  font=\small, align=center},
+    % every transition: thin straight line, filled arrowhead
+    tr/.style={-{Latex[length=1.7mm,width=1.3mm]}, line width=0.6pt},
+    % a label on an arrow, in small type, with clear space around it
+    lab/.style={font=\scriptsize, inner sep=3pt, align=center},
+  ]
+
+  % ---------------------------------------------------------------- states
+  % Main path left to right on the middle row (y = 4); the read path on the
+  % top row; RUN and WRITE_MEM branch above and below the middle row.
+  \node[state] (IDLE)   at (0,    4)   {IDLE};
+  \node[state] (CHECK)  at (3.0,  4)   {CHECK};
+  \node[state] (LOAD)   at (5.8,  6.6) {LOAD};
+  \node[state] (EXEC)   at (8.6,  4)   {EXEC};
+  \node[state] (KWAIT)  at (11.6, 6.6) {KWAIT};
+  \node[state] (WR)     at (11.6, 1.4) {WR};
+  \node[state] (COPY)   at (14.4, 4)   {COPY};
+  \node[state] (SEND)   at (18.8, 4)   {SEND};
+  \node[state] (RDHDR)  at (11.6, 9.4) {RD\_\\HDR};
+  \node[state] (RDISS)  at (14.4, 9.4) {RD\_\\ISSUE};
+  \node[state] (RDBYT)  at (18.8, 9.4) {RD\_\\BYTES};
+
+  % ---------------------------------------------------------------- reset
+  % Reset is an arrow from nowhere into IDLE, the usual hardware convention.
+  \draw[tr] (-2.2, 4) -- node[lab, above, pos=0.4] {reset} (IDLE.west);
+
+  % ---------------------------------------------------------------- decode
+  \draw[tr] (IDLE.east) -- node[lab, above] {frame\_valid} (CHECK.west);
+  \draw[tr] (CHECK.north) |- node[lab, above, pos=0.75] {length OK} (LOAD.west);
+  \draw[tr] (LOAD.east) -| node[lab, above, pos=0.25] {all args} (EXEC.135);
+  \draw[tr] (CHECK.east) -- node[lab, above, pos=0.42] {PING, STATUS} (EXEC.west);
+  % bad length or opcode: down, along the bottom, up into COPY
+  \draw[tr] (CHECK.south) -- (3.0, -0.9) -| node[lab, above, pos=0.22] {bad length or opcode} (COPY.south);
+
+  % ---------------------------------------------------------------- RUN
+  \draw[tr] (EXEC.45) |- node[lab, above, pos=0.75] {RUN OK:\\k\_start} (KWAIT.west);
+  \draw[tr] (KWAIT.east) -| node[lab, above, pos=0.25] {k\_done} (COPY.north);
+
+  % ---------------------------------------------------------------- WRITE_MEM
+  \draw[tr] (EXEC.-45) |- node[lab, above, pos=0.75] {WRITE\_MEM\\in range} (WR.west);
+  \draw[tr] (WR.east) -| node[lab, above, pos=0.25] {last word} (COPY.225);
+
+  % ---------------------------------------------------------------- replies
+  \draw[tr] (EXEC.east) -- node[lab, above, pos=0.5] {reply or error} (COPY.west);
+
+  % ---------------------------------------------------------------- READ_MEM
+  \draw[tr] (EXEC.north) |- node[lab, above, pos=0.75] {READ\_MEM\\in range} (RDHDR.west);
+  \draw[tr] (RDHDR.east) -- node[lab, above] {status byte} (RDISS.west);
+  \draw[tr] (RDISS.15) -- node[lab, above] {word read} (RDISS.15 -| RDBYT.west);
+  \draw[tr] (RDBYT.195) -- node[lab, below] {next word} (RDBYT.195 -| RDISS.east);
+  \draw[tr] (RDBYT.south) -- node[lab, right, pos=0.5] {last byte} (SEND.north);
+
+  % ---------------------------------------------------------------- send
+  \draw[tr] (COPY.east) -- node[lab, above] {all bytes} (SEND.west);
+  % !tx_busy: leave SEND to the right, along the very bottom, up into IDLE
+  \draw[tr] (SEND.south) -- (18.8, -1.9) -| node[lab, above, pos=0.25] {!tx\_busy: tx\_start} (IDLE.south);
+
+  % ---------------------------------------------------------------- stay loops
+  % A state that waits has a small square loop back into itself: out of one
+  % point on the circle, round three straight sides, back into another.
+  \draw[tr] (LOAD.125) -- ++(0, 0.5) -| node[lab, above, pos=0.25] {copy argument bytes} (LOAD.55);
+  \draw[tr] (KWAIT.125) -- ++(0, 0.5) -| node[lab, above, pos=0.25] {wait} (KWAIT.55);
+  \draw[tr] (WR.-125) -- ++(0, -0.5) -| node[lab, below, pos=0.25, align=center] {byte $\rightarrow$ word;\\write every 4th} (WR.-55);
+  \draw[tr] (RDBYT.55) -- ++(0, 0.5) -| node[lab, above, pos=0.25] {4 bytes} (RDBYT.125);
+  % COPY's top and bottom are taken, so its loop hooks round the upper right
+  \draw[tr] (COPY.50) |- ++(0.85, 0.6) |- node[lab, right, pos=0.25] {rbuf $\rightarrow$ tx\_buf} (COPY.15);
+  % SEND's loop sits on its right
+  \draw[tr] (SEND.20) -- ++(0.8, 0) |- node[lab, right, pos=0.25] {tx\_busy} (SEND.-20);
+\end{tikzpicture}
+\end{document}

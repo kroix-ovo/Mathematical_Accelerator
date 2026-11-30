@@ -1,0 +1,62 @@
+// cmd_proc controller state machine (hw/rtl/core/cmd_proc.sv), drawn by Graphviz.
+// Render: "C:\Program Files\Graphviz\bin\dot.exe" -Tpdf cmd_proc_fsm_graphviz.dot -o cmd_proc_fsm_graphviz.pdf
+//
+// I only list the states and the transitions. dot works out where every circle
+// goes, routes the arrows around the others and keeps each label clear of the
+// lines, which is the part I had to place by hand in matplotlib.
+digraph cmd_proc {
+  // Whole-graph look: left to right, Arial, no background.
+  graph [rankdir=LR, nodesep=0.45, ranksep=0.55, fontname="Arial", bgcolor="transparent",
+         pad=0.1, splines=true];
+  // States are plain circles with the enum name inside.
+  node  [shape=circle, fixedsize=true, width=0.78, fontname="Arial", fontsize=9,
+         penwidth=1.0];
+  // Transitions are thin black arrows with a small condition label. Each label
+  // sits in a borderless table cell with 3 pt of padding: dot keeps room for
+  // the whole cell, so no line can come closer to the text than that.
+  edge  [fontname="Arial", fontsize=7.5, arrowsize=0.6, penwidth=0.8];
+
+  // The reset arrow into IDLE comes from a dot, the usual textbook start mark.
+  reset [shape=point, width=0.07, label=""];
+  reset -> IDLE [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>rst</td></tr></table>>];
+
+  // Two-word state names break onto two lines inside the circle.
+  RD_HDR   [label="RD_\nHDR"];
+  RD_ISSUE [label="RD_\nISSUE"];
+  RD_BYTES [label="RD_\nBYTES"];
+
+  // Receive and decode a frame.
+  IDLE  -> CHECK [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>frame_valid</td></tr></table>>];
+  CHECK -> LOAD  [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>length OK</td></tr></table>>];
+  LOAD  -> LOAD  [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>copy argument<br/>bytes</td></tr></table>>];
+  LOAD  -> EXEC  [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>all args</td></tr></table>>];
+  CHECK -> EXEC  [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>PING, STATUS</td></tr></table>>];
+  CHECK -> COPY  [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>bad length<br/>or opcode</td></tr></table>>];
+
+  // RUN starts the kernel and waits for it.
+  EXEC  -> KWAIT [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>RUN OK:<br/>k_start</td></tr></table>>];
+  KWAIT -> KWAIT [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>wait</td></tr></table>>];
+  KWAIT -> COPY  [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>k_done</td></tr></table>>];
+
+  // WRITE_MEM packs bytes into words and writes every fourth byte.
+  EXEC -> WR   [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>WRITE_MEM<br/>in range</td></tr></table>>];
+  WR   -> WR   [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>byte → word;<br/>write every 4th</td></tr></table>>];
+  WR   -> COPY [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>last word</td></tr></table>>];
+
+  // Everything else replies straight away.
+  EXEC -> COPY [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>reply or<br/>error</td></tr></table>>];
+
+  // READ_MEM streams words out of the scratchpad a byte at a time.
+  EXEC     -> RD_HDR   [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>READ_MEM<br/>in range</td></tr></table>>];
+  RD_HDR   -> RD_ISSUE [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>status byte</td></tr></table>>];
+  RD_ISSUE -> RD_BYTES [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>word read</td></tr></table>>];
+  RD_BYTES -> RD_BYTES [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>4 bytes</td></tr></table>>];
+  RD_BYTES -> RD_ISSUE [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>next word</td></tr></table>>];
+  RD_BYTES -> SEND     [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>last byte</td></tr></table>>];
+
+  // Copy the reply into the transmit buffer and send it.
+  COPY -> COPY [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>rbuf → tx_buf</td></tr></table>>];
+  COPY -> SEND [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>all bytes</td></tr></table>>];
+  SEND -> SEND [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>tx_busy</td></tr></table>>];
+  SEND -> IDLE [label=<<table border="0" cellborder="0" cellpadding="3"><tr><td>!tx_busy:<br/>tx_start</td></tr></table>>];
+}

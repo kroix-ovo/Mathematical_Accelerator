@@ -4,6 +4,12 @@ I started this project to help with quick algebra and calculus calculations in m
 
 The project combines SystemVerilog hardware for a Digilent Nexys A7-100T FPGA with a Python driver and an optional Rust framing backend. The FPGA is intended to perform the numerical operations, while the host provides a way to enter calculations, move data, and read results. The calculation workflow will use explicit operations rather than an AI model generating solutions.
 
+## System architecture
+
+[![System architecture from the Python host through UART or Ethernet to the Nexys A7 command processor, scratchpad, FPU, and expression unit](docs/architecture/examples/overview.png)](docs/architecture/examples/overview.png)
+
+The [architecture document](docs/architecture/architecture.pdf) covers the individual blocks, datapaths, and timing. The [figure files](docs/architecture/figures/) include PNG, SVG, and PDF versions.
+
 ## What works now
 
 Phases 1 and 2 implement the communication and memory system and a hand-written IEEE-754 single-precision (`fp32`) floating-point unit. Phase 3 adds six CORDIC functions to that FPU and protocol version 0.3. Phase 4 adds an expression unit that runs a compiled program over thousands of points on the FPGA, with an exact accumulator, so the board can do double, triple, line and flux integrals and sample gradient, divergence and curl (protocol version 0.4). All four phases have been tested on the board. The host can send commands to the FPGA design, read and write its scratchpad, and run four kernels:
